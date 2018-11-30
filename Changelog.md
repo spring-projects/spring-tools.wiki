@@ -11,6 +11,8 @@
 * (Spring Boot) `server.servlet.context-path` now supported for Request Mapping live hover links.
 * (Spring Boot) Improved 'Goto Symbol' support for functional style WebFlux requestmappings. 
 * (Spring Boot) Improved 'Live Hover' support for functional style WebFlux requestmappings. 
+* (Spring Boot) Bugfix: Insertion of mapping templates now takes into account leading `@` in editor.
+
 
 ## 2018-10-31 (4.0.1 RELEASE)
 
