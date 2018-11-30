@@ -5,9 +5,9 @@
 * (Spring Boot) Make CTRL-CLICK navigation from `application.yml` to Java work
 * (Eclipse) Boot launch config editor 'override properties' now uses full-featured embedded properties editor. It provides content-assist and validation of property names and types.
 * (Eclipse) Convert properties to yaml action now available from editor context menu.
-* (SpringBoot) Made content-assist for values in lists more consistent across `.yml` and `.properties` editors.
-* (SpringBoot) Bugfix: Adding eureka client starter to classpath breaks requestmapping live hovers.
-* (SpringBoot) More precise autowiring live hovers for `@Bean` method parameters.
+* (Spring Boot) Made content-assist for values in lists more consistent across `.yml` and `.properties` editors.
+* (Spring Boot) Bugfix: Adding eureka client starter to classpath breaks requestmapping live hovers.
+* (Spring Boot) More precise autowiring live hovers for `@Bean` method parameters.
 * (Spring Boot) `server.servlet.context-path` now supported for Request Mapping live hover links.
 
 ## 2018-10-31 (4.0.1 RELEASE)
