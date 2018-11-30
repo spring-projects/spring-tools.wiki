@@ -1,3 +1,7 @@
+## 2018-11-30 (4.0.2 RELEASE)
+
+* ...
+
 ## 2018-10-31 (4.0.1 RELEASE)
 
 * _(Spring Boot)_ fixed NPE from SpringIndexer ([#105](https://github.com/spring-projects/sts4/issues/105))
