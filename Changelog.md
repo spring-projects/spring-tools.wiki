@@ -9,6 +9,8 @@
 * (Spring Boot) Bugfix: Adding eureka client starter to classpath breaks requestmapping live hovers.
 * (Spring Boot) More precise autowiring live hovers for `@Bean` method parameters.
 * (Spring Boot) `server.servlet.context-path` now supported for Request Mapping live hover links.
+* (Spring Boot) Improved 'Goto Symbol' support for functional style WebFlux requestmappings. 
+* (Spring Boot) Improved 'Live Hover' support for functional style WebFlux requestmappings. 
 
 ## 2018-10-31 (4.0.1 RELEASE)
 
