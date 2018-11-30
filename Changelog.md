@@ -1,6 +1,6 @@
 ## 2018-11-30 (4.0.2 RELEASE)
 
-* ...
+* (Eclipse) Toggle comment CTRL+/ not working in generic .properties editor
 
 ## 2018-10-31 (4.0.1 RELEASE)
 
