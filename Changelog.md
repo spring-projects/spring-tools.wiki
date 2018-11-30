@@ -8,6 +8,7 @@
 * (SpringBoot) Made content-assist for values in lists more consistent across `.yml` and `.properties` editors.
 * (SpringBoot) Bugfix: Adding eureka client starter to classpath breaks requestmapping live hovers.
 * (SpringBoot) More precise autowiring live hovers for `@Bean` method parameters.
+* (Spring Boot) `server.servlet.context-path` now supported for Request Mapping live hover links.
 
 ## 2018-10-31 (4.0.1 RELEASE)
 
