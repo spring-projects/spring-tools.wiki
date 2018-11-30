@@ -4,6 +4,7 @@
 * (Spring Boot) Make CTRL-CLICK navigation from `application.properties` to Java work
 * (Spring Boot) Make CTRL-CLICK navigation from `application.yml` to Java work
 * (Eclipse) Boot launch config editor 'override properties' now uses full-featured embedded properties editor. It provides content-assist and validation of property names and types.
+* (Eclipse) Convert properties to yaml action now available from editor context menu.
 
 ## 2018-10-31 (4.0.1 RELEASE)
 
