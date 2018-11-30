@@ -12,7 +12,7 @@
 * (Spring Boot) Improved 'Goto Symbol' support for functional style WebFlux requestmappings. 
 * (Spring Boot) Improved 'Live Hover' support for functional style WebFlux requestmappings. 
 * (Spring Boot) Bugfix: Insertion of mapping templates now takes into account leading `@` in editor.
-* (Spring Boot) Added support for Spring Boot 'log groups' in properties and yaml editor.
+* (Spring Boot) Added support for Spring Boot [log groups](https://docs.spring.io/spring-boot/docs/2.1.0.M4/reference/htmlsingle/#boot-features-custom-log-groups) in properties and yaml editor.
 
 
 ## 2018-10-31 (4.0.1 RELEASE)
