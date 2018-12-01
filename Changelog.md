@@ -14,7 +14,7 @@
 * (Spring Boot) Bugfix: Insertion of mapping templates now takes into account leading `@` in editor.
 * (Spring Boot) Added support for Spring Boot [log groups](https://docs.spring.io/spring-boot/docs/2.1.0.M4/reference/htmlsingle/#boot-features-custom-log-groups) in properties and yaml editor.
 * (General) Various bugfixes for bugs causing language servers to hang and become unresponsive.
-* (Spring Boot) (Concourse) Bugfix: Quickfixes for problem markers not working anymore.
+* (Spring Boot) (Concourse) Bugfix: Quickfix not working (anymore?) in LSP editors.
 
 
 ## 2018-10-31 (4.0.1 RELEASE)
