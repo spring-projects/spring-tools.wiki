@@ -4,9 +4,9 @@ This guides you through the various installation steps for the STS4 components o
 
 Download the full featured Spring Tool Suite 4 distribution that has everything pre-installed:
 
-* [STS4.0.1.RELEASE for Windows 64bit](http://download.springsource.com/release/STS4/4.0.1.RELEASE/dist/e4.9/spring-tool-suite-4-4.0.1.RELEASE-e4.9.0-win32.win32.x86_64.zip)
-* [STS4.0.1.RELEASE for macOS 64bit](http://download.springsource.com/release/STS4/4.0.1.RELEASE/dist/e4.9/spring-tool-suite-4-4.0.1.RELEASE-e4.9.0-macosx.cocoa.x86_64.dmg)
-* [STS4.0.1.RELEASE for Linux/GTK 64bit](http://download.springsource.com/release/STS4/4.0.1.RELEASE/dist/e4.9/spring-tool-suite-4-4.0.1.RELEASE-e4.9.0-linux.gtk.x86_64.tar.gz)
+* [STS 4.0.2.RELEASE for Windows 64bit](http://download.springsource.com/release/STS4/4.0.2.RELEASE/dist/e4.9/spring-tool-suite-4-4.0.2.RELEASE-e4.9.0-win32.win32.x86_64.zip)
+* [STS 4.0.2.RELEASE for macOS 64bit](http://download.springsource.com/release/STS4/4.0.2.RELEASE/dist/e4.9/spring-tool-suite-4-4.0.2.RELEASE-e4.9.0-macosx.cocoa.x86_64.dmg)
+* [STS 4.0.2.RELEASE for Linux/GTK 64bit](http://download.springsource.com/release/STS4/4.0.2.RELEASE/dist/e4.9/spring-tool-suite-4-4.0.2.RELEASE-e4.9.0-linux.gtk.x86_64.tar.gz)
 
 Alternatively, you can install Spring Tools 4 for Eclipse components into an existing Eclipse install. You need the latest Eclipse 2018-09 release as a prerequisite in this case (download Eclipse 2018-09 from here: https://www.eclipse.org/downloads/packages).
 
