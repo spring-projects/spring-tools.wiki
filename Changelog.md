@@ -1,10 +1,7 @@
 ## 2018-11-30 (4.0.2 RELEASE)
 
-* (Eclipse) Bugfix: Toggle comment CTRL+/ not working in generic .properties editor
 * (Spring Boot) Make CTRL-CLICK navigation from `application.properties` to Java work
 * (Spring Boot) Make CTRL-CLICK navigation from `application.yml` to Java work
-* (Eclipse) Boot launch config editor 'override properties' now uses full-featured embedded properties editor. It provides content-assist and validation of property names and types.
-* (Eclipse) Convert properties to yaml action now available from editor context menu.
 * (Spring Boot) Made content-assist for values in lists more consistent across `.yml` and `.properties` editors.
 * (Spring Boot) Bugfix: Adding eureka client starter to classpath breaks requestmapping live hovers.
 * (Spring Boot) More precise autowiring live hovers for `@Bean` method parameters.
@@ -13,9 +10,12 @@
 * (Spring Boot) Improved 'Live Hover' support for functional style WebFlux requestmappings. 
 * (Spring Boot) Bugfix: Insertion of mapping templates now takes into account leading `@` in editor.
 * (Spring Boot) Added support for Spring Boot [log groups](https://docs.spring.io/spring-boot/docs/2.1.0.M4/reference/htmlsingle/#boot-features-custom-log-groups) in properties and yaml editor.
-* (General) Various bugfixes for bugs causing language servers to hang and become unresponsive.
 * (Spring Boot) (Concourse) Bugfix: Quickfix not working (anymore?) in LSP editors.
 * (Spring Boot) After adding Spring Boot configuration processor editor automatically becomes aware of new properties metadata.
+* (Eclipse) Boot launch config editor 'override properties' now uses full-featured embedded properties editor. It provides content-assist and validation of property names and types.
+* (Eclipse) Convert properties to yaml action now available from editor context menu.
+* (Eclipse) Bugfix: Toggle comment CTRL+/ not working in generic .properties editor
+* (General) Various bugfixes for bugs causing language servers to hang and become unresponsive.
 
 ## 2018-10-31 (4.0.1 RELEASE)
 
