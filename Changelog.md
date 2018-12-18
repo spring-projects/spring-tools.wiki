@@ -2,6 +2,7 @@
 
 * (Spring Boot) first initial version of content-assist for Spring Data repository definitions
 * (Spring Boot) live hover links to types now work for projects using JDK 9 and beyond, too
+* (Spring Boot) fixed an issue with stopped apps on CF causing boot language server to get stuck when connected to JMX via SSH tunnel
 * (CF Manifest) fixed Cloud Foundry Manifest buildpack deprecated in vs code extension ([#161](https://github.com/spring-projects/sts4/issues/161))
 * (Eclipse) fixed Eclipse's Javadoc live hover is unavailable without a dependency on spring-boot-actuator ([#148](https://github.com/spring-projects/sts4/issues/148))
 * (Eclipse) updated to Eclipse 2018-12 release (including language support for JDK11)
