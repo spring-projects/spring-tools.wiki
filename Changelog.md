@@ -1,7 +1,12 @@
 ## 2018-12-20 (4.1.0 RELEASE)
 
+* (Spring Boot) first initial version of content-assist for Spring Data repository definitions
+* (Spring Boot) live hover links to types now work for projects using JDK 9 and beyond, too
 * (CF Manifest) fixed Cloud Foundry Manifest buildpack deprecated in vs code extension ([#161](https://github.com/spring-projects/sts4/issues/161))
 * (Eclipse) fixed Eclipse's Javadoc live hover is unavailable without a dependency on spring-boot-actuator ([#148](https://github.com/spring-projects/sts4/issues/148))
+* (Eclipse) updated to Eclipse 2018-12 release (including language support for JDK11)
+* (Eclipse) improved JDK compatibility version checks (when Maven build issues being detected)
+* (Eclipse) boot dashboard shows live request mappings and live beans for reactive web boot apps, too
 * (Eclipse) fixed Shortcut key comment not following cursor ([#159](https://github.com/spring-projects/sts4/issues/159))
 * (Eclipse) fixed MissingConfigurationProcessorRule produces a false positive when developing Spring Boot ([#329](https://github.com/spring-projects/spring-ide/issues/329))
 
