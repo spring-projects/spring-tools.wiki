@@ -1,3 +1,10 @@
+## 2018-12-20 (4.1.0 RELEASE)
+
+* (CF Manifest) fixed Cloud Foundry Manifest buildpack deprecated in vs code extension ([#161](https://github.com/spring-projects/sts4/issues/161))
+* (Eclipse) fixed Eclipse's Javadoc live hover is unavailable without a dependency on spring-boot-actuator ([#148](https://github.com/spring-projects/sts4/issues/148))
+* (Eclipse) fixed Shortcut key comment not following cursor ([#159](https://github.com/spring-projects/sts4/issues/159))
+* (Eclipse) fixed MissingConfigurationProcessorRule produces a false positive when developing Spring Boot ([#329](https://github.com/spring-projects/spring-ide/issues/329))
+
 ## 2018-11-30 (4.0.2 RELEASE)
 
 * (Spring Boot) Make CTRL-CLICK navigation from `application.properties` to Java work
