@@ -11,8 +11,14 @@ Download the full featured Spring Tool Suite 4 distribution that has everything 
 Alternatively, you can install Spring Tools 4 for Eclipse components into an existing Eclipse install. You need the latest Eclipse 2018-09 release as a prerequisite in this case (download Eclipse 2018-09 from here: https://www.eclipse.org/downloads/packages).
 
 * Choose `Install New Software` in Eclipse and use this p2 repository URL:
-  * http://download.springsource.com/release/TOOLS/sts4/update/latest/
+  * Eclipse 4.9: http://download.springsource.com/release/TOOLS/sts4/update/e4.9/
+  * Eclipse 4.10: http://download.springsource.com/release/TOOLS/sts4/update/e4.10/
 * Select the main features you wish to install and proceed.
+
+* In addition to those p2 repositories, we also provide an additional one:
+  * http://download.springsource.com/release/TOOLS/sts4/update/latest/
+
+This will provide you the latest Spring Tools 4 together with the latest Eclipse release and can be used to always stay on top of the latest Spring Tools 4 and the latest Eclipse version. Since it combines Spring Tools 4 and Eclipse release train repos, it is not recommended for manually installing Spring Tools 4.
 
 **If you would like to try Spring Tools 4 features inside of an existing STS 3.9.x installation, please open the
 Spring Dashboard in STS 3.9.x, go to the Extension Install page, and select the Spring Tools 4 Add-On item.**
