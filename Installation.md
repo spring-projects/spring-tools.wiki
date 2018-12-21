@@ -4,14 +4,13 @@ This guides you through the various installation steps for the STS4 components o
 
 Download the full featured Spring Tool Suite 4 distribution that has everything pre-installed:
 
-* [STS 4.0.2.RELEASE for Windows 64bit](http://download.springsource.com/release/STS4/4.0.2.RELEASE/dist/e4.9/spring-tool-suite-4-4.0.2.RELEASE-e4.9.0-win32.win32.x86_64.zip)
-* [STS 4.0.2.RELEASE for macOS 64bit](http://download.springsource.com/release/STS4/4.0.2.RELEASE/dist/e4.9/spring-tool-suite-4-4.0.2.RELEASE-e4.9.0-macosx.cocoa.x86_64.dmg)
-* [STS 4.0.2.RELEASE for Linux/GTK 64bit](http://download.springsource.com/release/STS4/4.0.2.RELEASE/dist/e4.9/spring-tool-suite-4-4.0.2.RELEASE-e4.9.0-linux.gtk.x86_64.tar.gz)
+* [STS 4.1.0.RELEASE for Windows 64bit](http://download.springsource.com/release/STS4/4.1.0.RELEASE/dist/e4.10/spring-tool-suite-4-4.1.0.RELEASE-e4.10.0-win32.win32.x86_64.zip)
+* [STS 4.1.0.RELEASE for macOS 64bit](http://download.springsource.com/release/STS4/4.1.0.RELEASE/dist/e4.10/spring-tool-suite-4-4.1.0.RELEASE-e4.10.0-macosx.cocoa.x86_64.dmg)
+* [STS 4.1.0.RELEASE for Linux/GTK 64bit](http://download.springsource.com/release/STS4/4.1.0.RELEASE/dist/e4.10/spring-tool-suite-4-4.1.0.RELEASE-e4.10.0-linux.gtk.x86_64.tar.gz)
 
-Alternatively, you can install Spring Tools 4 for Eclipse components into an existing Eclipse install. You need the latest Eclipse 2018-09 release as a prerequisite in this case (download Eclipse 2018-09 from here: https://www.eclipse.org/downloads/packages).
+Alternatively, you can install Spring Tools 4 for Eclipse components into an existing Eclipse install. You need the latest Eclipse 2018-12 release as a prerequisite in this case (download Eclipse 2018-12 from here: https://www.eclipse.org/downloads/packages).
 
 * Choose `Install New Software` in Eclipse and use this p2 repository URL:
-  * Eclipse 4.9: http://download.springsource.com/release/TOOLS/sts4/update/e4.9/
   * Eclipse 4.10: http://download.springsource.com/release/TOOLS/sts4/update/e4.10/
 * Select the main features you wish to install and proceed.
 
