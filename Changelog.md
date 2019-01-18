@@ -2,15 +2,15 @@
 
 #### Contributions
 
-* [gayanper](https://github.com/gayanper): [navigation] Allow filtering by project in Find Spring Elements list ([#173](https://github.com/spring-projects/sts4/issues/173)) - (limited to the Eclipse client at the moment)
+* [gayanper](https://github.com/gayanper): [navigation] Allow filtering by project in Find Spring Elements list ([#173](https://github.com/spring-projects/sts4/issues/173)) _- (limited to the Eclipse client at the moment)_
 
 #### Other changes
 
 * (Spring Boot) quick navigation via symbols now available for non-Boot Spring projects
-* (Spring Boot) live hover informations for bean wirings now available for non-Boot Spring projects, for details how to enable this for your apps, take a look at the [user guide](https://github.com/spring-projects/sts4/wiki/Live-Application-Information) section for that
+* (Spring Boot) live hover informations for bean wirings now available for non-Boot Spring projects - _for details how to enable this for your apps, take a look at the [user guide](https://github.com/spring-projects/sts4/wiki/Live-Application-Information) section for that_
 * (Spring Boot) added support for deprecated properties (including corresponding quick-fix) 
 * (Spring Boot) quick fix to generate default metadata for missing properties ([#101](https://github.com/spring-projects/sts4/issues/101))
-* (Spring Boot) first steps towards generating symbols for Spring XML config files
+* (Spring Boot) first steps towards generating symbols for Spring XML config files ([#108](https://github.com/spring-projects/sts4/issues/108#issuecomment-455135918))
 * (Spring Boot) fixed: live hovers don't show up for classes with a name starting with multiple upper case charatecters
 * (Eclipse) STS4 distribution now includes m2e-wtp extensions by default, allowing war-packaged Spring (Boot) projects to be deployed to a local Tomcat installation via the Servers integration in Eclipse ([#154](https://github.com/spring-projects/sts4/issues/154))
 * (Eclipse) content-assist in property editors now shows up automatically while typing ([#182](https://github.com/spring-projects/sts4/issues/182))
