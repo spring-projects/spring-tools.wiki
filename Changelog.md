@@ -1,3 +1,23 @@
+## 2019-01-24 (4.1.1 RELEASE)
+
+#### Contributions
+
+* [gayanper](https://github.com/gayanper): [navigation] Allow filtering by project in Find Spring Elements list ([#173](https://github.com/spring-projects/sts4/issues/173)) - (limited to the Eclipse client at the moment)
+
+#### Other changes
+
+* (Spring Boot) quick navigation via symbols now available for non-Boot Spring projects
+* (Spring Boot) live hover informations for bean wirings now available for non-Boot Spring projects, for details how to enable this for your apps, take a look at the [user guide](https://github.com/spring-projects/sts4/wiki/Live-Application-Information) section for that
+* (Spring Boot) added support for deprecated properties (including corresponding quick-fix) 
+* (Spring Boot) quick fix to generate default metadata for missing properties ([#101](https://github.com/spring-projects/sts4/issues/101))
+* (Spring Boot) first steps towards generating symbols for Spring XML config files
+* (Spring Boot) fixed: live hovers don't show up for classes with a name starting with multiple upper case charatecters
+* (Eclipse) STS4 distribution now includes m2e-wtp extensions by default, allowing war-packaged Spring (Boot) projects to be deployed to a local Tomcat installation via the Servers integration in Eclipse ([#154](https://github.com/spring-projects/sts4/issues/154))
+* (Eclipse) content-assist in property editors now shows up automatically while typing ([#182](https://github.com/spring-projects/sts4/issues/182))
+* (Eclipse) live hovers in Eclipse how show up with a separator between live hover and regular JDT content)
+* (Eclipse) content-assist details containing markdown now rendered nicely
+* (Eclipse) fixed: Run As Spring Boot App does not ignore test classpath ([#264](https://github.com/spring-projects/spring-ide/issues/264))
+
 ## 2018-12-20 (4.1.0 RELEASE)
 
 * (Spring Boot) first initial version of content-assist for Spring Data repository definitions
