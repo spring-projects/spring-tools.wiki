@@ -12,6 +12,7 @@
 * (Spring Boot) quick fix to generate default metadata for missing properties ([#101](https://github.com/spring-projects/sts4/issues/101))
 * (Spring Boot) first steps towards generating symbols for Spring XML config files ([#108](https://github.com/spring-projects/sts4/issues/108#issuecomment-455135918))
 * (Spring Boot) fixed: live hovers don't show up for classes with a name starting with multiple upper case charatecters
+* (Eclipse) Spring Boot Dashboard now includes a new tab that shows all the defined properties (including their values) of a live running Spring Boot application
 * (Eclipse) STS4 distribution now includes m2e-wtp extensions by default, allowing war-packaged Spring (Boot) projects to be deployed to a local Tomcat installation via the Servers integration in Eclipse ([#154](https://github.com/spring-projects/sts4/issues/154))
 * (Eclipse) content-assist in property editors now shows up automatically while typing ([#182](https://github.com/spring-projects/sts4/issues/182))
 * (Eclipse) live hovers in Eclipse how show up with a separator between live hover and regular JDT content)
