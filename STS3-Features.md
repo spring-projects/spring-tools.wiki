@@ -24,10 +24,15 @@ There is no graph for the Live Beans, but there is information about Live Beans 
 
 ## STS3 features that are NOT present in Spring Tools 4
 
-Since Spring Tools 4 is re-implemented from scratch, the tooling had a sharp focus for the initial release. Spring Tools 4 focus on supporting Spring developers using Spring Boot and annotation-style Spring programming. Therefore, the following features of STS3 ARE NOT supported in Spring Tools 4 anymore:
+Since Spring Tools 4 is re-implemented from scratch, the tooling had a sharp focus for the initial release. Spring Tools 4 focus on supporting Spring developers using Spring Boot and annotation-style Spring programming. Therefore, the following features of STS3 were NOT supported in the initial releases of the Spring Tools 4:
 
 - Spring XML config support (including auto-completion for bean IDs, bean classes, etc.)
 - Spring XML config validations
+
+Since version 4.1.1, the Spring Tools 4 started to include early experimental support and first steps towards proving support for Spring XML configuration files and non-Boot projects. You can follow the progress here:
+
+- XML config support in STS4 ([#108](https://github.com/spring-projects/sts4/issues/108))
+- make Spring Tools 4 features available for non-boot Spring apps ([#96](https://github.com/spring-projects/sts4/issues/96))
 
 ## Combining STS3 and STS4
 
