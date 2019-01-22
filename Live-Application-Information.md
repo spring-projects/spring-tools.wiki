@@ -1,4 +1,4 @@
-STS4 automatically detects JVM processes for running boot applications on your local machine.
+STS4 automatically detects JVM processes for running Spring applications on your local machine.
 
 When a running app is detected, STS 4 automatically shows hints by highlighting sections of source code with a light green background. Hovering over the highlights with the mouse pointer, data from the running app is displayed in a popup.
 
@@ -8,9 +8,17 @@ If there are multiple instances of the app running on your machine, the live dat
 
 [[/images/screenshot-live-hovers.png|live data from running apps as hover on source code]]
 
-## Application Requirements
+## Application Requirements for Spring Boot projects
 
 Live information is scraped from running apps using JMX to connect to [Spring Boot Actuator Endpoints](https://docs.spring.io/spring-boot/docs/current/reference/html/production-ready-endpoints.html). This means that `spring-boot-actuator` must be added as a dependency to your application and enabled. The easiest way to accomplish this is to add the `spring-boot-actuator-starter` dependency to your application's `pom.xml` or `build.gradle` as explained [here](https://docs.spring.io/spring-boot/docs/current/reference/html/production-ready-enabling.html).
+
+## Application Requirements for non-Boot Spring projects _(new in 4.1.1)_
+
+As of version 4.1.1, the Spring Tools 4 can gather live hover informations for regular, non-Boot Spring applications as well. To allow the tools to connect to those running applications and gather live bean information from them, you need to start those Spring apps with a specific system preference being set in your launch configuration: `-Dspring.liveBeansView.mbeanDomain`.
+
+In case you run your Spring app in a local Tomcat, you need to set this VM argument in the launch configuration of the Tomcat server.
+
+_Please not that this feature for non-Boot Spring applications is limited to bean definitions and their wirings (see below for more details). Other live hover information (like request mappings, conditions, etc.) are not supported yet._
 
 ## Live Information Details
 
