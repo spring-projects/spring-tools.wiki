@@ -1,11 +1,11 @@
-# Go to symbol in file/workspace
+# Go to symbol in file/project/workspace
 
 Easy navigation to Spring-specific elements of your source code.
 
 [[/images/symbols-nav-eclipse.png|Go to Symbol in Workspace]]
 
 ## Shortcuts
-* Eclipse: Cmd-6 (symbols in workspace), Cmd-6 again (symbols in file)
+* Eclipse: Cmd-6 (symbols in workspace), Cmd-6 again (symbols in project), Cmd-6 again (symbols in file)
 * Code: Cmd-Shift-O (symbols in file), Cmd-T (symbols in workspace)
 * Atom: not available yet (symbols in file show up in outline view)
 
@@ -40,6 +40,18 @@ There are bean definitions without annotations such as Spring Data Repository be
 
 Clicking on the bean entry in the list navigates to the position in the source code resource where the bean is defined.
 
+### Bean definitions from Spring XML config files
+
+As with version 4.1.1 the Spring Tools 4 are able to parse Spring XML config files for bean definitions. Therefore all XML files in the workspace are scanned and analyzed for Spring bean definitions. At the moment only direct bean definitions in the style of:
+
+```
+    <bean id="name" class="org.test.TheClassOfTheBean"/>
+```
+
+As a result, a bean symbol in generated and showing up in the list of symbols as: `@+ 'name' TheClassOfTheBean`.
+
+_Since this is an experimental feature, you need to enable it via the preferences first, and restart the tooling afterwards in order to trigger the initial scanning of Spring XML config files._
+
 ## Request Mappings
 All Request Mapping symbols are prefixed with `@/`. Typing `@/` in the search box lists only Request Mapping symbols.
 
@@ -60,4 +72,3 @@ Clicking on the Request Mapping entry in the list navigates to the position in t
 * `//` shows all request mappings of all running Spring Boot apps and opens a browser for the selected endpoint (this only works in the global 'go to symbol' view - after pressing Cmd-6 twice)
 
 [[/images/live-rm-symbol-nav-eclipse.png|Live Request Mapping symbols]]
-
