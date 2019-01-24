@@ -18,7 +18,7 @@ As of version 4.1.1, the Spring Tools 4 can gather live hover informations for r
 
 In case you run your Spring app in a local Tomcat, you need to set this VM argument in the launch configuration of the Tomcat server.
 
-_Please not that this feature for non-Boot Spring applications is limited to bean definitions and their wirings (see below for more details). Other live hover information (like request mappings, conditions, etc.) are not supported yet._
+_Please not that this feature for non-Boot Spring applications is limited to bean definitions and their wirings (see below for more details). Other live hover information (like request mappings, conditions, etc.) are not supported yet. Also projects need to use at least Spring 4.3 or beyond._
 
 ## Live Information Details
 
