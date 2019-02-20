@@ -1,32 +1,29 @@
 ## 2019-02-21 (4.1.2 RELEASE)
 
-* (Spring Boot) new: live hover information for bean wirings now supports war-packaged boot apps running in a local server installation
-* (Spring Boot) new: live hover information for `@Value` annotations ([#177](https://github.com/spring-projects/sts4/issues/177))
-* (Spring Boot) new: property completion now works for `.yaml` files as well ([#191](https://github.com/spring-projects/sts4/issues/191))
-* (Spring Boot) new: bean symbols from XML config files now include exact location information
-* (Spring Boot) new: bean symbols from XML config files now generated for beans without a bean ID, too
-* (Spring Boot) fixed: navigate to resource in live hovers for apps running on CF works again
-* (Spring Boot) fixed: ConcurrentModificationException while retrieving symbols from language server
-* (Spring Boot) fixed: race condition that sometimes caused initial project to be not indexed for symbols
-* (Spring Boot) fixed: search for symbols in project now happens on the server side to avoid no project-related symbols showing up on the client side before you start typing in a query
-* (Spring Boot) performance: improvement to further reduce the CPU load when checking processes for live hovers ([#140](https://github.com/spring-projects/sts4/issues/140))
-* (Spring Boot) performance: the language server doesn't trigger a full source and javadoc download for Maven projects anymore
-* (Concourse) new: support for hierarchical symbols in file added, produces nice outline view information now
-* (Concourse) new: support for YAML anchors, references, extend added ([#58](https://github.com/spring-projects/sts4/issues/58))
-* (Concourse) fixed: Concourse extension doesn't know about tag_file for docker-image resource ([#197](https://github.com/spring-projects/sts4/issues/197))
-* (Concourse) fixed: Concourse extension confused by docker-image resource type ([#196](https://github.com/spring-projects/sts4/issues/196))
-* (Concourse) fixed: valid uri's are flagged as errors in git resource ([#194](https://github.com/spring-projects/sts4/issues/194))
-* (Concourse) fixed: content-assist can't deal with empty lines
-* (VSCode) fixed: "class" snippet is not available ([#192](https://github.com/spring-projects/sts4/issues/192))
-* (Eclipse) new: quick text search can be switched to non-modal mode ([#189](https://github.com/spring-projects/sts4/issues/189))
-* (Eclipse) new: quick text search allows results to be filtered for certain file types ([#185](https://github.com/spring-projects/sts4/issues/185))
-* (Eclipse) new: boot dashboards live beans view allows navigation to types and resources
-* (Eclipse) new: navigate to symbol dialog now shows the mode it is in (symbols in workspace, project, file)
-* (Eclipse) fixed: startup performance regression found in early builds on Eclipse 4.11
-* (Eclipse) fixed: jumping to symbols from XML config files now works and selects the right range in the XML source editor
-
-
-
+* _(Spring Boot)_ new: live hover information for bean wirings now supports war-packaged boot apps running in a local server installation
+* _(Spring Boot)_ new: live hover information for `@Value` annotations ([#177](https://github.com/spring-projects/sts4/issues/177))
+* _(Spring Boot)_ new: property completion now works for `.yaml` files as well ([#191](https://github.com/spring-projects/sts4/issues/191))
+* _(Spring Boot)_ new: bean symbols from XML config files now include exact location information
+* _(Spring Boot)_ new: bean symbols from XML config files now generated for beans without a bean ID, too
+* _(Spring Boot)_ fixed: navigate to resource in live hovers for apps running on CF works again
+* _(Spring Boot)_ fixed: ConcurrentModificationException while retrieving symbols from language server
+* _(Spring Boot)_ fixed: race condition that sometimes caused initial project to be not indexed for symbols
+* _(Spring Boot)_ fixed: search for symbols in project now happens on the server side to avoid no project-related symbols showing up on the client side before you start typing in a query
+* _(Spring Boot)_ performance: improvement to further reduce the CPU load when checking processes for live hovers ([#140](https://github.com/spring-projects/sts4/issues/140))
+* _(Spring Boot)_ performance: the language server doesn't trigger a full source and javadoc download for Maven projects anymore
+* _(Concourse)_ new: support for hierarchical symbols in file added, produces nice outline view information now
+* _(Concourse)_ new: support for YAML anchors, references, extend added ([#58](https://github.com/spring-projects/sts4/issues/58))
+* _(Concourse)_ fixed: Concourse extension doesn't know about tag_file for docker-image resource ([#197](https://github.com/spring-projects/sts4/issues/197))
+* _(Concourse)_ fixed: Concourse extension confused by docker-image resource type ([#196](https://github.com/spring-projects/sts4/issues/196))
+* _(Concourse)_ fixed: valid uri's are flagged as errors in git resource ([#194](https://github.com/spring-projects/sts4/issues/194))
+* _(Concourse)_ fixed: content-assist can't deal with empty lines
+* _(VSCode)_ fixed: "class" snippet is not available ([#192](https://github.com/spring-projects/sts4/issues/192))
+* _(Eclipse)_ new: quick text search can be switched to non-modal mode ([#189](https://github.com/spring-projects/sts4/issues/189))
+* _(Eclipse)_ new: quick text search allows results to be filtered for certain file types ([#185](https://github.com/spring-projects/sts4/issues/185))
+* _(Eclipse)_ new: boot dashboards live beans view allows navigation to types and resources
+* _(Eclipse)_ new: navigate to symbol dialog now shows the mode it is in (symbols in workspace, project, file)
+* _(Eclipse)_ fixed: startup performance regression found in early builds on Eclipse 4.11
+* _(Eclipse)_ fixed: jumping to symbols from XML config files now works and selects the right range in the XML source editor
 
 ## 2019-01-24 (4.1.1 RELEASE)
 
@@ -36,51 +33,51 @@
 
 #### Other changes
 
-* (Spring Boot) quick navigation via symbols now available for non-Boot Spring projects
-* (Spring Boot) live hover informations for bean wirings now available for non-Boot Spring projects - _for details how to enable this for your apps, take a look at the [user guide](https://github.com/spring-projects/sts4/wiki/Live-Application-Information) section for that_
-* (Spring Boot) added support for deprecated properties (including corresponding quick-fix) 
-* (Spring Boot) quick fix to generate default metadata for missing properties ([#101](https://github.com/spring-projects/sts4/issues/101))
-* (Spring Boot) first steps towards generating symbols for Spring XML config files ([#108](https://github.com/spring-projects/sts4/issues/108#issuecomment-455135918))
-* (Spring Boot) fixed: live hovers don't show up for classes with a name starting with multiple upper case charatecters
-* (Spring Boot) fixed: type and resource navigation in bean live hovers don't work for types and resources from dependencies
-* (Eclipse) Spring Boot Dashboard now includes a new tab that shows all the defined properties (including their values) of a live running Spring Boot application
-* (Eclipse) STS4 distribution now includes m2e-wtp extensions by default, allowing war-packaged Spring (Boot) projects to be deployed to a local Tomcat installation via the Servers integration in Eclipse ([#154](https://github.com/spring-projects/sts4/issues/154))
-* (Eclipse) content-assist in property editors now shows up automatically while typing ([#182](https://github.com/spring-projects/sts4/issues/182))
-* (Eclipse) live hovers in Eclipse how show up with a separator between live hover and regular JDT content)
-* (Eclipse) content-assist details containing markdown now rendered nicely
-* (Eclipse) fixed: Run As Spring Boot App does not ignore test classpath ([#264](https://github.com/spring-projects/spring-ide/issues/264))
+* _(Spring Boot)_ quick navigation via symbols now available for non-Boot Spring projects
+* _(Spring Boot)_ live hover informations for bean wirings now available for non-Boot Spring projects - _for details how to enable this for your apps, take a look at the [user guide](https://github.com/spring-projects/sts4/wiki/Live-Application-Information) section for that_
+* _(Spring Boot)_ added support for deprecated properties (including corresponding quick-fix) 
+* _(Spring Boot)_ quick fix to generate default metadata for missing properties ([#101](https://github.com/spring-projects/sts4/issues/101))
+* _(Spring Boot)_ first steps towards generating symbols for Spring XML config files ([#108](https://github.com/spring-projects/sts4/issues/108#issuecomment-455135918))
+* _(Spring Boot)_ fixed: live hovers don't show up for classes with a name starting with multiple upper case charatecters
+* _(Spring Boot)_ fixed: type and resource navigation in bean live hovers don't work for types and resources from dependencies
+* _(Eclipse)_ Spring Boot Dashboard now includes a new tab that shows all the defined properties (including their values) of a live running Spring Boot application
+* _(Eclipse)_ STS4 distribution now includes m2e-wtp extensions by default, allowing war-packaged Spring (Boot) projects to be deployed to a local Tomcat installation via the Servers integration in Eclipse ([#154](https://github.com/spring-projects/sts4/issues/154))
+* _(Eclipse)_ content-assist in property editors now shows up automatically while typing ([#182](https://github.com/spring-projects/sts4/issues/182))
+* _(Eclipse)_ live hovers in Eclipse how show up with a separator between live hover and regular JDT content)
+* _(Eclipse)_ content-assist details containing markdown now rendered nicely
+* _(Eclipse)_ fixed: Run As Spring Boot App does not ignore test classpath ([#264](https://github.com/spring-projects/spring-ide/issues/264))
 
 ## 2018-12-20 (4.1.0 RELEASE)
 
-* (Spring Boot) first initial version of content-assist for Spring Data repository definitions
-* (Spring Boot) live hover links to types now work for projects using JDK 9 and beyond, too
-* (Spring Boot) fixed an issue with stopped apps on CF causing boot language server to get stuck when connected to JMX via SSH tunnel
-* (CF Manifest) fixed Cloud Foundry Manifest buildpack deprecated in vs code extension ([#161](https://github.com/spring-projects/sts4/issues/161))
-* (Eclipse) fixed Eclipse's Javadoc live hover is unavailable without a dependency on spring-boot-actuator ([#148](https://github.com/spring-projects/sts4/issues/148))
-* (Eclipse) updated to Eclipse 2018-12 release (including language support for JDK11)
-* (Eclipse) improved JDK compatibility version checks (when Maven build issues being detected)
-* (Eclipse) boot dashboard shows live request mappings and live beans for reactive web boot apps, too
-* (Eclipse) fixed Shortcut key comment not following cursor ([#159](https://github.com/spring-projects/sts4/issues/159))
-* (Eclipse) fixed MissingConfigurationProcessorRule produces a false positive when developing Spring Boot ([#329](https://github.com/spring-projects/spring-ide/issues/329))
+* _(Spring Boot)_ first initial version of content-assist for Spring Data repository definitions
+* _(Spring Boot)_ live hover links to types now work for projects using JDK 9 and beyond, too
+* _(Spring Boot)_ fixed an issue with stopped apps on CF causing boot language server to get stuck when connected to JMX via SSH tunnel
+* _(CF Manifest)_ fixed Cloud Foundry Manifest buildpack deprecated in vs code extension ([#161](https://github.com/spring-projects/sts4/issues/161))
+* _(Eclipse)_ fixed Eclipse's Javadoc live hover is unavailable without a dependency on spring-boot-actuator ([#148](https://github.com/spring-projects/sts4/issues/148))
+* _(Eclipse)_ updated to Eclipse 2018-12 release (including language support for JDK11)
+* _(Eclipse)_ improved JDK compatibility version checks (when Maven build issues being detected)
+* _(Eclipse)_ boot dashboard shows live request mappings and live beans for reactive web boot apps, too
+* _(Eclipse)_ fixed Shortcut key comment not following cursor ([#159](https://github.com/spring-projects/sts4/issues/159))
+* _(Eclipse)_ fixed MissingConfigurationProcessorRule produces a false positive when developing Spring Boot ([#329](https://github.com/spring-projects/spring-ide/issues/329))
 
 ## 2018-11-30 (4.0.2 RELEASE)
 
-* (Spring Boot) Make CTRL-CLICK navigation from `application.properties` to Java work
-* (Spring Boot) Make CTRL-CLICK navigation from `application.yml` to Java work
-* (Spring Boot) Made content-assist for values in lists more consistent across `.yml` and `.properties` editors.
-* (Spring Boot) Bugfix: Adding eureka client starter to classpath breaks requestmapping live hovers.
-* (Spring Boot) More precise autowiring live hovers for `@Bean` method parameters.
-* (Spring Boot) `server.servlet.context-path` now supported for Request Mapping live hover links.
-* (Spring Boot) Improved 'Goto Symbol' support for functional style WebFlux requestmappings. 
-* (Spring Boot) Improved 'Live Hover' support for functional style WebFlux requestmappings. 
-* (Spring Boot) Bugfix: Insertion of mapping templates now takes into account leading `@` in editor.
-* (Spring Boot) Added support for Spring Boot [log groups](https://docs.spring.io/spring-boot/docs/2.1.0.M4/reference/htmlsingle/#boot-features-custom-log-groups) in properties and yaml editor.
-* (Spring Boot) (Concourse) Bugfix: Quickfix not working (anymore?) in LSP editors.
-* (Spring Boot) After adding Spring Boot configuration processor editor automatically becomes aware of new properties metadata.
-* (Eclipse) Boot launch config editor 'override properties' now uses full-featured embedded properties editor. It provides content-assist and validation of property names and types.
-* (Eclipse) Convert properties to yaml action now available from editor context menu.
-* (Eclipse) Bugfix: Toggle comment CTRL+/ not working in generic .properties editor
-* (General) Various bugfixes for bugs causing language servers to hang and become unresponsive.
+* _(Spring Boot)_ Make CTRL-CLICK navigation from `application.properties` to Java work
+* _(Spring Boot)_ Make CTRL-CLICK navigation from `application.yml` to Java work
+* _(Spring Boot)_ Made content-assist for values in lists more consistent across `.yml` and `.properties` editors.
+* _(Spring Boot)_ Bugfix: Adding eureka client starter to classpath breaks requestmapping live hovers.
+* _(Spring Boot)_ More precise autowiring live hovers for `@Bean` method parameters.
+* _(Spring Boot)_ `server.servlet.context-path` now supported for Request Mapping live hover links.
+* _(Spring Boot)_ Improved 'Goto Symbol' support for functional style WebFlux requestmappings. 
+* _(Spring Boot)_ Improved 'Live Hover' support for functional style WebFlux requestmappings. 
+* _(Spring Boot)_ Bugfix: Insertion of mapping templates now takes into account leading `@` in editor.
+* _(Spring Boot)_ Added support for Spring Boot [log groups](https://docs.spring.io/spring-boot/docs/2.1.0.M4/reference/htmlsingle/#boot-features-custom-log-groups) in properties and yaml editor.
+* _(Spring Boot)_ (Concourse) Bugfix: Quickfix not working (anymore?) in LSP editors.
+* _(Spring Boot)_ After adding Spring Boot configuration processor editor automatically becomes aware of new properties metadata.
+* _(Eclipse)_ Boot launch config editor 'override properties' now uses full-featured embedded properties editor. It provides content-assist and validation of property names and types.
+* _(Eclipse)_ Convert properties to yaml action now available from editor context menu.
+* _(Eclipse)_ Bugfix: Toggle comment CTRL+/ not working in generic .properties editor
+* _(General)_ Various bugfixes for bugs causing language servers to hang and become unresponsive.
 
 ## 2018-10-31 (4.0.1 RELEASE)
 
