@@ -1,3 +1,15 @@
+## 2019-02-21 (4.1.2 RELEASE)
+
+* (Spring Boot) improved live hover information for `@Value` annotation ([#177](https://github.com/spring-projects/sts4/issues/177))
+* (Spring Boot) performance improvement to further reduce the CPU load when checking processes for live hovers ([#140](https://github.com/spring-projects/sts4/issues/140))
+* (Spring Boot) property completion now works for `.yaml` files as well ([#191](https://github.com/spring-projects/sts4/issues/191))
+* (Concourse) fixed: Concourse extension doesn't know about tag_file for docker-image resource ([#197](https://github.com/spring-projects/sts4/issues/197))
+* (Concourse) fixed: concourse vs code extension not recognise YAML anchors, references, extend ([#58](https://github.com/spring-projects/sts4/issues/58))
+* (Concourse) fixed: Concourse extension confused by docker-image resource type ([#196](https://github.com/spring-projects/sts4/issues/196))
+* (VSCode) fixed: "class" snippet is not available ([#192](https://github.com/spring-projects/sts4/issues/192))
+* (Eclipse) quick text search can be switched to non-modal mode ([#189](https://github.com/spring-projects/sts4/issues/189))
+* (Eclipse) quick text search allows results to be filtered for certain file types ([#185](https://github.com/spring-projects/sts4/issues/185))
+
 ## 2019-01-24 (4.1.1 RELEASE)
 
 #### Contributions
