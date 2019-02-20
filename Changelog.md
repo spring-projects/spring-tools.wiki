@@ -1,14 +1,29 @@
 ## 2019-02-21 (4.1.2 RELEASE)
 
-* (Spring Boot) improved live hover information for `@Value` annotation ([#177](https://github.com/spring-projects/sts4/issues/177))
+* (Spring Boot) new: live hover information for `@Value` annotations ([#177](https://github.com/spring-projects/sts4/issues/177))
+* (Spring Boot) new: property completion now works for `.yaml` files as well ([#191](https://github.com/spring-projects/sts4/issues/191))
+* (Spring Boot) new: bean symbols from XML config files now include exact location information
+* (Spring Boot) new: bean symbols from XML config files now generated for beans without a bean ID, too
 * (Spring Boot) performance improvement to further reduce the CPU load when checking processes for live hovers ([#140](https://github.com/spring-projects/sts4/issues/140))
-* (Spring Boot) property completion now works for `.yaml` files as well ([#191](https://github.com/spring-projects/sts4/issues/191))
+* (Spring Boot) fixed: navigate to resource in live hovers for apps running on CF works again
+* (Spring Boot) fixed: ConcurrentModificationException while retrieving symbols from language server
+* (Spring Boot) fixed: search for symbols in project now happens on the server side to avoid no project-related symbols showing up on the client side before you start typing in a query
+
 * (Concourse) fixed: Concourse extension doesn't know about tag_file for docker-image resource ([#197](https://github.com/spring-projects/sts4/issues/197))
 * (Concourse) fixed: concourse vs code extension not recognise YAML anchors, references, extend ([#58](https://github.com/spring-projects/sts4/issues/58))
 * (Concourse) fixed: Concourse extension confused by docker-image resource type ([#196](https://github.com/spring-projects/sts4/issues/196))
+* (Concourse) fixed: valid uri's are flagged as errors in git resource ([#194](https://github.com/spring-projects/sts4/issues/194))
 * (VSCode) fixed: "class" snippet is not available ([#192](https://github.com/spring-projects/sts4/issues/192))
-* (Eclipse) quick text search can be switched to non-modal mode ([#189](https://github.com/spring-projects/sts4/issues/189))
-* (Eclipse) quick text search allows results to be filtered for certain file types ([#185](https://github.com/spring-projects/sts4/issues/185))
+
+* (Eclipse) new: quick text search can be switched to non-modal mode ([#189](https://github.com/spring-projects/sts4/issues/189))
+* (Eclipse) new: quick text search allows results to be filtered for certain file types ([#185](https://github.com/spring-projects/sts4/issues/185))
+* (Eclipse) new: boot dashboards live beans view allows navigation to types and resources
+* (Eclipse) new: navigate to symbol dialog now shows the mode it is in (symbols in workspace, project, file)
+* (Eclipse) fixed: startup performance regression found in early builds on Eclipse 4.11
+* (Eclipse) fixed: jumping to symbols from XML config files now works and selects the right range in the XML source editor
+
+
+
 
 ## 2019-01-24 (4.1.1 RELEASE)
 
