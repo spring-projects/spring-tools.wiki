@@ -4,19 +4,19 @@ This guides you through the various installation steps for the STS4 components o
 
 Download the full featured Spring Tool Suite 4 distribution that has everything pre-installed:
 
-* [STS 4.1.2.RELEASE for Windows 64bit](http://download.springsource.com/release/STS4/4.1.2.RELEASE/dist/e4.10/spring-tool-suite-4-4.1.2.RELEASE-e4.10.0-win32.win32.x86_64.zip)
-* [STS 4.1.2.RELEASE for macOS 64bit](http://download.springsource.com/release/STS4/4.1.2.RELEASE/dist/e4.10/spring-tool-suite-4-4.1.2.RELEASE-e4.10.0-macosx.cocoa.x86_64.dmg)
-* [STS 4.1.2.RELEASE for Linux/GTK 64bit](http://download.springsource.com/release/STS4/4.1.2.RELEASE/dist/e4.10/spring-tool-suite-4-4.1.2.RELEASE-e4.10.0-linux.gtk.x86_64.tar.gz)
+* [STS 4.1.2.RELEASE for Windows 64bit](https://download.springsource.com/release/STS4/4.1.2.RELEASE/dist/e4.10/spring-tool-suite-4-4.1.2.RELEASE-e4.10.0-win32.win32.x86_64.zip)
+* [STS 4.1.2.RELEASE for macOS 64bit](https://download.springsource.com/release/STS4/4.1.2.RELEASE/dist/e4.10/spring-tool-suite-4-4.1.2.RELEASE-e4.10.0-macosx.cocoa.x86_64.dmg)
+* [STS 4.1.2.RELEASE for Linux/GTK 64bit](https://download.springsource.com/release/STS4/4.1.2.RELEASE/dist/e4.10/spring-tool-suite-4-4.1.2.RELEASE-e4.10.0-linux.gtk.x86_64.tar.gz)
 
 Alternatively, you can install Spring Tools 4 for Eclipse components into an existing Eclipse install. You need the latest Eclipse 2018-12 release as a prerequisite in this case (download Eclipse 2018-12 from here: https://www.eclipse.org/downloads/packages). There is also an easy access update available for the latest Eclipse 2019-03 milestone builds, in case you would like to install Spring Tools 4 into Eclipse 2019-03 (4.11).
 
 * Choose `Install New Software` in Eclipse and use this p2 repository URL:
-  * Eclipse 4.10: http://download.springsource.com/release/TOOLS/sts4/update/e4.10/
-  * Eclipse 4.11: http://download.springsource.com/release/TOOLS/sts4/update/e4.11/
+  * Eclipse 4.10: https://download.springsource.com/release/TOOLS/sts4/update/e4.10/
+  * Eclipse 4.11: https://download.springsource.com/release/TOOLS/sts4/update/e4.11/
 * Select the main features you wish to install and proceed.
 
 * In addition to those p2 repositories, we also provide an additional one:
-  * http://download.springsource.com/release/TOOLS/sts4/update/latest/
+  * https://download.springsource.com/release/TOOLS/sts4/update/latest/
 
 This will provide you the latest Spring Tools 4 together with the latest Eclipse release and can be used to always stay on top of the latest Spring Tools 4 and the latest Eclipse version. Since it combines Spring Tools 4 and Eclipse release train repos, it is not recommended for manually installing Spring Tools 4.
 
@@ -38,7 +38,7 @@ More detailed instructions on installing extension from Visual Studio Marketplac
 ## Atom
 
 Download and Install latest Atom (any version >= 1.22)
-* [Atom](http://atom.io)
+* [Atom](https://atom.io)
 
 Atom packages can be installed through `Atom -> Preferences` - on `Settings` window, select `Install`. Atom packages may prompt you to install missing prerequisite Atom packages (i.e. `ide-ui` and/or `ide-java`). It's recommended that you choose to install them.
 
