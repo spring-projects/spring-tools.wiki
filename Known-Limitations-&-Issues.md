@@ -22,3 +22,6 @@
 
 * Navigation inside of live hovers broken in Atom
   * the navigation to bean definitions and types from within live hovers shows up, but doesn't work when clicking on the links, this is a known bug and we are working on it
+
+* Creating new task items in Mylyn doesn't save edits
+  * Installing the latest STS 4.1.2 version and using it with Mylyn causes the editor to create new Mylyn tasks to not save the edits anymore, but instead logging an exception. This is due to the bug in the LSP4E component. This issue here contains a description how to fix this without waiting for the next STS release: https://github.com/spring-projects/sts4/issues/207#issuecomment-469245551
