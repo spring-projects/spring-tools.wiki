@@ -11,5 +11,5 @@
   - [STS3 features in STS4](STS3-Features)
 * [FAQ](FAQ)
 * [Changelog](https://github.com/spring-projects/sts4/wiki/Changelog)
-* [Known Limitations & Issues](https://github.com/spring-projects/sts4/wiki/Known-Limitations)
+* [Known Limitations & Issues](https://github.com/spring-projects/sts4/wiki/Known-Limitations-&-Issues)
 * [Report an Issue](https://github.com/spring-projects/sts4/issues)
