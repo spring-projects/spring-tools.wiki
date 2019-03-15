@@ -40,9 +40,9 @@ There are bean definitions without annotations such as Spring Data Repository be
 
 Clicking on the bean entry in the list navigates to the position in the source code resource where the bean is defined.
 
-### Bean definitions from Spring XML config files
+### Bean definitions from Spring XML config files _(new in 4.1.1)_
 
-As with version 4.1.1 the Spring Tools 4 are able to parse Spring XML config files for bean definitions. Therefore all XML files in the workspace are scanned and analyzed for Spring bean definitions. At the moment only direct bean definitions in the style of:
+Spring Tools 4 are able to parse Spring XML config files for bean definitions. Therefore all XML files in the workspace are scanned and analyzed for Spring bean definitions. At the moment only direct bean definitions in the style of:
 
 ```
     <bean id="name" class="org.test.TheClassOfTheBean"/>
@@ -72,3 +72,22 @@ Clicking on the Request Mapping entry in the list navigates to the position in t
 * `//` shows all request mappings of all running Spring Boot apps and opens a browser for the selected endpoint (this only works in the global 'go to symbol' view - after pressing Cmd-6 twice)
 
 [[/images/live-rm-symbol-nav-eclipse.png|Live Request Mapping symbols]]
+
+## Additional options _(new in 4.2.0)_
+
+If you are working with large workspaces and are observing large amounts of memory being used by the language server process behind the scenes, you have two new options to deal with this situation:
+
+* if you are running on Eclipse, you can pass custom VM arguments to that process to that JVM to consume more heap.
+* using the same mechanism, you can set `-Dboot.ls.symbols.ignoreMethodBodies=true`. This reduces the amount of heap that is used by the parser while scanning the workspace for symbols quite significantly. The downside of this is that, when using this option, the language server will not look into method bodies anymore to identify Webflux route definitions.
+
+In addition to that the new cache mechanism will also help in this situation, see the next section.
+
+## Caching _(new in 4.2.0)_
+
+The symbol indexing infrastructure uses a cache now to store and retrieve generated symbols across language server startups. That means, as long as you don't change the projects or the files, the next time the language server starts up, all the symbols will be retrieved from a cache and no source code parsing will happen.
+
+The cache will be invalidated (on a per-project base) automatically whenever libraries on the classpath of that project change or source files inside of the project change. This causes the symbol indexer to re-index the project (and update the cache).
+
+The cached data is stored in the `~/.sts4/.symbolCache/` directory. You will see a bunch of JSON files appearing in that directory once the indexer stores the cache. The mechanism tries to delete outdated data from that directory automatically, but in case something goes wrong, feel free to wipe out the cache directory manually.
+
+The cache is enabled by default. You can switch it off by passing `-Dboot.ls.symbols.caching.enabled=false` to the language server.
