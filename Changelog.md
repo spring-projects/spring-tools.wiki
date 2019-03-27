@@ -1,4 +1,4 @@
-## 2019-03-21 (4.2.0 RELEASE)
+## 2019-03-28 (4.2.0 RELEASE)
 
 * _(Spring Boot)_ new: Allow configuration of VM arguments for LSP process "PropertiesLauncher" ([#211](https://github.com/spring-projects/sts4/issues/211))
 * _(Spring Boot)_ performance: major performance improvements to symbol indexing infrastructure by caching created symbols across language server starts
