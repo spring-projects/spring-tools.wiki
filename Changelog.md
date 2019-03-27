@@ -5,6 +5,7 @@
 * _(Spring Boot)_ performance: replaced internal type indexing with communication to JDT (language server) to save time and memory spend for keeping our own type index
 * _(Eclipse)_ new: distribution updated to Eclipse 2019-03
 * _(Eclipse)_ new: enables Spring JMX support now by default in Spring Boot launch configs
+* _(Eclipse)_ fixed: bug that caused language servers (especially live hovers) to be totally out-of-sync when editing java source code
 * _(Eclipse)_ fixed: several limitations for live beans navigating to bean types and bean resources
 * _(Eclipse)_ fixed: eclipse 4.10 install sts4 4.1.2,all source java class Ctrl+left mouse button will fail ([#205](https://github.com/spring-projects/sts4/issues/205))
 * _(Eclipse)_ fixed: Plug-in "org.springframework.ide.eclipse.boot.wizard" was unable to instantiate class ([#202](https://github.com/spring-projects/sts4/issues/202))
