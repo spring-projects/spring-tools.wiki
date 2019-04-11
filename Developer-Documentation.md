@@ -1,5 +1,11 @@
 This page contains useful information for integrating the Spring Boot language server into another client that supports the language server protocol.
 
+## Where to get the released language server JAR file from?
+tbd
+
+## Where to get the JDT-LS extension bundle from?
+tbd
+
 ## VM options recommendations for launching the server
 tbd
 
