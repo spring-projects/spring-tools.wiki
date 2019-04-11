@@ -9,7 +9,12 @@ We plan to publish the language server itself as a standard Maven artifact in th
 Same as above.
 
 ## VM options recommendations for launching the server
-tbd
+
+Here are the options we use for launching the Spring Boot language server:
+- from within Eclipse:
+https://github.com/spring-projects/sts4/blob/master/eclipse-language-servers/org.springframework.tooling.boot.ls/src/org/springframework/tooling/boot/ls/SpringBootLanguageServer.java#L47
+- from within Visual Studio Code: tbd
+- from within Theia: tbd
 
 ## Supported Protocol API (version and methods)
 tbd
