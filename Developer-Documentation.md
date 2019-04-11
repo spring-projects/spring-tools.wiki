@@ -1,10 +1,10 @@
 This page contains useful information for integrating the Spring Boot language server into another client that supports the language server protocol.
 
 ## Where to get the released language server JAR file from?
-tbd
+We plan to publish the language server itself as a standard Maven artifact in the future, but that hasn't been done yet. So the easiest way to grab the latest version of the Spring Boot language server is to download the `.vsix' file of the `Spring Boot Tools` extension for Visual Studio Code (there is a link on the VSCode marketplace entry to download the extension in the `Resources` section). Once you have the `.vsix` file, you can extract it (it is a ZIP file) and find the spring-boot-language-server JAR file inside.
 
 ## Where to get the JDT-LS extension bundle from?
-tbd
+Same as above.
 
 ## VM options recommendations for launching the server
 tbd
