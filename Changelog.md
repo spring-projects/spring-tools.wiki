@@ -6,7 +6,7 @@
 * _(Spring Boot)_ new: content-assist for bean references in property definitions in Spring XML config files (very rough early cut, needs a lot more work on proposal content, number of proposals, and sorting)
 * _(Spring Boot)_ improvement: limit the number of XML files that are scanned for bean symbols, output folders now ignored
 * _(Spring Boot)_ fixed: Ctrl-click in Java editor in Eclipse wasn't working due to issue with hyperlink detector
-* _(Eclipse)_ fixed: ([#275](https://github.com/spring-projects/sts4/issues/275))
+* _(Eclipse)_ fixed: empty property values in custom properties not set when launching boot apps ([#275](https://github.com/spring-projects/sts4/issues/275))
 * _(Eclipse)_ fixed: content-assist doesn't activate (restart) old language servers anymore
 * _(Eclipse)_ fixed: Double click on any Live Beans Graph node yields to NullPointerException ([#300](https://github.com/spring-projects/spring-ide/issues/300))
 * _(VSCode, Atom, Theia)_ improvement: JVM args can now be configured for language server processes
