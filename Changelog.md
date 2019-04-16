@@ -1,5 +1,6 @@
 ## 2019-04-18 (4.2.1 RELEASE)
 
+* _(all language servers)_ performance: language server startup time reduced
 * _(Spring Boot)_ performance: additional performance and memory footprint improvements to symbol indexing, eats now less memory and is faster while doing the initial indexing run
 * _(Spring Boot)_ new: content-assist for bean types in Spring XML config files
 * _(Spring Boot)_ new: content-assist for property names in Spring XML config files
