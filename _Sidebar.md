@@ -17,5 +17,4 @@
 * [Developer Documentation](Developer-Documentation)
  - STS4 Language Server Protocol Extensions
    - [Miscellaneous Messages](Misc-Messages)
-   - Java Messages
- - [STS4 LSP Extensions](STS4-LSP-Extensions)
+   - [Java Messages](Java-Messages)
