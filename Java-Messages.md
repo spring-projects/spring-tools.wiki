@@ -13,3 +13,77 @@ interface JavaDataParams {
 #### Response
 - result: `MarkupContent` defined by LSP
 
+# `sts/javaType` request
+Request send to client to get the Java type detailed data.
+#### Request
+- method: `sts/javaType`
+- params: `JavaDataParams` defined as follows:
+```
+interface JavaDataParams {
+  projectUri: string; // Java project URI
+  bindingKey: string; // Java artifact binding key which is "binary name" of the artifact, e.g. for java.util.List it is Ljava/util/List;
+  lookInOtherProjects: boolean; // If type cannot be found in the project specified by the URI look in the whole workspace
+}
+```
+#### Response
+- result: `TypeData` defined below
+```
+interface TypeData {
+  name: string; // name of the type not fully qualified
+  handleIdentifier: string; // JDT identifier handle (may not be necessary, currently unused)
+  label: string; // Type's label to display in the UI
+
+  declaringType: string; // Declaring type (in case of the current type being a nested type) binding key
+  flags: number; // Java flags (access data such private/public/protected would be here, abstract or concrete etc)
+
+  fqName: string; // Fully qualified name of the type
+  clazz: boolean; // Is type a class?
+  annotation: boolean; // Is type an annotation?
+  interfaze: boolean; // Is type an interface?
+  enam: boolean; // Is type an enum?
+  superClassName: string; // Name of the superclass (non fully qualified) or undefined if there isn't any (currently unused)
+  superInterfaceNames: string[]; // Names of the super intefaces (non fully qualified) or undefined if there isn't any (currently unused)
+
+  bindingKey: string; // Java type binding key, i.e. Ljava/util/List;
+  fields: FieldData[]; // Type fields data
+  methods: MethodData[]; // Type methods data
+  annotations: AnnotationData[]; // Type annotations data
+  classpathEntry: ClasspathEntryData; // Type's classpath entry data
+}
+```
+```
+interface FieldData {
+  name: string; // name of the type not fully qualified
+  handleIdentifier: string; // JDT identifier handle (may not be necessary, currently unused)
+  label: string; // Type's label to display in the UI
+
+  declaringType: string; // Declaring type (in case of the current type being a nested type) binding key
+  flags: number; // Java flags (access data such private/public/protected would be here, abstract or concrete etc)
+
+  bindingKey: string; // Java field binding key, i.e. Ljava/util/AbstractList;.modCount)I
+  type: JavaTypeData; // Field type data
+  enumConstant: boolean; // Is field enum constant?
+  annotations: AnnotationData[]; // Field's annotations data
+}
+```
+```
+interface MethodData {
+  name: string; // name of the type not fully qualified
+  handleIdentifier: string; // JDT identifier handle (may not be necessary, currently unused)
+  label: string; // Type's label to display in the UI
+
+  declaringType: string; // Declaring type (in case of the current type being a nested type) binding key
+  flags: number; // Java flags (access data such private/public/protected would be here, abstract or concrete etc)
+
+  bindingKey: string; // Java method binding key, i.e. Ljava/util/Map;.size()I
+  constructor: boolean; // Is constructor method?
+  returnType: JavaTypeData; // Method return type
+  parameters: JavaTypeData[]; // parameter types (and order)
+  annotations: AnnotationData[]; // method annotations data
+}
+```
+```
+interface AnnotationData {
+}
+```
+
