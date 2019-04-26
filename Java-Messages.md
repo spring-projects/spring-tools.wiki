@@ -84,6 +84,32 @@ interface MethodData {
 ```
 ```
 interface AnnotationData {
+  name: string; // name of the type not fully qualified
+  handleIdentifier: string; // JDT identifier handle (may not be necessary, currently unused)
+  label: string; // Type's label to display in the UI
+
+  fqName: string; // Annotations' fully qualified name
+  valuePairs: {}; // Annotation's key value pairs string -> string
 }
 ```
-
+```
+interface ClasspathEntryData {
+  module: string; // Java module name, i.e. java.base
+  entry: CPE; // Classpath entry
+}
+```
+```
+interface CPE {
+  kind: 'source' | 'binary'; // Entry kind: source or binary
+  path: string; // Entry file path (might be changed to URL)
+  outputFolder: string; // Entry output folder for the case of the source entry
+  sourceContainerUrl: string; // Source container URL. Either JAR url or source folder
+  javadocContainerUrl: string; // Javadoc container URL. Either javadoc JAR or URL of the javadoc site (may not be useful)
+  isSystem: boolean; // Is entry a system entry, i.e. a JRE/JDK jar
+  isOwn: boolean; // Does classpath entry belong to the project? Might be a folder from another project in the workspace
+}
+```
+```
+interface JavaTypeData {
+}
+```
