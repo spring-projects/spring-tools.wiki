@@ -2,11 +2,13 @@ Spring Boot LS requires quite a bit of "Java knowledge" such as search for type 
 * commons-java (jandex part of it)
 * commons-maven
 * commons-gradle
+
 Having the support for Java indexing, search etc in the STS LS isn't ideal since this is the duplication of a Java LS or Eclipse JDT features. Therefore, it'd be nice to get all java data either straight from JDT LS or JDT in the Eclipse client case.
 
 Once communication with JDT LS via the client has been implemented (See Communication with JDT LS) it became possible to extend the LSP protocol with messages aimed to retrieve necessary Java data for the Spring Boot LS. There are two implementation for retrieving "Java Knowledge" that coexist in the project:
 * JDT/JDT LS communication via LSP extension
 * Legacy in-house developed implementation with Jandex indexing
+
 The Spring Boot LS decides which implementation to use at runtime based on the success of `sts/addClasspathListsner` message (See [sts/addClasspathListener](#stsadddclasspathlistsner)). If the request comes back with an error the Legacy implementation is used, otherwise the new LSP extension implementation used.
 
 # Switching to LSP Extension Implementation
