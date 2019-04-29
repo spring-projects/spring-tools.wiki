@@ -45,7 +45,7 @@ Requests the client the Java artifact link text suitable for showing in the clie
 - method: `sts/javadocHoverLink`
 - params: `JavaDataParams` (See [JavaDataParams](#javadataparams))
 #### Response
-- result: `java.lang.String` - the hyperlink URI/URL
+- result: `string` - the hyperlink URI/URL
 
 # `sts/javaLocation`
 Requests the client the LSP `Location` of the definition of a Java artifact given by its binding key
@@ -62,6 +62,30 @@ Requests the client the search results for java type given a search query with `
 - params: `JavaSearchParams` (See [JavaSearchParams](#javasearchparams))
 #### Response
 - result: `TypeDescriptorData[]` (See [TypeDescriptorData](#typedescriptordata))
+
+# `sts/javaSearchPackages`
+Requests the client the search results for java package given a search query with `JavaSearchParams`
+#### Request
+- method: `sts/javaSearchPackages`
+- params: `JavaSearchParams` (See [JavaSearchParams](#javasearchparams))
+#### Response
+- result: `string[]` package names
+
+# `sts/javaSubTypes`
+Requests the client all sub types of a given Java type
+#### Request
+- method: `sts/javaSubTypes`
+- params: `JavaTypeHierarchyParams` (See [JavaTypeHierarchyParams](#javatypehierarchyparams))
+#### Response
+- result: `TypeDescriptorData[]` (See [TypeDescriptorData](#typedescriptordata)) All subtypes data
+
+# `sts/javaSuperTypes`
+Requests the client all super types of a given Java type
+#### Request
+- method: `sts/javaSuperTypes`
+- params: `JavaTypeHierarchyParams` (See [JavaTypeHierarchyParams](#javatypehierarchyparams))
+#### Response
+- result: `TypeDescriptorData[]` (See [TypeDescriptorData](#typedescriptordata)) All super types data
 
 # Data Types 
 Data types used across STS4 LSP extensions messages.
@@ -216,5 +240,14 @@ interface TypeDescriptorData {
   enam: boolean; // Is type an enum?
   superClassName: string; // Name of the superclass (non fully qualified) or undefined if there isn't any (currently unused)
   superInterfaceNames: string[]; // Names of the super intefaces (non fully qualified) or undefined if there isn't any (currently unused)
+}
+```
+
+#### `JavaTypeHierarchyParams`
+```
+interface JavaTypeHierarchyParams {
+  projectUri: string; // project URI
+  fqName: string; // Fully qualified name of a Java type
+  includeFocusType: boolean; // Include the current type in the the hierarchy response
 }
 ```
