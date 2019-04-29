@@ -21,10 +21,23 @@ Start with implementing handlers for `sts/addClasspathListener` and `sts/removeC
 The above messages should be implemented the last
 
 Next LSP extension Java messages to implement would be:
-- `sts/javaLocation` - used for hyper links in Boot property files (Ctrl-Click)
-- `sts/javadocHoverLink` - used in Live bean hovers to navigate to bean definition or type
-- `sts/javadoc` - used in Boot property hovers where property key corresponds to a Java setter or field
 
+`sts/javadoc` - used in Boot property hovers where property key corresponds to a Java setter or field.
+The `JdtLsJavadocProvider` is hooked to this request message. This provider starts being used once `sts/addClasspathListener` and `sts/removeClasspathListener` are implemented and functional.
+
+`sts/javaLocation` - used for hyper links in Boot property files (Ctrl-Click)
+See `org.springframework.ide.vscode.boot.java.links.JavaElementLocationProvider` interface on the Spring Boot LS side. Once the request message is implemented on the client ensure `JavaServerElementLocationProvider` for the client type is created in `BootLanguagServerBootApp` class.
+
+`sts/javadocHoverLink` - used in Live bean hovers to navigate to bean definition or type.
+See `org.springframework.ide.vscode.boot.java.links.SourceLinks` interface on the Spring Boot LS side. Once the request message is implemented ensure `JavaServerSourceLinks` for the client type is created in `SourceLinkFactory` class.
+
+Finally, implement the Java search request messages:
+- `sts/javaType`
+- `sts/javaSearchTypes`
+- `sts/javaSearchPackages`
+- `sts/javaSubTypes`
+- `sts/javaSuperTypes`
+These may need to be fine tuned for performance as Java searches are time consuming. Be prepared to cache the first N results for wide searches. When implementing these make sure Boot property `languageserver.boot.enable-jandex-index` is switched to `false` or removed from LS JAR launch arguments.
 
 # `sts/addClasspathListener`
 Request to register a classpath listener with special unique `string` id on the client. The client then sends notifications to the LS that registered the listener in a form of LSP `workspace/executeCommand` request sent from the client (See [workspace/ExecuteCommand](https://microsoft.github.io/language-server-protocol/specification#workspace_executeCommand), with LSPs `ExecuteCommandParams` data, where:
