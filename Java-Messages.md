@@ -134,7 +134,7 @@ interface JavaTypeData {
 The `extras` map is used for keeping detailed data for complex types such as parameterized types, arrays, etc.
 Arrays expected to have:
 - `"dimensions"` key with integer value
-- `"component"' key with `JavaTypeData` value of the erasure type
+- `"component"` key with `JavaTypeData` value of the erasure type
 Parameterized types expected to have:
 - `"owner"` key with `JavaTypeData` value of the erasure type
 - `"arguments"` key with `JavaTypeData[]` value for argument types
