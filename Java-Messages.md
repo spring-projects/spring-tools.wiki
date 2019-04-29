@@ -5,7 +5,7 @@ Spring Boot LS requires quite a bit of "Java knowledge" such as search for type 
 
 Having the support for Java indexing, search etc in the Spring Boot LS isn't ideal since this is the duplication of a Java LS or Eclipse JDT features. Therefore, it'd be nice to get all java data either straight from JDT LS or JDT in the Eclipse client case.
 
-Once communication with JDT LS via the client has been implemented (See [Communication with JDT LS]()) it became possible to extend the LSP protocol with messages aimed to retrieve necessary Java data for the Spring Boot LS. There are two implementation for retrieving "Java Knowledge" that coexist in the project at the moment:
+Once communication with JDT LS via the client has been implemented (See [Communication with JDT LS](https://github.com/spring-projects/sts4/wiki/Developer-Documentation)) it became possible to extend the LSP protocol with messages aimed to retrieve necessary Java data for the Spring Boot LS. There are two implementation for retrieving "Java Knowledge" that coexist in the project at the moment:
 * JDT/JDT LS communication via LSP extension
 * Legacy in-house developed implementation with Jandex indexing (will be removed in the future)
 
