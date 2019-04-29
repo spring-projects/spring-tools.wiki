@@ -1,5 +1,18 @@
 # `sts/addClasspathListener`
-Request to register a classpath listener on the client
+Request to register a classpath listener with special unique `string` id on the client. The client then sends notifications to the LS that registered the listener in a form of LSP `workspace/executeCommand` request sent from the client (See [workspace/ExecuteCommand](https://microsoft.github.io/language-server-protocol/specification#workspace_executeCommand), with LSPs `ExecuteCommandParams` data, where:
+- `id` property is the registered listener id
+- `arguments` is the list of classpath data for a project defined as follows:
+  1. Project URI `string`
+  2. Project name `string`
+  3. Is deleted `boolean`
+  4. The classpath of type `Classpath` defined below
+```
+interface Classpath {
+  entries: CPE[]
+}
+```
+(See [CPE](#cpe) for details on classpath entry data format)
+
 #### Request
 - method: `sts/addClasspathListener`
 - params: `ClasspathListenerParams` defined below
