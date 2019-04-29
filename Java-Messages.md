@@ -9,7 +9,7 @@ Once communication with JDT LS via the client has been implemented (See Communic
 * JDT/JDT LS communication via LSP extension
 * Legacy in-house developed implementation with Jandex indexing
 
-The Spring Boot LS decides which implementation to use at runtime based on the success of `sts/addClasspathListsner` message (See [sts/addClasspathListener](#stsadddclasspathlistsner)). If the request comes back with an error the Legacy implementation is used, otherwise the new LSP extension implementation used.
+The Spring Boot LS decides which implementation to use at runtime based on the success of `sts/addClasspathListsner` message (See [sts/addClasspathListener](#stsaddclasspathlistsner)). If the request comes back with an error the Legacy implementation is used, otherwise the new LSP extension implementation used.
 
 # Switching to LSP Extension Implementation
 Start with implementing handlers for `sts/addClasspathListener` and `sts/removeClasspathListener` request messages on the client. These messages are the central point as they allow LS to track Java projects with their classpath and decide which of them are Spring Boot projects with which the Spring Boot LS tooling should be working. Debug `ClasspathListenerManager` on the LS side to ensure classpath listener is working by verifying that classpath changes are received on the LS at proper times and handled appropriately (`ClasspathListenerManager#addClasspathListener(...)`). Set `languageserver.boot.enable-jandex-index=true` Boot property. Thus, Jandex index would be used to index Java projects making Java search still work regardless of the following LSP extension messages not yet implemented:
