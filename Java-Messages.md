@@ -109,7 +109,7 @@ interface ClasspathEntryData {
 }
 ```
 
-#### Classpath Entry
+#### `CPE`
 Single classpath entry data. Either JAR file or a folder.
 ```
 interface CPE {
