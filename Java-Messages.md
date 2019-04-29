@@ -51,6 +51,9 @@ interface TypeData {
   classpathEntry: ClasspathEntryData; // Type's classpath entry data
 }
 ```
+(See data types for more details)
+
+# Data Types 
 ```
 interface FieldData {
   name: string; // name of the type not fully qualified
@@ -111,5 +114,35 @@ interface CPE {
 ```
 ```
 interface JavaTypeData {
+ kind: JavaTypeKind; // Kind of java type: class, interface, primitive, etc.
+ name: string; // Type name ('B', 'I', 'Z', etc. for primitive types)
+ extras: {}; // Extra data for the type in key-value form
+}
+```
+The `extras` map is used for keeping detailed data for complex types such as parameterized types, arrays, etc.
+Arrays expected to have:
+- `"dimensions"` key with integer value
+- `"component"' key with `JavaTypeData` value of the erasure type
+Parameterized types expected to have:
+- `"owner"` key with `JavaTypeData` value of the erasure type
+- `"arguments" key with `JavaTypeData[]` value for argument types
+
+```
+enum JavaTypeKind {
+  CLASS,
+  ARRAY,
+  PARAMETERIZED,
+  TYPE_VARIABLE,
+  WILDCARD,
+  VOID,
+  INT,
+  CHAR,
+  BOOLEAN,
+  FLOAT,
+  BYTE,
+  DOUBLE,
+  LONG,
+  SHORT,
+  UNRESOLVED
 }
 ```
