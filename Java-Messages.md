@@ -18,13 +18,7 @@ Request send to client to get the Java type detailed data.
 #### Request
 - method: `sts/javaType`
 - params: `JavaDataParams` defined as follows:
-```
-interface JavaDataParams {
-  projectUri: string; // Java project URI
-  bindingKey: string; // Java artifact binding key which is "binary name" of the artifact, e.g. for java.util.List it is Ljava/util/List;
-  lookInOtherProjects: boolean; // If type cannot be found in the project specified by the URI look in the whole workspace
-}
-```
+
 #### Response
 - result: `TypeData` defined below
 ```
@@ -51,9 +45,21 @@ interface TypeData {
   classpathEntry: ClasspathEntryData; // Type's classpath entry data
 }
 ```
-(See [data types](#data-types) for more details)
+(See [FieldData](#field-data) for more details)
 
 # Data Types 
+Data types used across STS4 LSP extensions messages.
+#### `JavaDataParams`
+```
+interface JavaDataParams {
+  projectUri: string; // Java project URI
+  bindingKey: string; // Java artifact binding key which is "binary name" of the artifact, e.g. for java.util.List it is Ljava/util/List;
+  lookInOtherProjects: boolean; // If type cannot be found in the project specified by the URI look in the whole workspace
+}
+```
+
+#### `FieldData`
+Java field information sent from the client to STS LS
 ```
 interface FieldData {
   name: string; // name of the type not fully qualified
@@ -69,6 +75,9 @@ interface FieldData {
   annotations: AnnotationData[]; // Field's annotations data
 }
 ```
+
+#### `MethodData`
+Java method data sent from the client to STS LS
 ```
 interface MethodData {
   name: string; // name of the type not fully qualified
@@ -85,6 +94,9 @@ interface MethodData {
   annotations: AnnotationData[]; // method annotations data
 }
 ```
+
+#### `AnnotationData`
+Java annotation data sent from the client to STS LS
 ```
 interface AnnotationData {
   name: string; // name of the type not fully qualified
@@ -95,12 +107,18 @@ interface AnnotationData {
   valuePairs: {}; // Annotation's key value pairs string -> string
 }
 ```
+
+#### `ClasspathEntryData`
+Java Classpath entry data sent from the client to STS LS
 ```
 interface ClasspathEntryData {
   module: string; // Java module name, i.e. java.base
   entry: CPE; // Classpath entry
 }
 ```
+
+#### Classpath Entry
+Single classpath entry data. Either JAR file or a folder.
 ```
 interface CPE {
   kind: 'source' | 'binary'; // Entry kind: source or binary
@@ -112,6 +130,8 @@ interface CPE {
   isOwn: boolean; // Does classpath entry belong to the project? Might be a folder from another project in the workspace
 }
 ```
+
+#### `JavaTypeData`
 ```
 interface JavaTypeData {
  kind: JavaTypeKind; // Kind of java type: class, interface, primitive, etc.
@@ -127,6 +147,7 @@ Parameterized types expected to have:
 - `"owner"` key with `JavaTypeData` value of the erasure type
 - `"arguments" key with `JavaTypeData[]` value for argument types
 
+#### `JavaTypeKind`
 ```
 enum JavaTypeKind {
   CLASS,
