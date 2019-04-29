@@ -1,3 +1,29 @@
+Spring Boot LS requires quite a bit of "Java knowledge" such as search for type given fully qualified name, access getters/setters on a java type, javadoc for various Java artifacts etc. At first support for "Java knowledge" ourselves has been implemented on STS LS side with the following projects in `commons`:
+* commons-java (jandex part of it)
+* commons-maven
+* commons-gradle
+Having the support for Java indexing, search etc in the STS LS isn't ideal since this is the duplication of a Java LS or Eclipse JDT features. Therefore, it'd be nice to get all java data either straight from JDT LS or JDT in the Eclipse client case.
+
+Once communication with JDT LS via the client has been implemented (See Communication with JDT LS) it became possible to extend the LSP protocol with messages aimed to retrieve necessary Java data for the Spring Boot LS. There are two implementation for retrieving "Java Knowledge" that coexist in the project:
+* JDT/JDT LS communication via LSP extension
+* Legacy in-house developed implementation with Jandex indexing
+The Spring Boot LS decides which implementation to use at runtime based on the success of `sts/addClasspathListsner` message (See [sts/addClasspathListener](#stsadddclasspathlistsner)). If the request comes back with an error the Legacy implementation is used, otherwise the new LSP extension implementation used.
+
+# Switching to LSP Extension Implementation
+Start with implementing handlers for `sts/addClasspathListener` and `sts/removeClasspathListener` request messages on the client. These messages are the central point as they allow LS to track Java projects with their classpath and decide which of them are Spring Boot projects with which the Spring Boot LS tooling should be working. Debug `ClasspathListenerManager` on the LS side to ensure classpath listener is working by verifying that classpath changes are received on the LS at proper times and handled appropriately (`ClasspathListenerManager#addClasspathListener(...)`). Set `languageserver.boot.enable-jandex-index=true` Boot property. Thus, Jandex index would be used to index Java projects making Java search still work regardless of the following LSP extension messages not yet implemented:
+- `sts/javaType`
+- `sts/javaSearchTypes`
+- `sts/javaSearchPackages`
+- `sts/javaSubTypes`
+- `sts/javaSuperTypes`
+The above messages should be implemented the last
+
+Next LSP extension Java messages to implement would be:
+- `sts/javaLocation` - used for hyper links in Boot property files (Ctrl-Click)
+- `sts/javadocHoverLink` - used in Live bean hovers to navigate to bean definition or type
+- `sts/javadoc` - used in Boot property hovers where property key corresponds to a Java setter or field
+
+
 # `sts/addClasspathListener`
 Request to register a classpath listener with special unique `string` id on the client. The client then sends notifications to the LS that registered the listener in a form of LSP `workspace/executeCommand` request sent from the client (See [workspace/ExecuteCommand](https://microsoft.github.io/language-server-protocol/specification#workspace_executeCommand), with LSPs `ExecuteCommandParams` data, where:
 - `id` property is the registered listener id
