@@ -18,7 +18,7 @@ Request send to client to get the Java type detailed data.
 #### Request
 - method: `sts/javaType`
 - params: `JavaDataParams` defined as follows:
-
+(See (JavaDataParams)[#javadataparams])
 #### Response
 - result: `TypeData` defined below
 ```
@@ -45,7 +45,7 @@ interface TypeData {
   classpathEntry: ClasspathEntryData; // Type's classpath entry data
 }
 ```
-(See [FieldData](#field-data) for more details)
+(See [FieldData](#fielddata), [MethodData](#methoddata), [AnnotationData](#annotationdata), [ClasspathEntryData](#classpathentrydata) for more details)
 
 # Data Types 
 Data types used across STS4 LSP extensions messages.
