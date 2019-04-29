@@ -7,7 +7,7 @@ Request sent to the client from the STS LS to get javadoc content in Markdown fo
 - result: `MarkupContent` defined by LSP
 
 # `sts/javaType` request
-Request send to client to get the Java type detailed data.
+Requests the client to send the Java type detailed data to STS LS.
 #### Request
 - method: `sts/javaType`
 - params: `JavaDataParams` (See [JavaDataParams](#javadataparams))
@@ -39,8 +39,33 @@ interface TypeData {
 ```
 (See [FieldData](#fielddata), [MethodData](#methoddata), [AnnotationData](#annotationdata), [ClasspathEntryData](#classpathentrydata) for more details)
 
+# `sts/javadocHoverLink`
+Requests the client the Java artifact link text suitable for showing in the client's hover control. The markdown hyperlink link part. It is the `jdt` URL in VSCode and Theia. The special javadoc hover URL in Eclipse. Clicking on such link in the hover control should navigate the user to the Java artifact definition. 
+#### Request
+- method: `sts/javadocHoverLink`
+- params: `JavaDataParams` (See [JavaDataParams](#javadataparams))
+#### Response
+- result: `java.lang.String` - the hyperlink URI/URL
+
+# `sts/javaLocation`
+Requests the client the LSP `Location` of the definition of a Java artifact given by its binding key
+#### Request
+- method: `sts/javaLocation`
+- params: `JavaDataParams` (See [JavaDataParams](#javadataparams))
+#### Response
+- result: LSP `Location` - Document and position in the document of the Java artifact definition in the source code
+
+# `sts/javaSearchTypes`
+Requests the client the search results for java type given a search query with `JavaSearchParams`
+#### Request
+- method: `sts/javaSearchTypes`
+- params: `JavaSearchParams` (See [JavaSearchParams](#javasearchparams))
+#### Response
+- result: `TypeDescriptorData[]` (See [TypeDescriptorData](#typedescriptordata))
+
 # Data Types 
 Data types used across STS4 LSP extensions messages.
+
 #### `JavaDataParams`
 ```
 interface JavaDataParams {
@@ -159,3 +184,19 @@ enum JavaTypeKind {
   UNRESOLVED
 }
 ```
+
+#### `JavaSearchParams`
+Parameter specifying a search query for Java artifact search
+```
+interface JavaSearchParams {
+  projectUri: string; // Project URI
+  term: string; // search term, "MyCl" (typically this entered by user)
+  includeBinaries: boolean; // Are JARs and .class files included in the search, i.e. dependency libs
+  includeSystemLibs: boolean; // Are JRE/JDK libs included in the search?
+  timeLimit: number; // Time limit on the search. Negative number means no time limit on the search
+  searchType: 'fuzzy'|'camelcase'; // Search "MyCl": Fuzzy -> "*m*y*C*l*", Camel-Case -> "My*Cl*"
+}
+```
+
+#### `TypeDescriptorData`
+The shorter version of `TypeData` from [sts/javaType]() response
