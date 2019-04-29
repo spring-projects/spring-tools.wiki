@@ -51,7 +51,7 @@ interface TypeData {
   classpathEntry: ClasspathEntryData; // Type's classpath entry data
 }
 ```
-(See data types for more details)
+(See [data types](#data-types) for more details)
 
 # Data Types 
 ```
