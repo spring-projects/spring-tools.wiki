@@ -15,6 +15,7 @@
 * [Known Limitations & Issues](https://github.com/spring-projects/sts4/wiki/Known-Limitations-&-Issues)
 * [Report an Issue](https://github.com/spring-projects/sts4/issues)
 * [Developer Documentation](Developer-Documentation)
+  - [Communication with JDT LS](Coomunication-with-JDT-LS)
 * STS4 Language Server Protocol Extensions
    - [Miscellaneous Messages](Misc-Messages)
    - [Java Messages](Java-Messages)
