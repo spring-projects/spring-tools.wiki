@@ -1,7 +1,7 @@
 Spring Boot LS requires quite a bit of "Java knowledge" such as search for type given fully qualified name, access getters/setters on a java type, javadoc for various Java artifacts etc. At first support for "Java knowledge" ourselves has been implemented on STS LS side with the following projects in `commons`:
-* commons-java (jandex part of it)
-* commons-maven
-* commons-gradle
+* `commons-java` (jandex part of it)
+* `commons-maven`
+* `commons-gradle`
 
 Having the support for Java indexing, search etc in the STS LS isn't ideal since this is the duplication of a Java LS or Eclipse JDT features. Therefore, it'd be nice to get all java data either straight from JDT LS or JDT in the Eclipse client case.
 
