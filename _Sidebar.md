@@ -16,6 +16,6 @@
 * [Report an Issue](https://github.com/spring-projects/sts4/issues)
 * [Developer Documentation](Developer-Documentation)
   - [Communication with JDT LS](Communication-with-JDT-LS)
-* STS4 Language Server Protocol Extensions
-   - [Miscellaneous Messages](Misc-Messages)
-   - [Java Messages](Java-Messages)
+  - STS4 Language Server Protocol Extensions
+     - [Miscellaneous Messages](Misc-Messages)
+     - [Java Messages](Java-Messages)
