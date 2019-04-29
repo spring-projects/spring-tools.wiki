@@ -17,7 +17,7 @@ interface JavaDataParams {
 Request send to client to get the Java type detailed data.
 #### Request
 - method: `sts/javaType`
-- params: `JavaDataParams` See (JavaDataParams)[#javadataparams]
+- params: `JavaDataParams` (See [JavaDataParams](#javadataparams))
 #### Response
 - result: `TypeData` defined below
 ```
