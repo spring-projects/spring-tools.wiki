@@ -12,7 +12,7 @@ interface Classpath {
 }
 ```
 (See [CPE](#cpe) for details on classpath entry data format)
-
+*Important.* As soon as the listener is registered the client is expected to send the data about project classpaths and then when that classpath changes or project becomes deleted. The classpath listsner also serves as project tracking tool to let STS LS know when new projects are created, old deleted and classpath of exisitng project changes.
 #### Request
 - method: `sts/addClasspathListener`
 - params: `ClasspathListenerParams` defined below
@@ -24,7 +24,7 @@ interface ClasspathListenerParams {
 #### Response
 - result `{}`, error if failed to register listener
 #### Important Notes
-If exception/error response is received on the LS then Spring Boot LS will start using the fallback mechanism to find Spring Boot Java Maven and Gradle projects and index their content with [Jandex](https://github.com/wildfly/jandex) index. This is not ideal since it'd duplicate the work Java LS or JDT is doing (an probably doing it better than us)
+If exception/error response is received on the LS then Spring Boot LS will start using the fallback mechanism to find Spring Boot Java Maven and Gradle projects and index their content with [Jandex](https://github.com/wildfly/jandex) index. This is not ideal since it'd duplicate the work Java LS or JDT is doing (and probably doing it better than us)
 
 
 
