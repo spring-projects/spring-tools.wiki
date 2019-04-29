@@ -1,3 +1,33 @@
+# `sts/addClasspathListener`
+Request to register a classpath listener on the client
+#### Request
+- method: `sts/addClasspathListener`
+- params: `ClasspathListenerParams` defined below
+```
+interface ClasspathListenerParams {
+  callbackCommandId: string; // id of the listener and command that client will execute on the LS that registered the listener. This unique id is generated on the LS before registering the listener
+}
+```
+#### Response
+- result `{}`, error if failed to register listener
+#### Important Notes
+If exception/error response is received on the LS then Spring Boot LS will start using the fallback mechanism to find Spring Boot Java Maven and Gradle projects and index their content with [Jandex](https://github.com/wildfly/jandex) index. This is not ideal since it'd duplicate the work Java LS or JDT is doing (an probably doing it better than us)
+
+
+
+# `sts/removeClasspathListener`
+Request to remove the classpath listener from the client
+#### Request
+- method: `sts/removeClasspathListener`
+- params: `ClasspathListenerParams` defined below
+```
+interface ClasspathListenerParams {
+  callbackCommandId: string; // id of the listener
+}
+```
+#### Response
+- result `{}`, error if failed
+
 # `sts/javadoc`
 Request sent to the client from the STS LS to get javadoc content in Markdown format for a Java artifact (type, method, field, etc)
 #### Request
