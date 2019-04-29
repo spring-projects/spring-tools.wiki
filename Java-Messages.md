@@ -18,6 +18,7 @@ Start with implementing handlers for `sts/addClasspathListener` and `sts/removeC
 - `sts/javaSearchPackages`
 - `sts/javaSubTypes`
 - `sts/javaSuperTypes`
+
 The above messages should be implemented the last
 
 Next LSP extension Java messages to implement would be:
