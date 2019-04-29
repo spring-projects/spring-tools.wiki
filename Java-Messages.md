@@ -1,4 +1,4 @@
-# `sts/javadoc` request
+# `sts/javadoc`
 Request sent to the client from the STS LS to get javadoc content in Markdown format for a Java artifact (type, method, field, etc)
 #### Request
 - method: `sts/javadoc`
@@ -6,7 +6,7 @@ Request sent to the client from the STS LS to get javadoc content in Markdown fo
 #### Response
 - result: `MarkupContent` defined by LSP
 
-# `sts/javaType` request
+# `sts/javaType`
 Requests the client to send the Java type detailed data to STS LS.
 #### Request
 - method: `sts/javaType`
@@ -199,4 +199,22 @@ interface JavaSearchParams {
 ```
 
 #### `TypeDescriptorData`
-The shorter version of `TypeData` from [sts/javaType]() response
+The shorter version of `TypeData` from [sts/javaType](#stsjavatype) response
+```
+interface TypeDescriptorData {
+  name: string; // name of the type not fully qualified
+  handleIdentifier: string; // JDT identifier handle (may not be necessary, currently unused)
+  label: string; // Type's label to display in the UI
+
+  declaringType: string; // Declaring type (in case of the current type being a nested type) binding key
+  flags: number; // Java flags (access data such private/public/protected would be here, abstract or concrete etc)
+
+  fqName: string; // Fully qualified name of the type
+  clazz: boolean; // Is type a class?
+  annotation: boolean; // Is type an annotation?
+  interfaze: boolean; // Is type an interface?
+  enam: boolean; // Is type an enum?
+  superClassName: string; // Name of the superclass (non fully qualified) or undefined if there isn't any (currently unused)
+  superInterfaceNames: string[]; // Names of the super intefaces (non fully qualified) or undefined if there isn't any (currently unused)
+}
+```
