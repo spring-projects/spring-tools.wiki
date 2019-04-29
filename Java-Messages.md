@@ -199,7 +199,7 @@ interface JavaSearchParams {
 ```
 
 #### `TypeDescriptorData`
-The shorter version of `TypeData` from [sts/javaType](#stsjavatype) response
+The shorter version of `TypeData` from [sts/javaType](#stsjavatype) response. Shorter to make the response more performant without resolving field types, method return and argument types.
 ```
 interface TypeDescriptorData {
   name: string; // name of the type not fully qualified
