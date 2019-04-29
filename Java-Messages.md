@@ -137,7 +137,7 @@ Arrays expected to have:
 - `"component"' key with `JavaTypeData` value of the erasure type
 Parameterized types expected to have:
 - `"owner"` key with `JavaTypeData` value of the erasure type
-- `"arguments" key with `JavaTypeData[]` value for argument types
+- `"arguments"` key with `JavaTypeData[]` value for argument types
 
 #### `JavaTypeKind`
 ```
