@@ -249,7 +249,7 @@ Single classpath entry data. Either JAR file or a folder.
 ```
 interface CPE {
   kind: 'source' | 'binary'; // Entry kind: source or binary
-  path: string; // Entry file path (might be changed to URL)
+  path: string; // Entry absolute file path (might be changed to URL/URI)
   outputFolder: string; // Entry output folder for the case of the source entry
   sourceContainerUrl: string; // Source container URL. Either JAR url or source folder
   javadocContainerUrl: string; // Javadoc container URL. Either javadoc JAR or URL of the javadoc site (may not be useful)
