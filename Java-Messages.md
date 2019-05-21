@@ -255,6 +255,8 @@ interface CPE {
   javadocContainerUrl: string; // Javadoc container URL. Either javadoc JAR or URL of the javadoc site (may not be useful)
   isSystem: boolean; // Is entry a system entry, i.e. a JRE/JDK jar
   isOwn: boolean; // Does classpath entry belong to the project? Might be a folder from another project in the workspace
+  isTest: boolean; // Is classpath entry for test scope only (Maven, Gradle test scope)
+  isJavaContent; // Classpath entry is a source folder. If it has Java files then flag is `true`. If it's resources folder without packages then flag is `false`
 }
 ```
 
