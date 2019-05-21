@@ -78,7 +78,8 @@ Clicking on the Request Mapping entry in the list navigates to the position in t
 If you are working with large workspaces and are observing large amounts of memory being used by the language server process behind the scenes, you have two new options to deal with this situation:
 
 * if you are running on Eclipse, you can [pass custom VM arguments](https://github.com/spring-projects/sts4/wiki/Custom-VM-Args) to that process, for example to increase the max heap size of that JVM.
-* using the same mechanism, you can set `-Dboot.ls.symbols.ignoreMethodBodies=true`. This reduces the amount of heap that is used by the parser while scanning the workspace for symbols quite significantly. The downside of this is that, when using this option, the language server will not look into method bodies anymore to identify Webflux route definitions.
+
+* _(new in 4.2.1)_ the option to ignore method bodies while scanning for symbols in Java source files is no longer necessary to reduce the amount of memory used and improve the performance at the cost of loosing symbols for Webflux routes. Instead, the symbol scanning ignores method bodies by default now and does a second pass including the method bodies for those files that include web flux route definitions only.
 
 In addition to that the new cache mechanism will also help in this situation, see the next section.
 
