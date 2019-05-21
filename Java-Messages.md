@@ -193,7 +193,7 @@ interface FieldData {
   handleIdentifier: string; // JDT identifier handle (may not be necessary, currently unused)
   label: string; // Type's label to display in the UI
 
-  declaringType: string; // Declaring type (in case of the current type being a nested type) binding key
+  declaringType: string; // Declaring type binding key
   flags: number; // Java flags (access data such private/public/protected would be here, abstract or concrete etc)
 
   bindingKey: string; // Java field binding key, i.e. Ljava/util/AbstractList;.modCount)I
@@ -211,7 +211,7 @@ interface MethodData {
   handleIdentifier: string; // JDT identifier handle (may not be necessary, currently unused)
   label: string; // Type's label to display in the UI
 
-  declaringType: string; // Declaring type (in case of the current type being a nested type) binding key
+  declaringType: string; // Declaring type binding key
   flags: number; // Java flags (access data such private/public/protected would be here, abstract or concrete etc)
 
   bindingKey: string; // Java method binding key, i.e. Ljava/util/Map;.size()I
