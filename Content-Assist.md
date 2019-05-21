@@ -25,11 +25,17 @@ _Note: this early implementation is extremely limited and just a starting point,
 
 ### content-assist for types
 
-This content-assist helps you to pick a type (class or interface) when working with Spring XML config files. The supported elements are (the `<*>` marks the cursor position for which the tooling offers content-assist):
+This content-assist helps you to pick a type (class or interface) when working with Spring XML config files, for example:
 
-- `<bean id="theBean" class="<*>"/>`
+- `<bean class="<*>"...`
 
-The content-assist for types does not yet support package prefixes and works in class names only.
+The content-assist supports package prefixes and class names now _(new in 4.2.2)_
+
+### content-assist for packages _(new in 4.2.2)_
+
+This content-assist helps you to pick a package when working with Spring XML config files, for example:
+
+- `<component-scan base-package="<*>"...`
 
 ### content-assist for property names
 
@@ -37,7 +43,7 @@ This content-assist helps you to identify properties of beans for which you woul
 
 - `<property name="<*>" ref="theOtherBean"/>`
 
-The content-assist can identify property names only in case the `class` attribute of the parent element is defined and existing. At the moment, only properties with setter methods are recognized, and only in the concrete bean class. Super types are not taken into account yet.
+The content-assist can identify property names only in case the `class` attribute of the parent element is defined and existing. At the moment, only properties with setter methods are recognized, and only in the concrete bean class. _(new in 4.2.2)_ Super types are taken into account now.
 
 ### content-assist for bean references
 
@@ -46,3 +52,5 @@ This content-assist helps you to refer to beans that are defined in the same or 
 - `<property name="dependency" ref="<*>"/>`
 
 At the moment all bean IDs are listed as proposals that are known from the workspace. This doesn't filter out bean IDs that are outside of the project or its dependencies yet. And the content-assist doesn't propose beans that are defined inside of libraries (JAR files or JMOD modules).
+
+_(new in 4.2.2):_ the bean ID content-assist supports now a wide variety of additional XML elements and attributes, but still shows all the bean IDs in your workspace, which might be a bit misleading depending on the exact context. If you come across some wildly misleading proposals, please file an issue and provide an example.
