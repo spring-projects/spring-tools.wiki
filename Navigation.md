@@ -91,3 +91,13 @@ The cache will be invalidated (on a per-project base) automatically whenever lib
 The cached data is stored in the `~/.sts4/.symbolCache/` directory. You will see a bunch of JSON files appearing in that directory once the indexer stores the cache. The mechanism tries to delete outdated data from that directory automatically, but in case something goes wrong, feel free to wipe out the cache directory manually.
 
 The cache is enabled by default. You can switch it off by passing `-Dboot.ls.symbols.caching.enabled=false` to the language server.
+
+# Go to definition _(new in 4.2.2)_
+
+## Go to definition support for Spring XML config files _(new in 4.2.2)_
+
+The support for Spring XML config files now includes direct support for "go to definition" for:
+
+- jump to bean class
+- jump to bean definition (across Java source and XML files)
+- jump to property definition
