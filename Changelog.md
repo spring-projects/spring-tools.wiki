@@ -1,3 +1,44 @@
+## 2019-05-24 (4.2.2 RELEASE)
+
+#### Attention
+
+* there is a bug in the m2e support in Eclipse ([#547340](https://bugs.eclipse.org/bugs/show_bug.cgi?id=547340)) when using the maven-jar-plugin in version 3.1.2 in your project (which is the version that the latest Spring Boot release upgraded to). The workaround is to downgrade the maven-jar-plugin version to 3.1.1 in your pom file via:
+
+```
+<properties>
+  <maven-jar-plugin.version>3.1.1</maven-jar-plugin.version>
+</properties>
+```
+
+#### Changes
+
+* _(all language servers)_ performance: additional improvements to language server startup time
+* _(Spring Boot)_ new: additional fine-grained preferences for Spring XML config file support
+* _(Spring Boot)_ new: navigation for bean identifiers, bean classes, and property names for Spring XML config files
+* _(Spring Boot)_ new: content-assist rolled out for many more Spring XML config elements and attributes
+* _(Spring Boot)_ new: live bean information now showing up in types from class files (when source code is shown) - _VSCode and Theia only at the moment_
+* _(Spring Boot)_ improvement: hugely improved content-assist for bean class attribute in Spring XML config files (incl. package name proposals and vastly improved performance)
+* _(Spring Boot)_ improvement: property name content-assist in Spring XML config files now shows proposals from properties defined in supertypes, too
+* _(Spring Boot)_ improvement: symbol scanning skips output folders now
+* _(Spring Boot)_ fixed: Detect @RequestMapping with path defined as constant instead of literal string ([#281](https://github.com/spring-projects/sts4/issues/281))
+* _(Spring Boot)_ fixed: NPE when invoking property name content-assist in XML file without bean class being defined
+* _(Spring Boot)_ fixed: tags in yaml files with dollar signs throw IllegalGroupReference in properties editor
+* _(CF Manifest)_ new: added support for anchors and references
+* _(CF Manifest)_ fixed: zero instances in manifest file now supported
+* _(Concourse)_ fixed: Concourse VSCode Does not recognize "initial_path" param for S3 resource ([#284](https://github.com/spring-projects/sts4/issues/284))
+* _(Eclipse)_ new: added project-related XSD schema resolution
+* _(Eclipse)_ improvement: replaced old CF manifest editor with new one based on the generic editor + language server
+* _(Eclipse)_ fixed: high CPU and memory spikes when code minings and live hovers are active ([#292](https://github.com/spring-projects/sts4/issues/292))
+* _(Eclipse)_ fixed: Cannot find the option Run On Server under Run As ([#283](https://github.com/spring-projects/sts4/issues/283))
+* _(Eclipse)_ fixed: focus lost in Spring starter wizard when going forth and back between the wizard pages
+* _(Eclipse)_ fixed: pushing an app to CF via the boot dashboard caused exception when health-check-type was set to http
+
+
+
+
+
+
+
 ## 2019-04-18 (4.2.1 RELEASE)
 
 * _(all language servers)_ performance: language server startup time reduced
