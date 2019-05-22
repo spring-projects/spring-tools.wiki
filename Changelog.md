@@ -33,12 +33,6 @@
 * _(Eclipse)_ fixed: focus lost in Spring starter wizard when going forth and back between the wizard pages
 * _(Eclipse)_ fixed: pushing an app to CF via the boot dashboard caused exception when health-check-type was set to http
 
-
-
-
-
-
-
 ## 2019-04-18 (4.2.1 RELEASE)
 
 * _(all language servers)_ performance: language server startup time reduced
