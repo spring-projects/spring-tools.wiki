@@ -2,7 +2,7 @@
 
 #### Attention
 
-* there is a bug in the m2e support in Eclipse ([#547340](https://bugs.eclipse.org/bugs/show_bug.cgi?id=547340)) when using the maven-jar-plugin in version 3.1.2 in your project (which is the version that the latest Spring Boot release upgraded to). The workaround is to downgrade the maven-jar-plugin version to 3.1.1 in your pom file via:
+* there is a bug in the m2e support in Eclipse ([#547340](https://bugs.eclipse.org/bugs/show_bug.cgi?id=547340)) when using the maven-jar-plugin in version 3.1.2 in your project (which is the version that the latest Spring Boot release upgraded to). The Spring Tools 4.2.2 distributions for Eclipse contain a fixed version of the m2e components. Updates will get the fixed version automatically. An alternative workaround is to downgrade the maven-jar-plugin version to 3.1.1 in your pom file via:
 
 ```
 <properties>
