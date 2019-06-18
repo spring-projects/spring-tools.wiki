@@ -7,6 +7,7 @@
 
 #### Changes
 
+- _(Concourse)_ new: Support for `task` step `vars` property added ([#307](https://github.com/spring-projects/sts4/issues/307))
 - _(Spring Boot)_ improvement: project classpath notifications now happen in batch on startup to further optimize performance and job load on the Eclipse side
 - _(Spring Boot)_ improvement: symbols are now being re-created if dependent types change
 - _(Spring Boot)_ fixed: Slow code completion takes more than a 1 sec. ([#293](https://github.com/spring-projects/sts4/issues/293))
