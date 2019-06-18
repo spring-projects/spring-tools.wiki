@@ -1,3 +1,24 @@
+## 2019-06-21 (4.3.0 RELEASE)
+
+#### Theia now officially supported, Atom support depcrecated
+
+* starting with the 4.3.0 release, Theia joins the list of officially supported client environments for the various language servers that are included in Spring Tools 4.
+* the support for Atom is now deprecated and will no longer be part of the officially supported clients for the Spring Tools 4. If someone from the community would like to step up and continue to work on the support for Atom, please feel free to contact us.
+
+#### Changes
+
+- _(Spring Boot)_ improvement: project classpath notifications now happen in batch on startup to further optimize performance and job load on the Eclipse side
+- _(Spring Boot)_ improvement: symbols are now being re-created if dependent types change
+- _(Spring Boot)_ fixed: Slow code completion takes more than a 1 sec. ([#293](https://github.com/spring-projects/sts4/issues/293))
+- _(Spring Boot)_ fixed: content-assist for Spring XML config files now working again in VS Code and Theia
+- _(Spring Boot)_ fixed: ClassCast Exception in Boot LS while application.yml file opened in the editor
+- _(Spring Boot)_ fixed: Anonymous inner type beans don't have boot hints
+- _(CF Manifest)_ fixed: CF manifest editor supports manifest files with number of instances set to zero
+- _(CF Manifest)_ fixed: content-assist in CF manifest editor showed error when it should not
+- _(Eclipse)_ fixed: quickly restarting apps in boot dashboard multiple times could cause failures
+- _(Eclipse)_ fixed: strange exceptions being logged when deleting apps on CF that had SSH tunnels active
+- _(Eclipse)_ fixed: icon background painting issue in boot dashboard on retina displays when running on Eclipse 4.12
+
 ## 2019-05-24 (4.2.2 RELEASE)
 
 #### Attention
