@@ -7,7 +7,6 @@
 
 #### Changes
 
-- _(Concourse)_ fixed: Added support for `vars` property in task step ([#307](https://github.com/spring-projects/sts4/issues/307))
 - _(Spring Boot)_ improvement: project classpath notifications now happen in batch on startup to further optimize performance and job load on the Eclipse side
 - _(Spring Boot)_ improvement: symbols are now being re-created if dependent types change
 - _(Spring Boot)_ fixed: Slow code completion takes more than a 1 sec. ([#293](https://github.com/spring-projects/sts4/issues/293))
@@ -16,6 +15,7 @@
 - _(Spring Boot)_ fixed: Anonymous inner type beans don't have boot hints
 - _(CF Manifest)_ fixed: CF manifest editor supports manifest files with number of instances set to zero
 - _(CF Manifest)_ fixed: content-assist in CF manifest editor showed error when it should not
+- _(Concourse)_ fixed: Added support for `vars` property in task step ([#307](https://github.com/spring-projects/sts4/issues/307))
 - _(Eclipse)_ fixed: quickly restarting apps in boot dashboard multiple times could cause failures
 - _(Eclipse)_ fixed: strange exceptions being logged when deleting apps on CF that had SSH tunnels active
 - _(Eclipse)_ fixed: icon background painting issue in boot dashboard on retina displays when running on Eclipse 4.12
