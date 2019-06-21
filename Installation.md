@@ -36,7 +36,7 @@ Install from the Visual Studio Marketplace:
 
 More detailed instructions on installing extension from Visual Studio Marketplace can be found [here](https://code.visualstudio.com/docs/editor/extension-gallery)
 
-## Atom
+## Atom (deprecated since Spring Tools 4.3.0 release)
 
 Download and Install latest Atom (any version >= 1.22)
 * [Atom](https://atom.io)
