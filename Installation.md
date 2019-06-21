@@ -36,6 +36,114 @@ Install from the Visual Studio Marketplace:
 
 More detailed instructions on installing extension from Visual Studio Marketplace can be found [here](https://code.visualstudio.com/docs/editor/extension-gallery)
 
+## Theia
+Theia IDE is not a "box" product that can be just downloaded. It is usually deployed either in a Cloud and served over the web or locally on the desktop as Electron application. For more information about Theia see https://www.theia-ide.org/
+
+If Theia IDE is deployed and running somewhere then STS extensions can be installed into Theia with the [Extension Manager](https://www.youtube.com/watch?time_continue=37&v=1SwQbOL4gdQ). Search and install the following extensions:
+- `@pivotal-tools/theia-spring-boot`
+- `@pivotal-tools/theia-cf-manifest-yaml`
+- `@pivotal-tools/theia-concourse`
+- `@pivotal-tools/theia-bosh`
+
+Otherwise Theia IDE can be deployed with STS extensions from scratch (as a browser application):
+- Ensure **NPM** and **YARN** are installed on your machine.
+- Create a folder and name it `Theia-IDE` for example.
+- Create a `Theia-IDE/package.json` file with the following contents:
+```
+{
+  "private": true,
+  "name": "browser-app",
+  "version": "0.0.0",
+  "dependencies": {
+    "@pivotal-tools/theia-spring-boot": "latest",
+    "@theia/core": "latest",
+    "@theia/editor": "latest",
+    "@theia/file-search": "latest",
+    "@theia/filesystem": "latest",
+    "@theia/git": "latest",
+    "@theia/java": "latest",
+    "@theia/languages": "latest",
+    "@theia/markers": "latest",
+    "@theia/messages": "latest",
+    "@theia/monaco": "latest",
+    "@theia/navigator": "latest",
+    "@theia/outline-view": "latest",
+    "@theia/preferences": "latest",
+    "@theia/process": "latest",
+    "@theia/search-in-workspace": "latest",
+    "@theia/terminal": "latest",
+    "@theia/textmate-grammars": "latest",
+    "@theia/workspace": "latest"
+  },
+  "devDependencies": {
+    "@theia/cli": "latest"
+  },
+  "scripts": {
+    "prepare": "theia build",
+    "start": "theia start",
+    "watch": "theia build --watch"
+  },
+  "theia": {
+    "target": "browser"
+  }
+}
+```
+Feel free to substitute `"@pivotal-tools/theia-spring-boot": "latest"` with any other STS extension or simply add other extensions if you'd like to have more than one.
+- Step into the `Theia-IDE` folder and run the terminal command `yarn`
+- Run `yarn start` in the terminal (should prompt you to navigate to https://localhost:3000)
+- Navigate to `https://localhost:3000` - Theia IDE UI should be served there
+
+#### Another option is deploy Theia as a Desktop application based on Electron
+- Ensure **NPM** and **YARN** are installed on your machine.
+- Create a folder and name it `Theia-Desktop` for example.
+- Create a `Theia-Desktop/package.json` file with the following contents:
+```
+{
+  "private": true,
+  "name": "electron-app",
+  "version": "0.0.0",
+  "dependencies": {
+    "@pivotal-tools/theia-spring-boot": "latest",
+    "@theia/core": "latest",
+    "@theia/editor": "latest",
+    "@theia/file-search": "latest",
+    "@theia/filesystem": "latest",
+    "@theia/git": "latest",
+    "@theia/java": "latest",
+    "@theia/languages": "latest",
+    "@theia/markers": "latest",
+    "@theia/messages": "latest",
+    "@theia/monaco": "latest",
+    "@theia/navigator": "latest",
+    "@theia/outline-view": "latest",
+    "@theia/preferences": "latest",
+    "@theia/process": "latest",
+    "@theia/search-in-workspace": "latest",
+    "@theia/terminal": "latest",
+    "@theia/textmate-grammars": "latest",
+    "@theia/workspace": "latest",
+
+    "@theia/electron": "latest"
+  },
+  "devDependencies": {
+    "@theia/cli": "latest"
+  },
+  "scripts": {
+    "prepare": "theia build",
+    "start": "theia start",
+    "watch": "theia build --watch"
+  },
+  "theia": {
+    "target": "electron"
+  }
+}
+```
+Feel free to substitute `"@pivotal-tools/theia-spring-boot": "latest"` with any other STS extension or simply add other extensions if you'd like to have more than one.
+- Step into the `Theia-Desktop` folder and run the terminal command `yarn`
+- Run `yarn start` in the terminal (should open Electron app with Theia IDE UI)
+
+**Note: Fails to launch with "symbol not found" or some other weird exceptions? Execute `theia rebuild:electron` in the terminal**
+
 ## Atom _(deprecated since Spring Tools 4.3.0 release)_
 
 Download and Install latest Atom (any version >= 1.22)
