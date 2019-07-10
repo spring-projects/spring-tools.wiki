@@ -8,6 +8,8 @@ Download the full featured Spring Tool Suite 4 distribution that has everything 
 * [STS 4.3.0.RELEASE for macOS 64bit](https://download.springsource.com/release/STS4/4.3.0.RELEASE/dist/e4.12/spring-tool-suite-4-4.3.0.RELEASE-e4.12.0-macosx.cocoa.x86_64.dmg)
 * [STS 4.3.0.RELEASE for Linux/GTK 64bit](https://download.springsource.com/release/STS4/4.3.0.RELEASE/dist/e4.12/spring-tool-suite-4-4.3.0.RELEASE-e4.12.0-linux.gtk.x86_64.tar.gz)
 
+**Note:** Expand STS4 zip on Windows with 7-Zip to avoid [Path too long issue](). Another options is edit Windows registry to accept long paths.
+
 Alternatively, you can install Spring Tools 4 for Eclipse components into an existing Eclipse install. You need the latest Eclipse 2019-06 release as a prerequisite in this case (download Eclipse 2019-06 from here: https://www.eclipse.org/downloads/packages).
 
 * Choose `Install New Software` in Eclipse and use this p2 repository URL:
