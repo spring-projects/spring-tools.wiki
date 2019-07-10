@@ -29,3 +29,15 @@ If you install a fresh and ready-to-use STS 4.0.1 distribution, the Apache Tomca
 
 ### Where is my nice editor for JSP files gone?
 As with the Apache Tomcat server adapters, we don't include everything by default in the distribution anymore, especially those pieces that we think the majority of our users don't need. But our assumptions might be wrong from time to time, so please continue to let us know what else you are missing. The JSP editing support is one of those features. But you can get it back into your STS4 via `Install New Software`, select the 2018-09 p2 repository, and check the `Eclipse Java Web Developer Tools`, they will bring you the JSP editing back.
+
+### Path too long while expanding STS4 zip on Windows?
+Here are the options to workaround *Path too long* problem on Win with STS4:
+1. Use 7zip to unzip the downloaded STS4 zip file
+2. Use JRE to unzip the downloaded STS4 zip file:` jar xf spring-tool-suite-4-4.3.0.RELEASE-e4.12.0-win32.win32.x86_64.zip`
+3. Edit Windows registry to enable long paths thus Windows standard zip archiver would work. See intructions below to edit the Windows registry:
+- Type `RegEdit` in the Win 10 search and open the `RegEdit` app
+- Navigate to `HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\FileSystem` in the tree (left pane)
+- Find `LongPathsEnabled` setting in the right pane (should be set 0 by default). Set it to '1' by right-clicking and then `Modify`
+![Screen Shot 2019-06-02 at 10 23 45](https://user-images.githubusercontent.com/6433390/58762717-88147300-8520-11e9-92dc-08727614fe5e.png)
+(Create the setting key-value pair if it's not there)
+- Restart your PC
