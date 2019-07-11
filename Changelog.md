@@ -1,3 +1,12 @@
+## 2019-07-12 (4.3.1 RELEASE)
+
+* _(all language servers)_ performance: further improvements to the language server startup time
+* _(Spring Boot)_ fixed: wrong error markers in properties files([#314](https://github.com/spring-projects/sts4/issues/314))
+* _(Eclipse)_ fixed: freeze when opening pom.xml file (caused my project-related xml namespace lookup)
+* _(Eclipse)_ fixed: STS4 can now be installed again into an existing Eclipse install when running on JDK8
+* _(Eclipse)_ fixed: deadlock when starting up the Spring Boot language server for workspaces with many projects
+* _(Eclipse)_ fixed: cannot launch apps in boot dashboard anymore when using early builds of Eclipse 2019-09 (4.13)
+
 ## 2019-06-21 (4.3.0 RELEASE)
 
 #### Theia now officially supported, Atom support depcrecated
