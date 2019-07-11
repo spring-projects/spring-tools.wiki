@@ -2,6 +2,7 @@
 
 * _(all language servers)_ performance: further improvements to the language server startup time
 * _(Spring Boot)_ fixed: wrong error markers in properties files([#314](https://github.com/spring-projects/sts4/issues/314))
+* _(VS Code)_ fixed: vscode goto definition error with lsp ([#309](https://github.com/spring-projects/sts4/issues/309))
 * _(Eclipse)_ fixed: freeze when opening pom.xml file (caused my project-related xml namespace lookup)
 * _(Eclipse)_ fixed: STS4 can now be installed again into an existing Eclipse install when running on JDK8
 * _(Eclipse)_ fixed: deadlock when starting up the Spring Boot language server for workspaces with many projects
