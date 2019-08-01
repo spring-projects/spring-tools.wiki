@@ -1,0 +1,132 @@
+## Previous releases of Spring Tools:
+
+### Spring Tools 4.3.0 ([Changelog](https://github.com/spring-projects/sts4/wiki/Changelog#2019-06-21-430-release))
+
+#### full distribution on Eclipse 4.12
+
+  * https://download.springsource.com/release/STS4/4.3.0.RELEASE/dist/e4.12/spring-tool-suite-4-4.3.0.RELEASE-e4.12.0-win32.win32.x86_64.zip
+  * https://download.springsource.com/release/STS4/4.3.0.RELEASE/dist/e4.12/spring-tool-suite-4-4.3.0.RELEASE-e4.12.0-macosx.cocoa.x86_64.dmg
+  * https://download.springsource.com/release/STS4/4.3.0.RELEASE/dist/e4.12/spring-tool-suite-4-4.3.0.RELEASE-e4.12.0-linux.gtk.x86_64.tar.gz
+
+#### p2 repositories
+
+  * p2 repo for Eclipse 4.12: https://download.springsource.com/release/TOOLS/sts4/update/4.3.0.RELEASE/e4.12/
+  * p2 repo for Eclipse 4.11: https://download.springsource.com/release/TOOLS/sts4/update/4.3.0.RELEASE/e4.11/
+  * p2 repo for Eclipse 4.10: https://download.springsource.com/release/TOOLS/sts4/update/4.3.0.RELEASE/e4.10/
+
+### Spring Tools 4.2.2 ([Changelog](https://github.com/spring-projects/sts4/wiki/Changelog#2019-05-24-422-release))
+
+#### full distribution on Eclipse 4.11
+
+  * https://download.springsource.com/release/STS4/4.2.2.RELEASE/dist/e4.11/spring-tool-suite-4-4.2.2.RELEASE-e4.11.0-win32.win32.x86_64.zip
+  * https://download.springsource.com/release/STS4/4.2.2.RELEASE/dist/e4.11/spring-tool-suite-4-4.2.2.RELEASE-e4.11.0-macosx.cocoa.x86_64.dmg
+  * https://download.springsource.com/release/STS4/4.2.2.RELEASE/dist/e4.11/spring-tool-suite-4-4.2.2.RELEASE-e4.11.0-linux.gtk.x86_64.tar.gz
+
+#### p2 repositories
+
+  * p2 repo for Eclipse 4.12: https://download.springsource.com/release/TOOLS/sts4/update/4.2.2.RELEASE/e4.12/
+  * p2 repo for Eclipse 4.11: https://download.springsource.com/release/TOOLS/sts4/update/4.2.2.RELEASE/e4.11/
+  * p2 repo for Eclipse 4.10: https://download.springsource.com/release/TOOLS/sts4/update/4.2.2.RELEASE/e4.10/
+
+### Spring Tools 4.2.1 ([Changelog](https://github.com/spring-projects/sts4/wiki/Changelog#2019-04-18-421-release))
+
+#### full distribution on Eclipse 4.11
+
+  * https://download.springsource.com/release/STS4/4.2.1.RELEASE/dist/e4.11/spring-tool-suite-4-4.2.1.RELEASE-e4.11.0-win32.win32.x86_64.zip
+  * https://download.springsource.com/release/STS4/4.2.1.RELEASE/dist/e4.11/spring-tool-suite-4-4.2.1.RELEASE-e4.11.0-macosx.cocoa.x86_64.dmg
+  * https://download.springsource.com/release/STS4/4.2.1.RELEASE/dist/e4.11/spring-tool-suite-4-4.2.1.RELEASE-e4.11.0-linux.gtk.x86_64.tar.gz
+
+#### p2 repositories
+
+  * p2 repo for Eclipse 4.11: https://download.springsource.com/release/TOOLS/sts4/update/4.2.1.RELEASE/e4.11/
+  * p2 repo for Eclipse 4.10: https://download.springsource.com/release/TOOLS/sts4/update/4.2.1.RELEASE/e4.10/
+
+### Spring Tools 4.2.0 ([Changelog](https://github.com/spring-projects/sts4/wiki/Changelog#2019-03-28-420-release))
+
+#### full distribution on Eclipse 4.11
+
+  * https://download.springsource.com/release/STS4/4.2.0.RELEASE/dist/e4.11/spring-tool-suite-4-4.2.0.RELEASE-e4.11.0-win32.win32.x86_64.zip
+  * https://download.springsource.com/release/STS4/4.2.0.RELEASE/dist/e4.11/spring-tool-suite-4-4.2.0.RELEASE-e4.11.0-macosx.cocoa.x86_64.dmg
+  * https://download.springsource.com/release/STS4/4.2.0.RELEASE/dist/e4.11/spring-tool-suite-4-4.2.0.RELEASE-e4.11.0-linux.gtk.x86_64.tar.gz
+
+#### p2 repositories
+
+  * p2 repo for Eclipse 4.11: https://download.springsource.com/release/TOOLS/sts4/update/4.2.0.RELEASE/e4.11/
+  * p2 repo for Eclipse 4.10: https://download.springsource.com/release/TOOLS/sts4/update/4.2.0.RELEASE/e4.10/
+
+### Spring Tools 4.1.2 ([Changelog](https://github.com/spring-projects/sts4/wiki/Changelog#2019-02-21-412-release))
+
+#### full distribution on Eclipse 4.10
+
+  * https://download.springsource.com/release/STS4/4.1.2.RELEASE/dist/e4.10/spring-tool-suite-4-4.1.2.RELEASE-e4.10.0-win32.win32.x86_64.zip
+  * https://download.springsource.com/release/STS4/4.1.2.RELEASE/dist/e4.10/spring-tool-suite-4-4.1.2.RELEASE-e4.10.0-macosx.cocoa.x86_64.dmg
+  * https://download.springsource.com/release/STS4/4.1.2.RELEASE/dist/e4.10/spring-tool-suite-4-4.1.2.RELEASE-e4.10.0-linux.gtk.x86_64.tar.gz
+
+#### p2 repositories
+
+  * p2 repo for Eclipse 4.11: https://download.springsource.com/release/TOOLS/sts4/update/4.1.2.RELEASE/e4.11/
+  * p2 repo for Eclipse 4.10: https://download.springsource.com/release/TOOLS/sts4/update/4.1.2.RELEASE/e4.10/
+
+### Spring Tools 4.1.1 ([Changelog](https://github.com/spring-projects/sts4/wiki/Changelog#2019-01-24-411-release))
+
+#### full distribution on Eclipse 4.10
+
+  * https://download.springsource.com/release/STS4/4.1.1.RELEASE/dist/e4.10/spring-tool-suite-4-4.1.1.RELEASE-e4.10.0-win32.win32.x86_64.zip
+  * https://download.springsource.com/release/STS4/4.1.1.RELEASE/dist/e4.10/spring-tool-suite-4-4.1.1.RELEASE-e4.10.0-macosx.cocoa.x86_64.dmg
+  * https://download.springsource.com/release/STS4/4.1.1.RELEASE/dist/e4.10/spring-tool-suite-4-4.1.1.RELEASE-e4.10.0-linux.gtk.x86_64.tar.gz
+
+#### p2 repositories
+
+  * p2 repo for Eclipse 4.11: https://download.springsource.com/release/TOOLS/sts4/update/4.3.0.RELEASE/e4.11/
+  * p2 repo for Eclipse 4.10: https://download.springsource.com/release/TOOLS/sts4/update/4.3.0.RELEASE/e4.10/
+
+### Spring Tools 4.1.0 ([Changelog](https://github.com/spring-projects/sts4/wiki/Changelog#2018-12-20-410-release))
+
+#### full distribution on Eclipse 4.10
+
+  * https://download.springsource.com/release/STS4/4.1.0.RELEASE/dist/e4.10/spring-tool-suite-4-4.1.0.RELEASE-e4.10.0-win32.win32.x86_64.zip
+  * https://download.springsource.com/release/STS4/4.1.0.RELEASE/dist/e4.10/spring-tool-suite-4-4.1.0.RELEASE-e4.10.0-macosx.cocoa.x86_64.dmg
+  * https://download.springsource.com/release/STS4/4.1.0.RELEASE/dist/e4.10/spring-tool-suite-4-4.1.0.RELEASE-e4.10.0-linux.gtk.x86_64.tar.gz
+
+#### p2 repositories
+
+  * p2 repo for Eclipse 4.10: https://download.springsource.com/release/TOOLS/sts4/update/4.1.0.RELEASE/e4.10/
+  * p2 repo for Eclipse 4.9: https://download.springsource.com/release/TOOLS/sts4/update/4.1.0.RELEASE/e4.9/
+
+### Spring Tools 4.0.2 ([Changelog](https://github.com/spring-projects/sts4/wiki/Changelog#2018-11-30-402-release))
+
+#### full distribution on Eclipse 4.9
+
+  * https://download.springsource.com/release/STS4/4.0.2.RELEASE/dist/e4.9/spring-tool-suite-4-4.0.2.RELEASE-e4.9.0-win32.win32.x86_64.zip
+  * https://download.springsource.com/release/STS4/4.0.2.RELEASE/dist/e4.9/spring-tool-suite-4-4.0.2.RELEASE-e4.9.0-macosx.cocoa.x86_64.dmg
+  * https://download.springsource.com/release/STS4/4.0.2.RELEASE/dist/e4.9/spring-tool-suite-4-4.0.2.RELEASE-e4.9.0-linux.gtk.x86_64.tar.gz
+
+#### p2 repositories
+
+  * p2 repo for Eclipse 4.10: https://download.springsource.com/release/TOOLS/sts4/update/4.0.2.RELEASE/e4.10/
+  * p2 repo for Eclipse 4.9: https://download.springsource.com/release/TOOLS/sts4/update/4.0.2.RELEASE/e4.9/
+
+### Spring Tools 4.0.1 ([Changelog](https://github.com/spring-projects/sts4/wiki/Changelog#2018-10-31-401-release))
+
+#### full distribution on Eclipse 4.9
+
+  * https://download.springsource.com/release/STS4/4.0.1.RELEASE/dist/e4.9/spring-tool-suite-4-4.0.1.RELEASE-e4.9.0-win32.win32.x86_64.zip
+  * https://download.springsource.com/release/STS4/4.0.1.RELEASE/dist/e4.9/spring-tool-suite-4-4.0.1.RELEASE-e4.9.0-macosx.cocoa.x86_64.dmg
+  * https://download.springsource.com/release/STS4/4.0.1.RELEASE/dist/e4.9/spring-tool-suite-4-4.0.1.RELEASE-e4.9.0-linux.gtk.x86_64.tar.gz
+
+#### p2 repositories
+
+  * p2 repo for Eclipse 4.9: https://download.springsource.com/release/TOOLS/sts4/update/4.0.1.RELEASE/e4.9/
+
+### Spring Tools 4.0.0 ([Changelog](https://github.com/spring-projects/sts4/wiki/Changelog#2018-09-25-400-release))
+
+#### full distribution on Eclipse 4.9
+
+  * https://download.springsource.com/release/STS4/4.0.0.RELEASE/dist/e4.9/spring-tool-suite-4-4.0.0.RELEASE-e4.9.0-win32.win32.x86_64.zip
+  * https://download.springsource.com/release/STS4/4.0.0.RELEASE/dist/e4.9/spring-tool-suite-4-4.0.0.RELEASE-e4.9.0-macosx.cocoa.x86_64.dmg
+  * https://download.springsource.com/release/STS4/4.0.0.RELEASE/dist/e4.9/spring-tool-suite-4-4.0.0.RELEASE-e4.9.0-linux.gtk.x86_64.tar.gz
+
+#### p2 repositories
+
+  * p2 repo for Eclipse 4.9: https://download.springsource.com/release/TOOLS/sts4/update/4.0.0.RELEASE/e4.9/
+
