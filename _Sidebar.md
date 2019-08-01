@@ -1,4 +1,5 @@
-* [Installation](https://github.com/spring-projects/sts4/wiki/Installation)
+* [Installation (latest Release)](https://github.com/spring-projects/sts4/wiki/Installation)
+  - [Previous Releases](Previous-Versions)
 * User Guide
   - [Starter Projects](Starter-Projects)
   - [Navigation](Navigation)
