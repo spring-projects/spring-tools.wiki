@@ -1,3 +1,28 @@
+## 2019-08-13 (4.3.2 RELEASE)
+
+#### Quick Text Search now contributed to Eclipse
+
+* starting with the Eclipse 2019-09 release (coming up in late September 2019), the famous Quick Text Search feature of the Spring Tools will be part of the Eclipse platform. The feature got successfully contributed to the Eclipse platform by the Pivotal team.
+* as a consequence, distributions of the Spring Tools on Eclipse 2019-09 will not include the old version of the Quick Text Search anymore. Spring Tools for Eclipse based on earlier versions of Eclipse (like this one, which is based on Eclipse 2019-06) will continue to include the Quick Text Search from Pivotal.
+
+#### Changes
+
+* _(Spring Boot)_ fixed: CTRL-click navigation does not handle properties on super class correctly ([#326](https://github.com/spring-projects/sts4/issues/326))
+* _(Spring Boot)_ fixed: Configuration property analysis does not handle properties written in snake_case correctly ([#327](https://github.com/spring-projects/sts4/issues/327))
+* _(CF Manifest)_ fixed: docker not supported in vscode manifest extension ([#302](https://github.com/spring-projects/sts4/issues/302))
+* _(Concourse)_ fixed: VS Code Extensions missing Cloud Foundry params options ([#330](https://github.com/spring-projects/sts4/issues/330))
+* _(Concourse)_ fixed: Snippet completions in vscode-concourse not working
+* _(Eclipse)_ fixed: Eclipse Language Server cannot be resolved because of a uses constraint violation ([#325](https://github.com/spring-projects/sts4/issues/325))
+* _(Eclipse)_ fixed: UI freezes caused by xmlnamespace support? ([#318](https://github.com/spring-projects/sts4/issues/318))
+* _(Eclipse)_ fixed: Ignore unrelated property files ([#320](https://github.com/spring-projects/sts4/issues/320))
+* _(Eclipse)_ fixed: Edit Starters sometimes confused whether 'cloud-function' starter is selected ([#315](https://github.com/spring-projects/sts4/issues/315))
+* _(Eclipse)_ fixed: missing javax.inject import causes CF integration in boot dashboard to fail
+* _(Eclipse)_ fixed: Latest snapshot STS4 on eclipse 4.12 validates my .gitignore file as yaml
+* _(Eclipse)_ fixed: In Eclipse 4.13 running spring boot app with ansi console output enabled breaks the console
+* _(Eclipse)_ fixed: avoid timeout exception when language server is not ready yet
+* _(Eclipse)_ update: Update Boot CLI and Cloud CLI
+* _(VSCode)_ fixed: Spring boot tool vscode extension is causing system to run out of disk space ([#328](https://github.com/spring-projects/sts4/issues/328))
+
 ## 2019-07-12 (4.3.1 RELEASE)
 
 * _(all language servers)_ performance: further improvements to the language server startup time
