@@ -1,4 +1,4 @@
-## 2019-08-13 (4.3.2 RELEASE)
+## 2019-08-14 (4.3.2 RELEASE)
 
 #### Quick Text Search now contributed to Eclipse
 
@@ -12,6 +12,7 @@
 * _(CF Manifest)_ fixed: docker not supported in vscode manifest extension ([#302](https://github.com/spring-projects/sts4/issues/302))
 * _(Concourse)_ fixed: VS Code Extensions missing Cloud Foundry params options ([#330](https://github.com/spring-projects/sts4/issues/330))
 * _(Concourse)_ fixed: Snippet completions in vscode-concourse not working
+* _(Eclipse)_ fixed: language server processes not being terminated correctly under specific circumstances, resulting in many language server processes keep running while Eclipse is open
 * _(Eclipse)_ fixed: Eclipse Language Server cannot be resolved because of a uses constraint violation ([#325](https://github.com/spring-projects/sts4/issues/325))
 * _(Eclipse)_ fixed: UI freezes caused by xmlnamespace support? ([#318](https://github.com/spring-projects/sts4/issues/318))
 * _(Eclipse)_ fixed: Ignore unrelated property files ([#320](https://github.com/spring-projects/sts4/issues/320))
