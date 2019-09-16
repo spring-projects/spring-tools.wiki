@@ -1,3 +1,20 @@
+## 2019-09-19 (4.4.0 RELEASE)
+
+#### Quick Text Search now contributed to Eclipse
+
+* starting with the Eclipse 2019-09 release, the famous Quick Text Search feature of the Spring Tools will be part of the Eclipse platform. The feature got successfully contributed to the Eclipse platform by the Pivotal team.
+* as a consequence, distributions of the Spring Tools for Eclipse 2019-09 will not include the old version of the Quick Text Search anymore.
+
+#### Changes
+
+* _(Concourse)_ fixed: in_parallel - support both array of steps; and explicit "steps" child ([#345](https://github.com/spring-projects/sts4/issues/345))
+* _(Concourse)_ fixed: support 'inputs' property for type 'PutStep' ([#341](https://github.com/spring-projects/sts4/issues/341))
+* _(Eclipse)_ fixed: IDE hangs on startup due to deadlock
+* _(Eclipse)_ fixed: Pixelated icon in dark theme ([#359](https://github.com/spring-projects/sts4/issues/359))
+* _(Eclipse)_ fixed: Wrong coloring during debugging for Spring components in the dark theme ([#357](https://github.com/spring-projects/sts4/issues/357))
+* _(Eclipse)_ fixed: Text cut of in Spring Dependency wizard ([#350](https://github.com/spring-projects/sts4/issues/350))
+* _(VSCode)_ fixed: show error message when manually configured JDK is not there
+
 ## 2019-08-14 (4.3.2 RELEASE)
 
 #### Quick Text Search now contributed to Eclipse
