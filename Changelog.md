@@ -7,6 +7,7 @@
 
 #### Changes
 
+* _(Spring Boot)_ fixed: Adding/removing bean in XML file doesn't update the symbol index
 * _(Concourse)_ fixed: in_parallel - support both array of steps; and explicit "steps" child ([#345](https://github.com/spring-projects/sts4/issues/345))
 * _(Concourse)_ fixed: support 'inputs' property for type 'PutStep' ([#341](https://github.com/spring-projects/sts4/issues/341))
 * _(Eclipse)_ fixed: IDE hangs on startup due to deadlock
