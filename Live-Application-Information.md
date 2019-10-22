@@ -31,15 +31,20 @@ _Please not that this feature for non-Boot Spring applications is limited to bea
 As of STS 4.4.1 there is a minimal UI provided by both Eclipse and Vscode Spring Boot support to allow a user
 to explicitly connect / refresh / disconnect to running processes on the local machine. 
 
-In previous versions the spring boot language server would automatically try to scrape connect to any JVM processes it could see. 
+In previous versions the spring boot language server would automatically try to connect to any JVM processes it could see. 
 
-As of STS 4.4.1 this is now only the case for processes that are launched directly from the Spring Boot Dashboard in Eclipse. Furthermore, this automatation can also be disabled via a Eclipse preference under "Window >> Preferences >> Language Server >> Spring Boot Language Server":
+As of STS 4.4.1 this is now only the case for processes that are launched directly from the Spring Boot Dashboard in Eclipse. Furthermore, even this automatation can be disabled via a Eclipse preference under "Window >> Preferences >> Language Server >> Spring Boot Language Server":
 
 [[/images/automatic-process-tracking-preference.png|automatic process tracking preferences]]
 
-For processes launched outside of the control of the Boot Dashboard there is now a minimal UI that allows
-the user to explicitly select a process to connect to it; disconnect from already connected processes; or
-refresh the data from a connected process.
+Instead of the automatied process there is now a minimal UI that allows
+the user to explicitly 
+
+- select a process and connect to it and collect data.
+- refresh the data from a connected process
+- disconnect from a connected process
+
+### Managing Live Data Connections in Eclipse
 
 In Eclipse this UI can be invoked using the 'Quick Access' search box:
 
@@ -49,8 +54,11 @@ Type the word `live` in the box and the relevant commands will be revealed:
 
 [[/images/eclipse-quickaccess-live.png|eclipse quick access]]
 
+### Managing Live Data Connections in Eclipse
 
-
+In Vscode, press `CTRL-SHIFT-P` (or `CMD-SHIFT-P` on Mac) and select the command to
+"Manage Live Spring Boot Process Connections". A choice of actions to connect/refresh/disconnect
+to local processes found on your machine will then be presented.
 
 ## Live Information Details
 
