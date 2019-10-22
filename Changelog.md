@@ -1,6 +1,6 @@
 ## 2019-10-?? (4.4.1 RELEASE)
 
-* _(Spring Boot)_ Provide UI to allow user to explicitly connect/disconnect to/from processes to collect Live Hover data from. See the [[https://github.com/spring-projects/sts4/wiki/Live-Application-Information#managing-live-data-connections-to-local-processes|wiki]] for details.
+* _(Spring Boot)_ Provide UI to allow user to explicitly connect/disconnect to/from processes to collect Live Hover data from. See the [wiki](https://github.com/spring-projects/sts4/wiki/Live-Application-Information#managing-live-data-connections-to-local-processes) for details.
 * _(Spring Boot)_ enhancement: Goto Symbol now also works from XML bean files.
 * _(Spring Boot)_, _(Eclipse)_ fixed: Completion in `application.properties` sometimes leaves some 'garbage' text.
 * _(Spring Boot)_: improve performance of xml symbol scanning.
