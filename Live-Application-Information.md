@@ -54,7 +54,7 @@ Type the word `live` in the box and the relevant commands will be revealed:
 
 [[/images/eclipse-quickaccess-live.png|eclipse quick access]]
 
-### Managing Live Data Connections in Eclipse
+### Managing Live Data Connections in Vscode
 
 In Vscode, press `CTRL-SHIFT-P` (or `CMD-SHIFT-P` on Mac) and select the command to
 "Manage Live Spring Boot Process Connections". A choice of actions to connect/refresh/disconnect
