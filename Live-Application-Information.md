@@ -26,7 +26,7 @@ In case you run your Spring app in a local Tomcat, you need to set this VM argum
 
 _Please not that this feature for non-Boot Spring applications is limited to bean definitions and their wirings (see below for more details). Other live hover information (like request mappings, conditions, etc.) are not supported yet. Also projects need to use at least Spring 4.3 or beyond._
 
-## Managing Live Data Connections to Local Processes
+## Managing Live Data Connections to Local Processes _(new in 4.4.1)_
 
 As of STS 4.4.1 there is a minimal UI provided by both Eclipse and Vscode Spring Boot support to allow a user
 to explicitly connect / refresh / disconnect to running processes on the local machine. 
