@@ -4,6 +4,8 @@
 * _(Spring Boot)_ enhancement: Goto Symbol now also works from XML bean files.
 * _(Spring Boot)_, _(Eclipse)_ fixed: Completion in `application.properties` sometimes leaves some 'garbage' text.
 * _(Spring Boot)_: improve performance of xml symbol scanning.
+* _(Spring Boot)_: updated lsp4xml to 0.9.1 to address ([CVE-2019-18212](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2019-18212)) + ([CVE-2019-18213](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2019-18213))
+* _(Spring Boot)_: improve performance of xml symbol scanning.
 * _(Concourse)_ enhancement: added support for `registry-image` resource type.
    ([#380](https://github.com/spring-projects/sts4/issues/380))
 
