@@ -2,14 +2,11 @@ This guides you through the various installation steps for the STS4 components o
 
 ## Spring Tool Suite 4 (the Eclipse-based distribution)
 
-Download the full featured Spring Tool Suite 4 distribution that has everything pre-installed:
+To download the full featured Spring Tool Suite 4 distribution that has everything pre-installed, please go to:
 
-* [STS 4.4.1.RELEASE for Windows 64bit (regular ZIP package)](https://download.springsource.com/release/STS4/4.4.1.RELEASE/dist/e4.13/spring-tool-suite-4-4.4.1.RELEASE-e4.13.0-win32.win32.x86_64.zip)
-* [STS 4.4.1.RELEASE for Windows 64bit (self-extracting JAR)](https://download.springsource.com/release/STS4/4.4.1.RELEASE/dist/e4.13/spring-tool-suite-4-4.4.1.RELEASE-e4.13.0-win32.win32.x86_64.self-extracting.jar)
-* [STS 4.4.1.RELEASE for macOS 64bit](https://download.springsource.com/release/STS4/4.4.1.RELEASE/dist/e4.13/spring-tool-suite-4-4.4.1.RELEASE-e4.13.0-macosx.cocoa.x86_64.dmg)
-* [STS 4.4.1.RELEASE for Linux/GTK 64bit](https://download.springsource.com/release/STS4/4.4.1.RELEASE/dist/e4.13/spring-tool-suite-4-4.4.1.RELEASE-e4.13.0-linux.gtk.x86_64.tar.gz)
+* [Spring Tools 4 Main Page](https://spring.io/tools)
 
-**Note:** Expand STS4 zip on Windows with 7-Zip to avoid [Path too long issue](FAQ#path-too-long-while-expanding-sts4-zip-on-windows) or use the new self-extracting JAR version for Windows. If extracts itself after double-clicking on the JAR file. Another options is edit Windows registry to accept long paths.
+**Note:** For Windows, the download is a self-extracting JAR archive. Double click and it will expand itself on disc.
 
 Alternatively, you can install Spring Tools 4 for Eclipse components into an existing Eclipse install. You need the latest Eclipse 2019-09 release as a prerequisite in this case (download Eclipse 2019-09 from here: https://www.eclipse.org/downloads/packages).
 
