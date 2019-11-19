@@ -1,3 +1,28 @@
+## 2019-11-21 (4.4.2 RELEASE)
+
+* _(Spring Boot), (Eclipse)_ enhancement: new actions to connect/refresh/disconnect live hover information for running Spring Boot projects now available from the Boot Dashboard menus (context-menu + view toolbar)
+* _(Spring Boot), (Eclipse)_ enhancement: additional preference options added for live hover mechanism
+* _(Spring Boot), (Eclipse)_ enhancement: Optional link console tab with Boot Dashboard selection ([#386](https://github.com/spring-projects/sts4/issues/386))
+* _(Spring Boot), (Eclipse)_ bugfix: live hovers show up again for projects based on newer versions of Spring Boot and being deployed to a CF target
+* _(Spring Boot), (Eclipse)_ bugfix: strange sorting of content-assist proposals for property keys in `@Value` annotation params
+* _(Spring Boot), (VSCode)_: early version of more detailed progress reporting for live hover information mechanism
+* _(Spring Boot)_ bugfix: CTRL-click in yaml file inaccurate (for 'nested' properties)
+* _(Eclipse)_ bugfix: Eclipse refactoring crash when rename a class with refactoring ([#399](https://github.com/spring-projects/sts4/issues/399))
+* _(Concourse)_ enhancement: Concourse extension doesn't know about check_every for a resource type
+   ([#382](https://github.com/spring-projects/sts4/issues/382))
+* _(Concourse)_ enhancement: Concourse extension doesn't know about on_error for jobs
+   ([#383](https://github.com/spring-projects/sts4/issues/383))
+* _(Concourse)_ enhancement: complains about old_name in a job
+   ([#388](https://github.com/spring-projects/sts4/issues/388))
+* _(Concourse)_ enhancement: Fix concourse task schema
+   ([#387](https://github.com/spring-projects/sts4/issues/387)) - PR from @z4ce
+* _(Concourse)_ enhancement: Add support for `build_log_retention` attribute in 'Job'
+   ([#389](https://github.com/spring-projects/sts4/issues/389))
+* _(Concourse)_ enhancement: Support validation and completions inside `params` of `resource_type`
+   ([#390](https://github.com/spring-projects/sts4/issues/390))
+* _(Concourse)_ enhancement: Concourse 'aggregate' property is now marked as deprecated
+
+
 ## 2019-10-24 (4.4.1 RELEASE)
 
 * _(Spring Boot)_ Provide UI to allow user to explicitly connect/disconnect to/from processes to collect Live Hover data from. See the [wiki](https://github.com/spring-projects/sts4/wiki/Live-Application-Information#managing-live-data-connections-to-local-processes) for details.
