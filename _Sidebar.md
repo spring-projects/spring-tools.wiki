@@ -1,7 +1,7 @@
 * [Installation (latest Release)](https://github.com/spring-projects/sts4/wiki/Installation)
   - [Previous Releases](Previous-Versions)
 * User Guide
-  - [Starter Projects](Starter-Projects)
+  - [Getting Started](Starter-Projects)
   - [Navigation](Navigation)
   - [Live Application Information](Live-Application-Information)
   - [Content Assist](Content-Assist)
