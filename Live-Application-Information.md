@@ -65,13 +65,13 @@ Type the word `live` in the box and the relevant commands will be revealed:
 The same commands that can be accessed from Eclipse Quick Access can also be accessed
 from the boot dashboard from three different places:
 
-From the Boot Dashboard view's menu: 
-
-[[/images/eclipse-live-bootdash-view-menu.png|Boot Dash View Menu]]
-
 From the Context Menu of a running Boot Application node:
 
 [[/images/eclipse-live-bootdash-context-menu.png|Boot Dash Context Menu]]
+
+From the Boot Dashboard view's menu: 
+
+[[/images/eclipse-live-bootdash-view-menu.png|Boot Dash View Menu]]
 
 From the lightbulb menu button in the toolbar:
 
@@ -166,7 +166,7 @@ TLDR; If an app is deployed to cloudfoundry using the STS 4 Eclipse Spring Boot 
 
 [[/images/screenshot-enable-jmx-deployment-option.png|Enable JMX Deployment Option]]
 
-Once the app is depployed. Live hovers will work automaticlly for that remotely deployed application.
+Once the app is deployed. Live hovers will work automatically for that remotely deployed application.
 
 ### Details
 
