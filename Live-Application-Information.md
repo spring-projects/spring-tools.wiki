@@ -26,18 +26,19 @@ In case you run your Spring app in a local Tomcat, you need to set this VM argum
 
 _Please not that this feature for non-Boot Spring applications is limited to bean definitions and their wirings (see below for more details). Other live hover information (like request mappings, conditions, etc.) are not supported yet. Also projects need to use at least Spring 4.3 or beyond._
 
-## Managing Live Data Connections to Local Processes _(new in 4.4.1)_
+## Managing Live Data Connections _(new in 4.4.1)_
 
 As of STS 4.4.1 there is a minimal UI provided by both Eclipse and Vscode Spring Boot support to allow a user
-to explicitly connect / refresh / disconnect to running processes on the local machine. 
+to explicitly connect / refresh / disconnect to running processes that are accessible on the local machine. This
+includes both processes running locally, as well as remote processes that are accessible via JMX over an ssh tunnel. 
 
 In previous versions the spring boot language server would automatically try to connect to any JVM processes it could see. 
 
-As of STS 4.4.1 this is now only the case for processes that are launched directly from the Spring Boot Dashboard in Eclipse. Furthermore, even this automatation can be disabled via a Eclipse preference under "Window >> Preferences >> Language Server >> Spring Boot Language Server":
+As of STS 4.4.1 this is now only the case for processes that are launched directly from the Spring Boot Dashboard in Eclipse. (For remote processes the 'JMX tunnel' option must also be enabled when the app is deployed). This automation can be disabled via a Eclipse preference under "Window >> Preferences >> Language Server >> Spring Boot Language Server":
 
 [[/images/automatic-process-tracking-preference.png|automatic process tracking preferences]]
 
-Instead of the automatied process there is now a minimal UI that allows
+Instead of the automated process there is now a minimal UI that allows
 the user to explicitly 
 
 - select a process and connect to it and collect data.
@@ -83,10 +84,11 @@ on the currently selected nodes in the tree. Specificially:
   only commands that relate to processes corresponding to the selected elements will be 
   displayed in the menu. 
 
-- if no applications are currently selected. No filter is applied and all available commands
-  are shown. This option is useful to connect to processes that were not launched via the
-  Boot Dashboard itself (if any element is selected, the filter associated with that element
-  would remove the command from menu). 
+- if no applications are currently selected. No filter is applied and commands relating to
+  all known processes are shown, whether or not they have a known relation to an element 
+  displayed in the Boot Dash or not. This option is useful to connect to processes that were 
+  not launched via the Boot Dashboard itself (if any element is selected, the filter associated 
+  with that element would remove the command from the menu). 
 
 ### Managing Live Data Connections in Vscode
 
