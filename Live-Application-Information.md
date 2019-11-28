@@ -1,8 +1,8 @@
-STS4 automatically detects JVM processes for running Spring applications on your local machine.
+STS4 can automatically detect JVM processes for running Spring applications on your local machine.
 
 When a running app is detected, STS 4 automatically shows hints by highlighting sections of source code with a light green background. Hovering over the highlights with the mouse pointer, data from the running app is displayed in a popup.
 
-For some types of information, STS 4 may also show a 'quick summary' as a codelens. Codelenses are only supported in Eclipse and Vscode at the moment, not in atom. For Eclipse this has to be enabled via *Preferences >> Language Servers >> Spring Language Servers >> Spring Boot Language Server*.
+For some types of information, STS 4 may also show a 'quick summary' as a codelens. Codelenses are supported in Eclipse, Vscode and Theia. For Eclipse this has to be enabled via *Preferences >> Language Servers >> Spring Language Servers >> Spring Boot Language Server*.
 
 If there are multiple instances of the app running on your machine, the live data from all those instances will show up in the hover information.
 
@@ -44,15 +44,49 @@ the user to explicitly
 - refresh the data from a connected process
 - disconnect from a connected process
 
-### Managing Live Data Connections in Eclipse
+### Managing Live Data Connections in Eclipse.
 
-In Eclipse this UI can be invoked using the 'Quick Access' search box:
+In Eclipse this UI can be invoked using either the 'Quick Access' search box or 
+from the [[Boot Dashboard]].
+
+### Managing Live Data Connections with Eclipse 'Quick Access'.
+
+The 'Quick Access', is a search box at the top-right of your workspace window:
 
 [[/images/eclipse-quickaccess.png|eclipse quick access]]
 
 Type the word `live` in the box and the relevant commands will be revealed:
 
 [[/images/eclipse-quickaccess-live.png|eclipse quick access]]
+
+### Managing Live Data Connections from Boot Dashboard.
+
+The same commands that can be accessed from Eclipse Quick Access can also be accessed
+from the boot dashboard from three different places:
+
+From the Boot Dashboard view's menu: 
+
+[[/images/eclipse-live-bootdash-view-menu.png|Boot Dash View Menu]]
+
+From the Context Menu of a running Boot Application node:
+
+[[/images/eclipse-live-bootdash-context-menu.png|Boot Dash Context Menu]]
+
+From the lightbulb menu button in the toolbar:
+
+[[/images/eclipse-live-bootdash-toolbar-menu.png|Boot Dash Toolbar Menu]]
+
+All the menus work in a similar way and will try to filter the command's shown based
+on the currently selected nodes in the tree. Specificially:
+
+- if one or more applications are selected then a filter is applied so that 
+  only commands that relate to processes corresponding to the selected elements will be 
+  displayed in the menu. 
+
+- if no applications are currently selected. No filter is applied and all available commands
+  are shown. This option is useful to connect to processes that were not launched via the
+  Boot Dashboard itself (if any element is selected, the filter associated with that element
+  would remove the command from menu). 
 
 ### Managing Live Data Connections in Vscode
 
