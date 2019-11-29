@@ -84,7 +84,7 @@ Most of the properties for the deployment are specified using the standard
 
 The dialog lets you choose between two modes 'manual' and 'file'. With the manual option you are performing a one-time deployment. The properties are entered into the dialog but not saved anywhere after deployment is performed. With the 'file' option you can pick an existing deployment manifest from your workspace and the deployment parameters will be read from that file. In both cases you can edit the parameters in the dialog prior to pressing the OK button to proceed with the deployment. 
 
-At the bottom of the dialog is a option to 'Enable JMX Ssh Tunnel'. This tells STS to Activate JMX support in the app and, after the app is deployed successfully, create an ssh tunnel that makes this accessible locally over an SSH tunnel. This feature and its uses are discussed in more detail in [[Cloudfoundry JMX SSH Tunnel Support]].
+At the bottom of the dialog is a option to 'Enable JMX Ssh Tunnel'. This tells STS to Activate JMX support in the app and, after the app is deployed successfully, create an ssh tunnel that makes this accessible locally over an SSH tunnel. This feature and its uses are discussed in more detail in this [[section|https://github.com/spring-projects/sts4/wiki/Live-Application-Information#automatic-app-deployed-from-boot-dashboard]].
 
 Once the app is deployed, the boot dashboard will keep the association between the project in your workspace and the deployed app on Cloud Foundry (and will show this association in the boot dashboard).
 
@@ -100,7 +100,7 @@ reconcile the differences before proceeding with the deployment.
 
 [[/images/15b-redeploy-diff.png|Boot Dashboard CF Re-deployment Diffing]]
 
-## Tunneling local services for mixed deployments
+## NGROK Tunneling local services for mixed deployments
 
 Once you have deployed your apps on Cloud Foundry, you often don’t need to work on everything locally at the same time. Usually you focus on certain parts of the application and sometimes you would like to use use even both: some services running on Cloud Foundry and some services running on your local machine in your IDE. But how do they interact?
 
@@ -113,4 +113,3 @@ The way this works is: You have a service discovery mechanism for your microserv
 Clients to this service will now get this tunnel URL from Eureka instead of (or in addition to) the default instance of your service that might be running on Cloud Foundry already - and will call your locally running service instead of the one on CF. You can iterate on your local service quickly or even debug it.
 
 This mixed deployment scenario is obviously not useful for production or team environments, where multiple people are using the applications on CF simultaneously. But this is extremely useful for testing and development environments.
-
