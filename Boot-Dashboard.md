@@ -82,10 +82,9 @@ about how you want the app to be deployed.
 Most of the properties for the deployment are specified using the standard 
 [Cloudfoundry Manifest](https://docs.cloudfoundry.org/devguide/deploy-apps/manifest.html) format that is also used by the `cf push` CLI. 
 
-The dialog lets's you choose between two modes 'manual' and 'file'. With the manual option you are performing a one-time deployment. The properties are entered into the dialog but not saved anywhere after depployment.
-With the 'file' option you can pick an existing deployment manifest from the workspace and the deployment 
-parameters will be read from that file. In both cases you can edit the parameters in the dialog prior to
-pressing the OK button to proceed with the deployment. At the bottom of the dialog is a option to 'Enable JMX Ssh Tunnel'. This tells STS to Activate JMX support in the app and, after the app is deployed, make this accessible locally over an SSH tunnel. This feature is discussed in more detail in [[Cloudfoundry JMX SSH Tunnel Support]].
+The dialog lets you choose between two modes 'manual' and 'file'. With the manual option you are performing a one-time deployment. The properties are entered into the dialog but not saved anywhere after deployment is performed. With the 'file' option you can pick an existing deployment manifest from your workspace and the deployment parameters will be read from that file. In both cases you can edit the parameters in the dialog prior to pressing the OK button to proceed with the deployment. 
+
+At the bottom of the dialog is a option to 'Enable JMX Ssh Tunnel'. This tells STS to Activate JMX support in the app and, after the app is deployed successfully, create an ssh tunnel that makes this accessible locally over an SSH tunnel. This feature and its uses are discussed in more detail in [[Cloudfoundry JMX SSH Tunnel Support]].
 
 Once the app is deployed, the boot dashboard will keep the association between the project in your workspace and the deployed app on Cloud Foundry (and will show this association in the boot dashboard).
 
