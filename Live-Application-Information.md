@@ -184,8 +184,6 @@ There are two ways to satisfy these additional requirements. An easy automatic w
 
 When deploying an app to Cloudfoundry there is an option near the bottom of the Deployment Dialog where you can enable JMX.
 
-This makes live hover information work for the remote application.
-
 What happens under the hood:
 
 - JMX is enabled on the deployed application by setting additional system properties via the `JAVA_OPTS` environment variable.
@@ -193,6 +191,16 @@ What happens under the hood:
 - The editor is configured with a JMX url pointing to that local port.
 
 This makes live hover information work for the remote application.
+
+Note: You can find the exact and full url for the local tunnel proxy in the property page for the deployed app in the Boot Dashboard. To access this page, right click the deployed app node and select the 'Show Properties' action. 
+
+[[/images/cf-app-show-properties.png|Show Properties Action]]
+
+On the property page you can then find a property called 'JMX URL'. 
+
+[[/images/jmx-ssh-properties.png|JMX SSH Tunnel Properties]]
+
+You can copy this url into your clipboard and then use it, for example to connect `jconsole` to your remote app and inspect it. This process should also work for any other tool that works over JMX.
 
 ### Manual
 
