@@ -64,9 +64,15 @@ A single configuration is created automatically when an app is launched. To help
 
 [[/images/boot-dash-duplicate-config-action|Boot Dash Filter Solitary Launch]]
 
+Tip: If you want to run multple instances of a single local app simultaneously (e.g. you want to bind multiple local instances of a service via Eureka), you can set the property `server.port=0` to let spring-boot pick a port dynamically (otherwise all but one of your launches will fail because the port is already bound).
+
+Nevertheless there might be some launch configs in your workspace that you do not like to see in the boot dashboard. For this case the Spring Boot launch configs provides an option that hides it.
+
+[[/images/boot-dashboard-hide-launch-config|Boot Dash Hide Launch]]
+
 # Working with Cloud Foundry
 
-In this section we will move beyond local applications and take a look at remote apps deployed to a cloud runtime.
+In this section we will move beyond local applications and take a look using the Boot Dash with remote apps deployed to a cloud runtime.
 
 ## Creating a Cloudfoundry 'Target'
 
