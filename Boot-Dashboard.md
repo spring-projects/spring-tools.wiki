@@ -34,7 +34,7 @@ Often there is no need anymore to know about the port of a running app - since y
 
 By default, this opens an Eclipse/STS internal browser view. If you prefer to use an external browser, you can set this in the preferences.
 
-By default, double-click will open theroot url path '/' on your app. If this is not what you want, you can customize that. Open the properties view, select the project in the boot dashboard and enter the default URL extension that you prefer. The double-click will open the default URL of the app + your customized extension to it.
+By default, double-click will open the root url path '/' on your app. If this is not what you want, you can customize that. Open the properties view, select the project in the boot dashboard and enter the default URL extension that you prefer. The double-click will open the default URL of the app + your customized extension to it.
 
 [[/images/06-path.png|Boot Dashboard Default Path]]
 
@@ -50,7 +50,7 @@ The more microservice projects you have in your workspace, the more likely it is
 
 Since STS 3.7.3 the Boot Dashboard supports multiple launch configurations per project. This means that if you have somehow created multiple launch configs for a given project, they will automatically show up in the boot dashboard as children of the project's node in the tree.
 
-[[/images/boot-dash-multiple-launches|Boot Dash Multiple Launches]]
+[[/images/boot-dash-multiple-launches.png|Boot Dash Multiple Launches]]
 
 All the features of the boot dashboard work for those individual launch configs, as well as selections of them, in a way similar to they do when selecting multiple local apps. For examle, you can start/debug/stop them, jump to the associated console view, open a browser window for that running application, set a default path per launch config (in case you want to have different default path settings for your launch configs), tag them, and so on.
 
@@ -58,17 +58,17 @@ The project node in the dashboard also works as a shortcut for all its children.
 
 To reduce clutter and to maintain the simplicity of the UI for the common case where there's just one launch configuration per-project, a Hide Solitary Launch Configurations filter is applied to the Dashboard by default, but you can disable this filter if you wish:
 
-[[/images/boot-dash-filter-solitary-launch-config|Boot Dash Filter Solitary Launch]]
+[[/images/boot-dash-filter-solitary-launch-config.png|Boot Dash Filter Solitary Launch]]
 
 A single configuration is created automatically when an app is launched. To help you deal with multiple launch configs for a project, the context menu provides actions that allow you to quickly open a launch config editor; to duplicate an existing launch config; or to delete one.
 
-[[/images/boot-dash-duplicate-config-action|Boot Dash Filter Solitary Launch]]
+[[/images/boot-dash-duplicate-config-action.png|Boot Dash Filter Solitary Launch]]
 
 Tip: If you want to run multple instances of a single local app simultaneously (e.g. you want to bind multiple local instances of a service via Eureka), you can set the property `server.port=0` to let spring-boot pick a port dynamically (otherwise all but one of your launches will fail because the port is already bound).
 
 Nevertheless there might be some launch configs in your workspace that you do not like to see in the boot dashboard. For this case the Spring Boot launch configs provides an option that hides it.
 
-[[/images/boot-dashboard-hide-launch-config|Boot Dash Hide Launch]]
+[[/images/boot-dashboard-hide-launch-config.png|Boot Dash Hide Launch]]
 
 # Working with Cloud Foundry
 
