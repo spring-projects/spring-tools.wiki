@@ -46,6 +46,24 @@ The more microservice projects you have in your workspace, the more likely it is
 
 [[/images/08-filter.png|Boot Dashboard Filter]]
 
+## Running Multiple Instances of the Same Local App
+
+Since STS 3.7.3 the Boot Dashboard supports multiple launch configurations per project. This means that if you have somehow created multiple launch configs for a given project, they will automatically show up in the boot dashboard as children of the project's node in the tree.
+
+[[/images/boot-dash-multiple-launches|Boot Dash Multiple Launches]]
+
+All the features of the boot dashboard work for those individual launch configs, as well as selections of them, in a way similar to they do when selecting multiple local apps. For examle, you can start/debug/stop them, jump to the associated console view, open a browser window for that running application, set a default path per launch config (in case you want to have different default path settings for your launch configs), tag them, and so on.
+
+The project node in the dashboard also works as a shortcut for all its children. It provides displays a quick summary of the individual launch configs and allows you to execute bulk actions on them, like start or stop them all.
+
+To reduce clutter and to maintain the simplicity of the UI for the common case where there's just one launch configuration per-project, a Hide Solitary Launch Configurations filter is applied to the Dashboard by default, but you can disable this filter if you wish:
+
+[[/images/boot-dash-filter-solitary-launch-config|Boot Dash Filter Solitary Launch]]
+
+A single configuration is created automatically when an app is launched. To help you deal with multiple launch configs for a project, the context menu provides actions that allow you to quickly open a launch config editor; to duplicate an existing launch config; or to delete one.
+
+[[/images/boot-dash-duplicate-config-action|Boot Dash Filter Solitary Launch]]
+
 # Working with Cloud Foundry
 
 In this section we will move beyond local applications and take a look at remote apps deployed to a cloud runtime.
