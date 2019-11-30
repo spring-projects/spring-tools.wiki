@@ -48,25 +48,26 @@ The more microservice projects you have in your workspace, the more likely it is
 
 ## Running Multiple Instances of the Same Local App
 
-Since STS 3.7.3 the Boot Dashboard supports multiple launch configurations per project. This means that if you have somehow created multiple launch configs for a given project, they will automatically show up in the boot dashboard as children of the project's node in the tree.
+Since STS 3.7.3 the Boot Dashboard supports multiple launch configurations per project. If a project has more than one associated launch config, then they will automatically show up as children of the project's node in the tree.
 
 [[/images/boot-dash-multiple-launches.png|Boot Dash Multiple Launches]]
 
-All the features of the boot dashboard work for those individual launch configs, as well as selections of them, in a way similar to they do when selecting multiple local apps. For examle, you can start/debug/stop them, jump to the associated console view, open a browser window for that running application, set a default path per launch config (in case you want to have different default path settings for your launch configs), tag them, and so on.
+All the features of the boot dashboard work for those individual launch configs, as well as selections of them, in the ways you would expect.
+For examle, you can start/debug/stop them, either individually or in groups. You can jump to the associated console view, open a browser window for that running application, set a default path per launch config (in case you want to have different default path settings for your launch configs), tag them, and so on.
 
-The project node in the dashboard also works as a shortcut for all its children. It provides displays a quick summary of the individual launch configs and allows you to execute bulk actions on them, like start or stop them all.
+The project node in the dashboard also works as a shortcut for all its children. It displays a quick summary of the individual launch configs and allows you to execute bulk actions on them, like start or stop them all at once.
 
-To reduce clutter and to maintain the simplicity of the UI for the common case where there's just one launch configuration per-project, a Hide Solitary Launch Configurations filter is applied to the Dashboard by default, but you can disable this filter if you wish:
+To reduce clutter and to maintain the simplicity of the UI for the common case where there's just one launch configuration per-project, a 'Hide Solitary Launch Configurations' filter is applied to the Dashboard by default, but you can disable this filter if you wish:
 
 [[/images/boot-dash-filter-solitary-launch-config.png|Boot Dash Filter Solitary Launch]]
 
-A single configuration is created automatically when an app is launched. To help you deal with multiple launch configs for a project, the context menu provides actions that allow you to quickly open a launch config editor; to duplicate an existing launch config; or to delete one.
+A single configuration is created automatically when an app is launched. To help you deal with multiple launch configs for a project, the context menu provides some actions that allow you: to quickly open a launch config editor; to duplicate an existing launch config; or to delete one.
 
 [[/images/boot-dash-duplicate-config-action.png|Boot Dash Filter Solitary Launch]]
 
 Tip: If you want to run multple instances of a single local app simultaneously (e.g. you want to bind multiple local instances of a service via Eureka), you can set the property `server.port=0` to let spring-boot pick a port dynamically (otherwise all but one of your launches will fail because the port is already bound).
 
-Nevertheless there might be some launch configs in your workspace that you do not like to see in the boot dashboard. For this case the Spring Boot launch configs provides an option that hides it.
+Nevertheless there might be some launch configs in your workspace that you do not like to see in the boot dashboard. For this case the Spring Boot launch config provides an option that hides it.
 
 [[/images/boot-dashboard-hide-launch-config.png|Boot Dash Hide Launch]]
 
