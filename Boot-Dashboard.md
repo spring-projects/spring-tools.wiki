@@ -138,3 +138,51 @@ The way this works is: You have a service discovery mechanism for your microserv
 Clients to this service will now get this tunnel URL from Eureka instead of (or in addition to) the default instance of your service that might be running on Cloud Foundry already - and will call your locally running service instead of the one on CF. You can iterate on your local service quickly or even debug it.
 
 This mixed deployment scenario is obviously not useful for production or team environments, where multiple people are using the applications on CF simultaneously. But this is extremely useful for testing and development environments.
+
+## Spring Boot Dev Tools Integration
+
+In section we will take a deeper look at using the [Spring Boot Devtools](https://spring.io/blog/2015/06/17/devtools-in-spring-boot-1-3) in combination with the boot dashboard.
+
+### Quickly deploy code changes
+
+For local apps, using the Spring Boot Devtools is straightforward. As soon as you add the Spring Boot Devtools to your project as a dependency (there is an easy menu option for that in the Spring category of the Project exlorer context menu) and start your app, it will listen for local changes to configuration and class files and kick a restart of the app for you automatically. You don’t even need to restart the app yourself, the Spring Boot Devtools will do that for you automatically. Since STS/Eclipse produces and updates class files whenever you save a file, all this happens automatically for you when working within STS.
+
+[[/images/17-enable-devtools.png|Enable Devtools]]
+
+This story gets more interesting if you run your Spring Boot apps on a remote runtime like Cloud Foundry. In principle, you can use the Spring Boot Devtools in such a remote setting as well, but it requires a bit more work. The good news is that the Spring Boot Dashboard helps you with that.
+
+As soon as you deploy or restart (and therefore update) a Spring Boot app on Cloud Foundry (using the boot dashboard) that has the Spring Boot Devtools on its classpath, the boot dashboard will configure the boot app on CF for the remote usage of the devtools automatically. This includes primarily the setting of a remote secret - to allow remote devtools access to it.
+
+Once the devtools-enabled boot app is running on Cloud Foundry, you can easily start the boot devtools remote client application for it. This client application runs locally on your machine and connects to the remote application on Cloud Foundry. It watches for file changes, uploads them to the app on Cloud Foundry and triggers a restart of the app on Cloud Foundry.
+
+[[/images/18-devtools-client.png|Start Devtools Client]]
+
+Since the remote client app will watch for file changes within the project on your local machine, you can continue to work within your IDE as usual. Changed files are automatically updated to the Cloud Foundry version of the app by the remote client app. The counterpart on Cloud Foundry will restart the boot app once those changed files are stored to the app on Cloud Foundry. This works for newly compiled source code as well as for changed resource files.
+
+This allows you to achieve quick turnaround cycles when working on your project even if it is deployed to a remote cloud runtime.
+
+## Debugging Remote App over an SSH Tunnel
+
+It is possible to attach the Eclipse/STS Java debugger directly to a remote application and debug it just like you would a local application.
+
+The process for attaching the debugger to a remote application can be somewhat tedious to setup manually. For a CF application, for example, it
+would involve steps such as:
+
+- passing debug arguments to the remote JVM on launch
+- establishing an SSH tunnel to the remote application to forward debug traffic to / from your local machine to the remote JVM.
+- creating and properly configuring a remote debug launch configuration in STS/Eclipse to connect to the local tunnel.
+- launching the remote debug configuration.
+
+For applications deployed via the Boot Dashboard we make this process very easy. All you have to do is (Re)start your app in debug
+mode from the Boot Dashboard by clicking the [[/images/bug-icon.png|Bug Icon]] icon in the toolbar. When you click that button. The app
+is restarted and all of these above steps are performed automatically. The restart may take a little while (as it involves re-pushing the app
+to set the right launch parameters on startup). Just sit back and wait and eventually the app will be deployed, an SSH tunnel created
+and the Eclipse Java debugger is connected to the app.
+
+[[/images/boot-dash-ssh-debug-tunnel.png|Starting CF App With Debug Tunnel]]
+
+You can debug the application that is running on the cloud runtime in the same way as local applications, including setting breakpoints, inspecting variables, or even hot-swapping code.
+
+[[/images/19-debugging.png|Debugging Remote App]]
+
+Note while debugging remote apps in this way does work, you will notice a significant slowdown in debugging and the debu UI. This is caused by the tunneling of the remote debug protocol over the SSH tunnel. As an alternative, you might want to consider running and debugging the app locally and connecting it up with the rest of your application services via the [[#ngrok-tunneling-local-services-for-mixed-deployments|ngrok tunneling]] feature that we described earlier.
