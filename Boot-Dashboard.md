@@ -185,4 +185,4 @@ You can debug the application that is running on the cloud runtime in the same w
 
 [[/images/19-debugging.png|Debugging Remote App]]
 
-Note while debugging remote apps in this way does work, you will notice a significant slowdown in debugging and the debu UI. This is caused by the tunneling of the remote debug protocol over the SSH tunnel. As an alternative, you might want to consider running and debugging the app locally and connecting it up with the rest of your application services via the [[#ngrok-tunneling-local-services-for-mixed-deployments|ngrok tunneling]] feature that we described earlier.
+Note while debugging remote apps in this way does work, you will notice a significant slowdown in debugging and the debu UI. This is caused by the tunneling of the remote debug protocol over the SSH tunnel. As an alternative, you might want to consider running and debugging the app locally and connecting it up with the rest of your application services via the [ngrok tunneling](https://github.com/spring-projects/sts4/wiki/Boot-Dashboard#ngrok-tunneling-local-services-for-mixed-deployments) feature that we described earlier.
