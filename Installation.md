@@ -39,110 +39,46 @@ More detailed instructions on installing extension from Visual Studio Marketplac
 ## Theia
 Theia IDE is not a "box" product that can be just downloaded. It is usually deployed either in a Cloud and served over the web or locally on the desktop as Electron application. For more information about Theia see https://www.theia-ide.org/
 
-If Theia IDE is deployed and running somewhere then STS extensions can be installed into Theia with the [Extension Manager](https://www.youtube.com/watch?time_continue=37&v=1SwQbOL4gdQ). Search and install the following extensions:
-- `@pivotal-tools/theia-spring-boot`
-- `@pivotal-tools/theia-cf-manifest-yaml`
-- `@pivotal-tools/theia-concourse`
-- `@pivotal-tools/theia-bosh`
+Theia now supports installing and [using VS Code extensions in Theia](https://eclipsesource.com/blogs/2019/10/31/using-vs-code-extensions-in-eclipse-theia-and-che/)
+and we no longer build or support the STS Theia extensions that we produced upto STS version 4.4. 
 
-Otherwise Theia IDE can be deployed with STS extensions from scratch (as a browser application):
-- Ensure **NPM** and **YARN** are installed on your machine.
-- Create a folder and name it `Theia-IDE` for example.
-- Create a `Theia-IDE/package.json` file with the following contents:
-```
-{
-  "private": true,
-  "name": "browser-app",
-  "version": "0.0.0",
-  "dependencies": {
-    "@pivotal-tools/theia-spring-boot": "latest",
-    "@theia/core": "latest",
-    "@theia/editor": "latest",
-    "@theia/file-search": "latest",
-    "@theia/filesystem": "latest",
-    "@theia/git": "latest",
-    "@theia/java": "latest",
-    "@theia/languages": "latest",
-    "@theia/markers": "latest",
-    "@theia/messages": "latest",
-    "@theia/monaco": "latest",
-    "@theia/navigator": "latest",
-    "@theia/outline-view": "latest",
-    "@theia/preferences": "latest",
-    "@theia/process": "latest",
-    "@theia/search-in-workspace": "latest",
-    "@theia/terminal": "latest",
-    "@theia/textmate-grammars": "latest",
-    "@theia/workspace": "latest"
-  },
-  "devDependencies": {
-    "@theia/cli": "latest"
-  },
-  "scripts": {
-    "prepare": "theia build",
-    "start": "theia start",
-    "watch": "theia build --watch"
-  },
-  "theia": {
-    "target": "browser"
-  }
-}
-```
-Feel free to substitute `"@pivotal-tools/theia-spring-boot": "latest"` with any other STS extension or simply add other extensions if you'd like to have more than one.
-- Step into the `Theia-IDE` folder and run the terminal command `yarn`
-- Run `yarn start` in the terminal (should prompt you to navigate to https://localhost:3000)
-- Navigate to `https://localhost:3000` - Theia IDE UI should be served there
+Fear not, however, we are still supporting Theia through out our VScode extensions which have been tested and work
+within Theia.
 
-#### Another option is deploy Theia as a Desktop application based on Electron
-- Ensure **NPM** and **YARN** are installed on your machine.
-- Create a folder and name it `Theia-Desktop` for example.
-- Create a `Theia-Desktop/package.json` file with the following contents:
-```
-{
-  "private": true,
-  "name": "electron-app",
-  "version": "0.0.0",
-  "dependencies": {
-    "@pivotal-tools/theia-spring-boot": "latest",
-    "@theia/core": "latest",
-    "@theia/editor": "latest",
-    "@theia/file-search": "latest",
-    "@theia/filesystem": "latest",
-    "@theia/git": "latest",
-    "@theia/java": "latest",
-    "@theia/languages": "latest",
-    "@theia/markers": "latest",
-    "@theia/messages": "latest",
-    "@theia/monaco": "latest",
-    "@theia/navigator": "latest",
-    "@theia/outline-view": "latest",
-    "@theia/preferences": "latest",
-    "@theia/process": "latest",
-    "@theia/search-in-workspace": "latest",
-    "@theia/terminal": "latest",
-    "@theia/textmate-grammars": "latest",
-    "@theia/workspace": "latest",
+If Theia IDE is deployed and running somewhere then STS extensions can be installed into Theia with the [Extension Manager](https://www.youtube.com/watch?time_continue=37&v=1SwQbOL4gdQ). You can use the Extension Manager to install the STS 4 vscode extensions which you can get from our [[VSCode Extensions Downloads]] page.
+ Note that in order for this to work your Theia instance must have both the 
+ 
+ - the Extension Manager (package `@theia/plugin-ext`) *and* the 
+ - VSCode extension compatibility support (package `@theia/plugin-ext-vscode`).
 
-    "@theia/electron": "latest"
-  },
-  "devDependencies": {
-    "@theia/cli": "latest"
-  },
-  "scripts": {
-    "prepare": "theia build",
-    "start": "theia start",
-    "watch": "theia build --watch"
-  },
-  "theia": {
-    "target": "electron"
-  }
-}
-```
-Feel free to substitute `"@pivotal-tools/theia-spring-boot": "latest"` with any other STS extension or simply add other extensions if you'd like to have more than one.
-- Step into the `Theia-Desktop` folder and run the terminal command `yarn`
-- Run `yarn start` in the terminal (should open Electron app with Theia IDE UI)
+If you don't have a Theia IDE already running. You essentially have to build and run your own instance. In this
+case you can set it up so that STS 4 vscode extensions are automatically pre-installed.
 
-**Note: Fails to launch with "symbol not found" or some other weird exceptions? Execute `theia rebuild:electron` in the terminal**
+To make this process as easy as possible please refer to how we setup and build our own Theia test instance
+into a Docker image [here](https://github.com/spring-projects/sts4/tree/master/concourse/theia-docker-image). 
+
+You can use the same Dockerfile / scrips as follows:
+
+- clone the [STS 4 repo](https://github.com/spring-projects/sts4) and navigate to the [`concourse/theia-docker-image`](https://github.com/spring-projects/sts4/tree/master/concourse/theia-docker-image) folder.
+- place the STS4 vscode extension `.vsix` files you want to pre-install into the `plugins` folder there.
+
+Now you are ready to build the docker image:
+
+```
+$ docker build -t my-theia-sts4 .
+...
+Successfully built fedf2ac8a962
+Successfully tagged my-theia-sts4:latest
+```
+
+Once built you can run it as follows:
+
+```
+docker run -it --init  -p 3000:3000 -p 8080:8080 -v "$(pwd):/home/project:cached" my-theia-sts4
+```
+
+This will start Theia in a docker container and 'mount' your current directory as volume at `/home/project` in the
+container. You can then open it at http://localhost:3000.
 
 ## Atom _(deprecated since Spring Tools 4.3.0 release)_
 
