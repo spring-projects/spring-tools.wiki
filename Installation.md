@@ -51,8 +51,8 @@ Note that in order for this to work your Theia instance must have both the:
  - the Extension Manager (package `@theia/plugin-ext`) *and* the 
  - VSCode extension compatibility support (package `@theia/plugin-ext-vscode`) included.
 
-If you don't have a suitable Theia IDE already running, then you essentially have to build and run your own instance.
-In this case you can set it up so that STS 4 vscode extensions are automatically pre-installed at build-time.
+If you don't have a Theia IDE with these two packages already running, then you essentially have to build and
+run your own instance. In this case you can set it up so that STS 4 vscode extensions are automatically pre-installed at build-time.
 
 To make understand how to do this, you can refer to how we build our own Theia test instance
 into a Docker image [here](https://github.com/spring-projects/sts4/tree/master/concourse/theia-docker-image). 
