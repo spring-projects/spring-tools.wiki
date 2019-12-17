@@ -1,3 +1,13 @@
+## 2019-12-19 (4.5.0 RELEASE)
+
+* various improvements to the Spring Tools 4 user guide
+* _(Spring Boot)_ improvement: better and more consistent labels for running processes in live hover actions across the board
+* _(Eclipse)_: Spring Tools 4 for Eclipse distribution updated to Eclipse 2019-12 release
+* _(Eclipse)_ improvement: progress updates from new live hover mechanism now appears in Eclipse as well
+* _(Eclipse)_ bugfix: fixed NPE when deleting apps from CF via the boot dashboard
+* _(Eclipse)_ bugfix: finish button was disabled after selecting an org/space when creating a CF target in the boot dashboard
+
+
 ## 2019-11-21 (4.4.2 RELEASE)
 
 * _(Spring Boot), (Eclipse)_ enhancement: new actions to connect/refresh/disconnect live hover information for running Spring Boot projects now available from the Boot Dashboard menus (context-menu + view toolbar)
