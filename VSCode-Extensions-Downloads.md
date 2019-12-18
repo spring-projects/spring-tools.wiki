@@ -1,5 +1,5 @@
-STS 4.5 Release (Language Server version 1.14)
-==============================================
+STS 4.5 Release (Language Server 1.14)
+======================================
 
 - [vscode-spring-boot-1.14-RC.1.vsix](https://dist.springsource.com/release/STS4/vscode/vscode-spring-boot-1.14.0-RC.1.vsix)
 
