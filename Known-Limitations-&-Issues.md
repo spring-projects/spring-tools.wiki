@@ -4,8 +4,8 @@
   * JDK 1.8.0_060 and above are required for some features of [Spring Boot Java Support](https://marketplace.visualstudio.com/items?itemName=Pivotal.vscode-boot-java)
 
 * JDK required instead of a JRE
-  * Some features of the tooling (e.g. the live hover information) require you to run the tooling on top of a JDK instead of a JRE. So please take care to configure your Spring Tools 4 Eclipse installation with a JDK instead of a JRE. You can find the instructions here: https://wiki.eclipse.org/Eclipse.ini. Note this requirement *can* be satisfied by pointing at a jre-subdirectory that is nested inside of a jdk installation (a typical situation for JDK 8 installations). STS is able to find the corresponding/surrounding JDK in this case. 
-  * the same applies to the extensions for Visual Studio Code and Atom, so make sure you have your JAVA_HOME point to a JDK instead of a JRE.
+  * Some features of the tooling (e.g. the live hover information) require you to run the tooling on top of a JDK instead of a JRE. So please take care to configure your Spring Tools 4 Eclipse installation with a JDK instead of a JRE. You can find the instructions here: https://wiki.eclipse.org/Eclipse.ini. Note: this requirement *can* be satisfied by pointing at a jre-subdirectory that is nested inside of a jdk installation (this is a typical situation for JDK 8 installations and STS is able to recognize this and select the corresponding/surrounding JDK automatically in this case. 
+  * the same applies to the extensions for Visual Studio Code. For vscode, if a suitable JDK is not automatically detected by our launcher, it will issue an error message. You can override the detection logic it by setting a property `spring-boot.ls.java.home` in your workspace or user settings.
 
 * Windows
   * If "Live Boot Hints" not showing up when they are supposed to check if `<User-Temp-Folder>` has file `hsperf-<username>`. If yes, delete this file and restart your boot app and STS4 (Eclipse, VSCode or Atom).
