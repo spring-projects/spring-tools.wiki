@@ -2,22 +2,47 @@ This guides you through the various installation steps for the STS4 components o
 
 ## Spring Tool Suite 4 (the Eclipse-based distribution)
 
+### Spring Tools 4 ready-to-use distribution package
+
 To download the full featured Spring Tool Suite 4 distribution that has everything pre-installed, please go to:
 
 * [Spring Tools 4 Main Page](https://spring.io/tools)
 
 **Note:** For Windows, the download is a self-extracting JAR archive. Double click and it will expand itself on disc.
 
-Alternatively, you can install Spring Tools 4 for Eclipse components into an existing Eclipse install. You need the latest Eclipse 2019-09 release as a prerequisite in this case (download Eclipse 2019-09 from here: https://www.eclipse.org/downloads/packages).
+### Install Spring Tools 4 into an existing Eclipse (via the Marketplace)
 
-* Choose `Install New Software` in Eclipse and use this p2 repository URL:
+In order to install the Spring Tools 4 into an existing Eclipse install, you need the latest Eclipse 2019-12 release as a prerequisite (download Eclipse 2019-12 from here: https://www.eclipse.org/downloads/packages).
+
+You can install Spring Tools 4 into your existing Eclipse installation using the Eclipse Marketplace. Search for "Spring Tools 4" and install:
+
+[[/images/marketplace-sts4.png|Spring Tools 4 on the Eclipse Marketplace]]
+
+### Install Spring Tools 4 into an existing Eclipse (via a p2 repo)
+
+You can also use a p2 repository to install individual components of Spring Tools 4 into an existing Eclipse installation. Choose `Install New Software` in Eclipse and use this p2 repository URL:
+
   * Eclipse 4.14: https://download.springsource.com/release/TOOLS/sts4/update/e4.14/
   * Eclipse 4.13: https://download.springsource.com/release/TOOLS/sts4/update/e4.13/
   * Eclipse 4.12: https://download.springsource.com/release/TOOLS/sts4/update/e4.12/
-* Select the main features you wish to install and proceed.
 
-* In addition to those p2 repositories, we also provide an additional one:
-  * https://download.springsource.com/release/TOOLS/sts4/update/latest/
+* Select the main features you wish to install and proceed. The standard set of features is this:
+
+[[/images/p2-repo-install.png|Manually installing Spring Tools 4 into Eclipse]]
+
+For the reference, the feature IDs are:
+
+* `org.springframework.boot.ide.main.feature`
+* `org.springframework.tooling.boot.ls.feature`
+* `org.springframework.tooling.cloudfoundry.manifest.ls.feature`
+* `org.springframework.tooling.bosh.ls.feature`
+* `org.springframework.tooling.concourse.ls.feature`
+* `org.springframework.ide.eclipse.boot.dash.feature`
+* `org.springframework.ide.eclipse.xml.namespaces.feature`
+
+
+In addition to those p2 repositories, we also provide an additional one:
+* https://download.springsource.com/release/TOOLS/sts4/update/latest/
 
 This will provide you the latest Spring Tools 4 together with the latest Eclipse release and can be used to always stay on top of the latest Spring Tools 4 and the latest Eclipse version. Since it combines Spring Tools 4 and Eclipse release train repos, it is not recommended for manually installing Spring Tools 4.
 
