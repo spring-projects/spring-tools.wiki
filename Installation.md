@@ -26,7 +26,7 @@ You can also use a p2 repository to install individual components of Spring Tool
   * Eclipse 4.13: https://download.springsource.com/release/TOOLS/sts4/update/e4.13/
   * Eclipse 4.12: https://download.springsource.com/release/TOOLS/sts4/update/e4.12/
 
-* Select the main features you wish to install and proceed. The standard set of features is this:
+Select the main features you wish to install and proceed. The standard set of features is this:
 
 [[/images/p2-repo-install.png|Manually installing Spring Tools 4 into Eclipse]]
 
