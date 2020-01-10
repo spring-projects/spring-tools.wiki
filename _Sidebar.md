@@ -1,6 +1,7 @@
 * [Installation (latest Release)](https://github.com/spring-projects/sts4/wiki/Installation)
   - [Previous Releases Eclipse](Previous-Versions)
-  - [Previous VScode Releases](VSCode-Extensions-Downloads)
+  - [Current VSCode Releases](Current-VSCode-Releases)
+  - [Previous VSCode Releases](VSCode-Extensions-Downloads)
 * User Guide
   - [Getting Started](Getting-Started)
   - [Navigation](Navigation)
