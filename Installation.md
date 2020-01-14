@@ -1,4 +1,4 @@
-This guides you through the various installation steps for the STS4 components on the different supported platforms (Eclipse, Visual Studio Code and Theia). All the variants require at least a JDK8, JDK9, JDK10, or JDK11 to be installed on your system as a prerequisite.
+This guides you through the various installation steps for the STS4 components on the different supported platforms (Eclipse, Visual Studio Code and Theia). All the variants require at least a JDK8+ to be installed on your system as a prerequisite.
 
 ## Spring Tool Suite 4 (the Eclipse-based distribution)
 
