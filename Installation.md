@@ -12,7 +12,7 @@ To download the full featured Spring Tool Suite 4 distribution that has everythi
 
 ### Install Spring Tools 4 into an existing Eclipse (via the Marketplace)
 
-In order to install the Spring Tools 4 into an existing Eclipse install, you need the latest Eclipse 2019-12 release as a prerequisite (download Eclipse 2019-12 from here: https://www.eclipse.org/downloads/packages).
+In order to install the Spring Tools 4 into an existing Eclipse install, you need the latest Eclipse release as a prerequisite (download the Eclipse IDE from here: https://www.eclipse.org/downloads/packages).
 
 You can install Spring Tools 4 into your existing Eclipse installation using the Eclipse Marketplace. Search for "Spring Tools 4" and install:
 
