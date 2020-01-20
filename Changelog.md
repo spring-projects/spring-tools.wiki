@@ -1,7 +1,7 @@
 ## 2020-01-22 (4.5.1 RELEASE)
 
-* _(Spring Boot)_ bugfix: auto-completion inserted extra newline for params in `@Value` annotations
 * _(Spring Boot)_ improvement: live hover mechanism now reports connection failures
+* _(Eclipse)_ bugfix: auto-completion inserted extra newline for params in `@Value` annotations
 * _(Eclipse)_ fixed: Boot Dashboard cannot start app when Eclipse project name contains spaces ([#403](https://github.com/spring-projects/sts4/issues/403))
 * _(Eclipse)_ fixed: NPE in PropertiesJavaDefinitionHandler.adjustedHighlightRangeForKey ([#401](https://github.com/spring-projects/sts4/issues/401))
 * _(Eclipse)_ improvement: Add support for async completions in 4.15 ([#402](https://github.com/spring-projects/sts4/issues/402)) - PR from @gayanper
