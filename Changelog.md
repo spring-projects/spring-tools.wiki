@@ -1,3 +1,9 @@
+## 2020-01-22 (4.5.1 RELEASE)
+
+* _(Spring Boot)_ bugfix: auto-completion inserted extra newline for params in `@Value` annotations
+* _(Spring Boot)_ improvement: live hover mechanism now reports persistent connection failures
+* _(Eclipse)_ fixed: Boot Dashboard cannot start app when Eclipse project name contains spaces ([#403](https://github.com/spring-projects/sts4/issues/403))
+
 ## 2019-12-19 (4.5.0 RELEASE)
 
 * various improvements to the Spring Tools 4 user guide
