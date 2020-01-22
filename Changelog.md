@@ -1,11 +1,12 @@
 ## 2020-01-22 (4.5.1 RELEASE)
 
 * _(Spring Boot)_ improvement: live hover mechanism now reports connection failures
-* _(Eclipse)_ bugfix: auto-completion inserted extra newline for params in `@Value` annotations
-* _(Eclipse)_ fixed: Boot Dashboard cannot start app when Eclipse project name contains spaces ([#403](https://github.com/spring-projects/sts4/issues/403))
-* _(Eclipse)_ fixed: NPE in PropertiesJavaDefinitionHandler.adjustedHighlightRangeForKey ([#401](https://github.com/spring-projects/sts4/issues/401))
 * _(Eclipse)_ improvement: Add support for async completions in 4.15 ([#402](https://github.com/spring-projects/sts4/issues/402)) - PR from @gayanper
 * _(Eclipse)_ improvement: Early access builds for Eclipse 4.15 available
+* _(Eclipse)_ fixed: auto-completion inserted extra newline for params in `@Value` annotations
+* _(Eclipse)_ fixed: Boot Dashboard cannot start app when Eclipse project name contains spaces ([#403](https://github.com/spring-projects/sts4/issues/403))
+* _(Eclipse)_ fixed: NPE in PropertiesJavaDefinitionHandler.adjustedHighlightRangeForKey ([#401](https://github.com/spring-projects/sts4/issues/401))
+* _(Eclipse)_ fixed: builds on Eclipse 4.14 include latest m2e snapshot components to fix an issue when running JUnit 5 tests
 
 ## 2019-12-19 (4.5.0 RELEASE)
 
