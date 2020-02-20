@@ -15,5 +15,11 @@ We would recommend to do the migration in these steps:
 
 ## Common problems and how to solve them
 
-tbd...
+### Spring Perspective looks strange and broken
+
+In case you had the Spring Perspective open in your workspace when working with the Spring Tool Suite 3, opening up that workspace will re-open the Spring Perspective again, but it doesn't really exist anymore in the Spring Tools 4. Therefore the workbench looks broken, shows red icons for some empty views, and similar things.
+
+You can solve that by simply closing the Spring Perspective. Right-click on the perspective text at the top of the workbench and select "Close". And continue to use a different perspective, like the default Java one.
+
+
 
