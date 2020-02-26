@@ -46,7 +46,14 @@ Most of the projects in your workspace will surface a warning saying: `Unknown r
 
 ### Project facet for Cloud Foundry standalone app not found
 
-Another warning that might appear in your workspace says: `Implementation of project facet cloudfoundry.standalone.app could not be found. Functionality will be limited.`. This is caused by the fact that the Spring Tools 4 for Eclipse do not include the Cloud Foundry Integration for Eclipse add-on by default, which contributed the above mentioned project facet and probably got added to your Spring projects automatically. In case you don't need the Cloud Foundry Integration for Eclipse, you can open the properties of the project, select the `Project Facets` node and deselect the entry called `cloudfoundry.standalone.app`.
+Another warning that might appear in your workspace says: `Implementation of project facet cloudfoundry.standalone.app could not be found. Functionality will be limited.`. This is caused by the fact that the Spring Tools 4 for Eclipse do not include the Cloud Foundry Integration for Eclipse add-on by default, which contributed the above mentioned project facet and probably got added to your Spring projects automatically. In case you don't need the Cloud Foundry Integration for Eclipse, you can remove that facet from your project definition (instead of re-installing the Cloud Foundry Integration for Eclipse). In order to do that, you have to manually edit the file `.settings/org.eclipse.wst.common.project.facet.core.xml` and remove the entry for the missing facet. For example:
+
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<faceted-project>
+  <installed facet="cloudfoundry.standalone.app" version="1.0"/>   <=== REMOVE THIS LINE
+</faceted-project>
+```
 
 ### Further cleanup of the `.project` file
 
