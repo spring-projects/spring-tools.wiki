@@ -71,3 +71,13 @@ In order to further cleanup your project definitions, you should remove the Spri
 </buildSpec>
 
 ```
+
+### Missing Spring-specific project settings
+
+Most of the Spring-specific project settings are not available anymore in the Spring Tools 4 for Eclipse, so please do not wonder about missing project setting nodes in the project properties dialog. Those settings are gone and no longer required in the Spring Tools 4 for Eclipse.
+
+In more detail:
+- The XML-specific settings are gone, since Spring Tools 4 for Eclipse includes one rudimentary support for editing and validating Spring XML files. The basic settings for that can be found in the workspace preferences under `Language Servers -> Spring Language Servers -> Spring Boot Language Server -> Spring XML Config`.
+- The tooling doesn't need a configuration for specific entry points like XML config files or annotated Spring application files anymore. Those files are identified automatically.
+
+_(In case you are missing specific features that you still urgently require in your Spring Tools 4 for Eclipse installation, please let us know and file an enhancement request at https://github.com/spring-projects/sts4/issues - add tag those enhancement requests with the label `sts3-feature-request`.)_
