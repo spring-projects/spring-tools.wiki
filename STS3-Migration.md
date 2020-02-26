@@ -21,5 +21,30 @@ In case you had the Spring Perspective open in your workspace when working with 
 
 You can solve that by simply closing the Spring Perspective. Right-click on the perspective text at the top of the workbench and select "Close". And continue to use a different perspective, like the default Java one.
 
+### Error on `pom.xml` file
 
+On certain projects, the is an error showing up on the `pom.xml` files, saying: `Project configuration is not up-to-date with pom.xml. Select: Maven->Update Project... from the project context menu or use Quick Fix.`. Following the advice in the description will usually fix the issue.
+
+Depending on the additional third-party m2e extensions that you might have installed into your previous Spring Tool Suite 3 installation, more errors and warnings no our `pom.xml` files might not go away after updating the Maven project. In those cases, you might need to re-install those m2e extensions into your new Spring Tools 4 for Eclipse install.
+
+_(if you have additional advice or came across specific issues here, please let us know or submit a pull request for this page to fill it up with additional details and information)_
+
+### Unknown reference to Spring nature
+
+Most of the projects in your workspace will surface a warning saying: `Unknown referenced nature: org.springframework.ide.eclipse.core.springnature.`. The reason for that is that the Spring project nature from the Spring Tool Suite 3 is still part of your project metadata (in the `.project` file), but no longer exists in the Spring Tools 4 for Eclipse. The best way to deal with this is either to ignore this warning (in case you want to continue to use the same project with an Spring Tool Suite 3 installation, e.g. of your team mates) or to delete the line from your `.project` file. For example:
+
+```
+  ...
+  <natures>
+    <nature>org.springframework.ide.eclipse.core.springnature</nature> <== DELETE THIS LINE
+    <nature>org.eclipse.jdt.core.javanature</nature>
+    <nature>org.eclipse.m2e.core.maven2Nature</nature>
+    <nature>org.eclipse.wst.common.project.facet.core.nature</nature>
+  </natures>
+  ...
+```
+
+### Project facet for Cloud Foundry standalone app not found
+
+Another warning that might appear in your workspace says: `Implementation of project facet cloudfoundry.standalone.app could not be found. Functionality will be limited.`. This is caused by the fact that the Spring Tools 4 for Eclipse do not include the Cloud Foundry Integration for Eclipse add-on by default, which contributed the above mentioned project facet and probably got added to your Spring projects automatically. In case you don't need the Cloud Foundry Integration for Eclipse, you can open the properties of the project, select the `Project Facets` node and deselect the entry called `cloudfoundry.standalone.app`.
 
