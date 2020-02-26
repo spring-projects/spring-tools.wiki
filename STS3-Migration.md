@@ -34,14 +34,14 @@ _(if you have additional advice or came across specific issues here, please let 
 Most of the projects in your workspace will surface a warning saying: `Unknown referenced nature: org.springframework.ide.eclipse.core.springnature.`. The reason for that is that the Spring project nature from the Spring Tool Suite 3 is still part of your project metadata (in the `.project` file), but no longer exists in the Spring Tools 4 for Eclipse. The best way to deal with this is either to ignore this warning (in case you want to continue to use the same project with an Spring Tool Suite 3 installation, e.g. of your team mates) or to delete the line from your `.project` file. For example:
 
 ```
-  ...
-  <natures>
-    <nature>org.springframework.ide.eclipse.core.springnature</nature> <== DELETE THIS LINE
-    <nature>org.eclipse.jdt.core.javanature</nature>
-    <nature>org.eclipse.m2e.core.maven2Nature</nature>
-    <nature>org.eclipse.wst.common.project.facet.core.nature</nature>
-  </natures>
-  ...
+...
+<natures>
+	<nature>org.springframework.ide.eclipse.core.springnature</nature> <== DELETE THIS LINE
+	<nature>org.eclipse.jdt.core.javanature</nature>
+	<nature>org.eclipse.m2e.core.maven2Nature</nature>
+	<nature>org.eclipse.wst.common.project.facet.core.nature</nature>
+</natures>
+...
 ```
 
 ### Project facet for Cloud Foundry standalone app not found
@@ -53,34 +53,14 @@ Another warning that might appear in your workspace says: `Implementation of pro
 In order to further cleanup your project definitions, you should remove the Spring project builder entry from your `.project` files. For example:
 
 ```
-	<buildSpec>
-		<buildCommand>
-			<name>org.eclipse.wst.common.project.facet.core.builder</name>
-			<arguments>
-			</arguments>
-		</buildCommand>
-		<buildCommand>
-			<name>org.eclipse.jdt.core.javabuilder</name>
-			<arguments>
-			</arguments>
-		</buildCommand>
-		<buildCommand>   <==== REMOVE THIS ENTRY FROM HERE...
-			<name>org.springframework.ide.eclipse.core.springbuilder</name>
-			<arguments>
-			</arguments>
-		</buildCommand>   ====> TO HERE
-		<buildCommand>
-			<name>org.springframework.ide.eclipse.boot.validation.springbootbuilder</name>
-			<arguments>
-			</arguments>
-		</buildCommand>
-		<buildCommand>
-			<name>org.eclipse.m2e.core.maven2Builder</name>
-			<arguments>
-			</arguments>
-		</buildCommand>
-	</buildSpec>
+<buildSpec>
+	...
+	<buildCommand>   <==== REMOVE THIS ENTRY FROM HERE...
+		<name>org.springframework.ide.eclipse.core.springbuilder</name>
+		<arguments>
+		</arguments>
+	</buildCommand>   ====> TO HERE
+	...
+</buildSpec>
 
 ```
-
-
