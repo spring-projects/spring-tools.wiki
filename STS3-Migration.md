@@ -48,3 +48,39 @@ Most of the projects in your workspace will surface a warning saying: `Unknown r
 
 Another warning that might appear in your workspace says: `Implementation of project facet cloudfoundry.standalone.app could not be found. Functionality will be limited.`. This is caused by the fact that the Spring Tools 4 for Eclipse do not include the Cloud Foundry Integration for Eclipse add-on by default, which contributed the above mentioned project facet and probably got added to your Spring projects automatically. In case you don't need the Cloud Foundry Integration for Eclipse, you can open the properties of the project, select the `Project Facets` node and deselect the entry called `cloudfoundry.standalone.app`.
 
+### Further cleanup of the `.project` file
+
+In order to further cleanup your project definitions, you should remove the Spring project builder entry from your `.project` files. For example:
+
+```
+	<buildSpec>
+		<buildCommand>
+			<name>org.eclipse.wst.common.project.facet.core.builder</name>
+			<arguments>
+			</arguments>
+		</buildCommand>
+		<buildCommand>
+			<name>org.eclipse.jdt.core.javabuilder</name>
+			<arguments>
+			</arguments>
+		</buildCommand>
+		<buildCommand>   <==== REMOVE THIS ENTRY FROM HERE...
+			<name>org.springframework.ide.eclipse.core.springbuilder</name>
+			<arguments>
+			</arguments>
+		</buildCommand>   ====> TO HERE
+		<buildCommand>
+			<name>org.springframework.ide.eclipse.boot.validation.springbootbuilder</name>
+			<arguments>
+			</arguments>
+		</buildCommand>
+		<buildCommand>
+			<name>org.eclipse.m2e.core.maven2Builder</name>
+			<arguments>
+			</arguments>
+		</buildCommand>
+	</buildSpec>
+
+```
+
+
