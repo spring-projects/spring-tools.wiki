@@ -22,9 +22,9 @@ You can install Spring Tools 4 into your existing Eclipse installation using the
 
 You can also use a p2 repository to install individual components of Spring Tools 4 into an existing Eclipse installation. Choose `Install New Software` in Eclipse and use this p2 repository URL:
 
+  * Eclipse 4.15: https://download.springsource.com/release/TOOLS/sts4/update/e4.15/
   * Eclipse 4.14: https://download.springsource.com/release/TOOLS/sts4/update/e4.14/
   * Eclipse 4.13: https://download.springsource.com/release/TOOLS/sts4/update/e4.13/
-  * Eclipse 4.12: https://download.springsource.com/release/TOOLS/sts4/update/e4.12/
 
 Select the main features you wish to install and proceed. The standard set of features is this:
 
