@@ -1,5 +1,37 @@
 ## Previous releases of Spring Tools:
 
+### Spring Tools 4.5.1 ([Changelog](https://github.com/spring-projects/sts4/wiki/Changelog#2020-01-22-451-release))
+
+#### full distribution on Eclipse 4.14
+
+  * https://download.springsource.com/release/STS4/4.5.1.RELEASE/dist/e4.14/spring-tool-suite-4-4.5.1.RELEASE-e4.14.0-win32.win32.x86_64.self-extracting.jar
+  * https://download.springsource.com/release/STS4/4.5.1.RELEASE/dist/e4.14/spring-tool-suite-4-4.5.1.RELEASE-e4.14.0-win32.win32.x86_64.zip
+  * https://download.springsource.com/release/STS4/4.5.1.RELEASE/dist/e4.14/spring-tool-suite-4-4.5.1.RELEASE-e4.14.0-macosx.cocoa.x86_64.dmg
+  * https://download.springsource.com/release/STS4/4.5.1.RELEASE/dist/e4.14/spring-tool-suite-4-4.5.1.RELEASE-e4.14.0-linux.gtk.x86_64.tar.gz
+
+#### p2 repositories
+
+  * p2 repo for Eclipse 4.15: https://download.springsource.com/release/TOOLS/sts4/update/4.5.1.RELEASE/e4.15/
+  * p2 repo for Eclipse 4.14: https://download.springsource.com/release/TOOLS/sts4/update/4.5.1.RELEASE/e4.14/
+  * p2 repo for Eclipse 4.13: https://download.springsource.com/release/TOOLS/sts4/update/4.5.1.RELEASE/e4.13/
+
+
+### Spring Tools 4.5.0 ([Changelog](https://github.com/spring-projects/sts4/wiki/Changelog#2019-12-19-450-release))
+
+#### full distribution on Eclipse 4.14
+
+  * https://download.springsource.com/release/STS4/4.5.0.RELEASE/dist/e4.14/spring-tool-suite-4-4.5.0.RELEASE-e4.14.0-win32.win32.x86_64.self-extracting.jar
+  * https://download.springsource.com/release/STS4/4.5.0.RELEASE/dist/e4.14/spring-tool-suite-4-4.5.0.RELEASE-e4.14.0-win32.win32.x86_64.zip
+  * https://download.springsource.com/release/STS4/4.5.0.RELEASE/dist/e4.14/spring-tool-suite-4-4.5.0.RELEASE-e4.14.0-macosx.cocoa.x86_64.dmg
+  * https://download.springsource.com/release/STS4/4.5.0.RELEASE/dist/e4.14/spring-tool-suite-4-4.5.0.RELEASE-e4.14.0-linux.gtk.x86_64.tar.gz
+
+#### p2 repositories
+
+  * p2 repo for Eclipse 4.14: https://download.springsource.com/release/TOOLS/sts4/update/4.5.0.RELEASE/e4.14/
+  * p2 repo for Eclipse 4.13: https://download.springsource.com/release/TOOLS/sts4/update/4.5.0.RELEASE/e4.13/
+  * p2 repo for Eclipse 4.12: https://download.springsource.com/release/TOOLS/sts4/update/4.5.0.RELEASE/e4.12/
+
+
 ### Spring Tools 4.4.1 ([Changelog](https://github.com/spring-projects/sts4/wiki/Changelog#2019-10-24-441-release))
 
 #### full distribution on Eclipse 4.13
