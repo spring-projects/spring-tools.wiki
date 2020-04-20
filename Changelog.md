@@ -4,6 +4,7 @@
 * _(Spring Boot)_ improvement: YAML Property completion: Superclass properties not detected in case of List or Map ([#449](https://github.com/spring-projects/sts4/issues/449))
 * _(Spring Boot)_ improvement: improved performance for content-assist for Spring XML config files
 * _(Spring Boot)_ bugfix: Quick Fix for unknown properties broken ([#442](https://github.com/spring-projects/sts4/issues/442))
+* _(Eclipse)_ improvement: early access builds on Eclipse 2020-06 milestone builds available
 * _(Eclipse)_ improvement: reduced timeout for ls-based content-assist for the Java Editor, so broken or slow language server behavior should not damage JDT content-assist experience anymore
 * _(Eclipse)_ improvement: vastly reduced communication traffic around classpath changes between Eclipse and the Spring Boot language server
 * _(Eclipse)_ improvement: async retrieval of properties of remote apps in boot dashboard to avoid UI freezes or delays
