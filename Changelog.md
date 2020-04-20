@@ -1,3 +1,17 @@
+## 2020-04-23 (4.6.1 RELEASE)
+
+* _(Spring Boot)_ improvement: Spring yaml validation doesn't understand the "<<:" syntax ([#440](https://github.com/spring-projects/sts4/issues/440))
+* _(Spring Boot)_ improvement: YAML Property completion: Superclass properties not detected in case of List or Map ([#449](https://github.com/spring-projects/sts4/issues/449))
+* _(Spring Boot)_ improvement: improved performance for content-assist for Spring XML config files
+* _(Spring Boot)_ bugfix: Quick Fix for unknown properties broken ([#442](https://github.com/spring-projects/sts4/issues/442))
+* _(Eclipse)_ improvement: reduced timeout for ls-based content-assist for the Java Editor, so broken or slow language server behavior should not damage JDT content-assist experience anymore
+* _(Eclipse)_ improvement: vastly reduced communication traffic around classpath changes between Eclipse and the Spring Boot language server
+* _(Eclipse)_ improvement: async retrieval of properties of remote apps in boot dashboard to avoid UI freezes or delays
+* _(Eclipse)_ bugfix: org.eclipse.mylyn.wikitext.markdown required to update to 4.6.0 ([#429](https://github.com/spring-projects/sts4/issues/429))
+* _(Eclipse)_ bugfix: remote targets in boot dashboard always re-appeared after deleting them
+* _(Eclipse)_ bugfix: errors being logged at language server startup, related LSP4E rename handler
+* _(VSCode)_: Visual Studio Code extensions now available from the https://open-vsx.org marketplace
+
 ## 2020-03-19 (4.6.0 RELEASE)
 
 * _(Spring Boot)_ performance: improved performance while scanning projects for symbols
