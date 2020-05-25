@@ -1,3 +1,20 @@
+## 2020-05-28 (4.6.2 RELEASE)
+
+
+
+* _(Spring Boot)_ improvement: additional check to auto-connect live hovers only when actuators are on the project classpath ([#450](https://github.com/spring-projects/sts4/issues/450))
+* _(Spring Boot)_ improvement: added content assist for keys that exist in YAML and properties files ([#427](https://github.com/spring-projects/sts4/issues/427))
+* _(Spring Boot)_ improvement: Yaml editor gives error when using @..@ placeholders ([#190](https://github.com/spring-projects/sts4/issues/190))
+* _(Spring Boot)_ bugfix: super type hierarchy lookup might fail
+* _(Spring Boot)_ bugfix: quickly restarting app caused error popup from live hover mechanism to show up
+* _(Eclipse)_ improvement: early access version of new Spring symbols view
+* _(Eclipse)_ performance: fixed several issues that could have caused slowing down source code editing in the Java editor ([#435](https://github.com/spring-projects/sts4/issues/435)) ([#405](https://github.com/spring-projects/sts4/issues/405))
+* _(Eclipse)_ improvement: manually registered servlet mapping is missing from live request mapping tab in boot dashboard ([#452](https://github.com/spring-projects/sts4/issues/452))
+* _(Eclipse)_ bugfix: fixed compatibility issue with newer m2e versions that ship with Eclipse 2020-06
+* _(Eclipse)_ bugfix: fixed lots of NPE when scrolling down in live hovers
+* _(VSCode/Theia)_ bugfix: Fix null reference when no JVM was found - contributed by [@tfriem](https://github.com/tfriem)
+* _(Concourse)_ improvement: add support for set-pipeline step ([#464](https://github.com/spring-projects/sts4/issues/464)) - contributed by [@deepakmohanakrishnan1984](https://github.com/deepakmohanakrishnan1984)
+
 ## 2020-04-23 (4.6.1 RELEASE)
 
 * _(Spring Boot)_ improvement: Spring yaml validation doesn't understand the "<<:" syntax ([#440](https://github.com/spring-projects/sts4/issues/440))
