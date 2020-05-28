@@ -1,5 +1,21 @@
 ## Previous releases of Spring Tools:
 
+### Spring Tools 4.6.1 ([Changelog](https://github.com/spring-projects/sts4/wiki/Changelog#2020-04-23-461-release))
+
+#### full distribution on Eclipse 4.15
+
+  * https://download.springsource.com/release/STS4/4.6.1.RELEASE/dist/e4.15/spring-tool-suite-4-4.6.1.RELEASE-e4.15.0-win32.win32.x86_64.self-extracting.jar
+  * https://download.springsource.com/release/STS4/4.6.1.RELEASE/dist/e4.15/spring-tool-suite-4-4.6.1.RELEASE-e4.15.0-win32.win32.x86_64.zip
+  * https://download.springsource.com/release/STS4/4.6.1.RELEASE/dist/e4.15/spring-tool-suite-4-4.6.1.RELEASE-e4.15.0-macosx.cocoa.x86_64.dmg
+  * https://download.springsource.com/release/STS4/4.6.1.RELEASE/dist/e4.15/spring-tool-suite-4-4.6.1.RELEASE-e4.15.0-linux.gtk.x86_64.tar.gz
+
+#### p2 repositories
+
+  * p2 repo for Eclipse 4.16: https://download.springsource.com/release/TOOLS/sts4/update/4.6.1.RELEASE/e4.16/
+  * p2 repo for Eclipse 4.15: https://download.springsource.com/release/TOOLS/sts4/update/4.6.1.RELEASE/e4.15/
+  * p2 repo for Eclipse 4.14: https://download.springsource.com/release/TOOLS/sts4/update/4.6.1.RELEASE/e4.14/
+
+
 ### Spring Tools 4.6.0 ([Changelog](https://github.com/spring-projects/sts4/wiki/Changelog#2020-03-19-460-release))
 
 #### full distribution on Eclipse 4.15
