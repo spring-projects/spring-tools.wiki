@@ -16,21 +16,21 @@ Live information is scraped from running apps using JMX to connect to [Spring Bo
 
 The JMX versions of the actuator endpoints (which the tooling uses under the hood to retrieve live data from the running applications) is not enabled by default anymore since Spring Boot 2.2. In order to allow Spring Tools 4 to continue to visualize live data from the running applications, you need to start the boot app with `-Dspring.jmx.enabled=true` in order to activate the JMX endpoints.
 
-_(New in 4.2.0)_ The Eclipse-based distributions of the Spring Tools 4 provide specific launch configurations when running Spring Boot apps that enable this setting automatically. So when starting your Spring Boot app from within Eclipse using a Spring Boot launch config, you don't need to do anything manually.
+__Eclipse:__ the Eclipse-based distributions of the Spring Tools 4 provide specific launch configurations when running Spring Boot apps that enable this setting automatically. So when starting your Spring Boot app from within Eclipse using a Spring Boot launch config, you don't need to do anything manually.
 
-__Important note for Visual Studio Code and Theia users:__ in order to enable this when launching your Spring Boot application from within VSCode or Theia, you have to add `"vmArgs": "-Dspring.jmx.enabled=true"` mannually in launch.json, or launch the app directly from the boot dashboard extension.
+__Visual Studio Code/Theia:__ in order to enable this when launching your Spring Boot application from within VSCode or Theia, you have to add `"vmArgs": "-Dspring.jmx.enabled=true"` mannually in launch.json, or launch the app directly from the boot dashboard extension.
 
-## Application Requirements for non-Boot Spring projects _(new in 4.1.1)_
+## Application Requirements for non-Boot Spring projects
 
-As of version 4.1.1, the Spring Tools 4 can gather live hover informations for regular, non-Boot Spring applications as well. To allow the tools to connect to those running applications and gather live bean information from them, you need to start those Spring apps with a specific system preference being set in your launch configuration: `-Dspring.liveBeansView.mbeanDomain`.
+The Spring Tools 4 can gather live hover informations for regular, non-Boot Spring applications as well. To allow the tools to connect to those running applications and gather live bean information from them, you need to start those Spring apps with a specific system preference being set in your launch configuration: `-Dspring.liveBeansView.mbeanDomain`.
 
 In case you run your Spring app in a local Tomcat, you need to set this VM argument in the launch configuration of the Tomcat server.
 
 _Please not that this feature for non-Boot Spring applications is limited to bean definitions and their wirings (see below for more details). Other live hover information (like request mappings, conditions, etc.) are not supported yet. Also projects need to use at least Spring 4.3 or beyond._
 
-## Managing Live Data Connections _(new in 4.4.1)_
+## Managing Live Data Connections
 
-As of STS 4.4.1 there is a minimal UI provided by both Eclipse and Vscode Spring Boot support to allow a user
+There is a minimal UI provided by both Eclipse and Vscode Spring Boot support to allow a user
 to explicitly connect / refresh / disconnect to running processes that are accessible on the local machine. This
 includes both processes running locally, as well as remote processes that are accessible via JMX over an ssh tunnel. 
 
@@ -47,14 +47,9 @@ the user to explicitly
 - refresh the data from a connected process
 - disconnect from a connected process
 
-### Managing Live Data Connections in Eclipse.
-
-In Eclipse this UI can be invoked using either the 'Quick Access' search box or 
-from the [[Boot Dashboard]].
-
 ### Managing Live Data Connections with Eclipse 'Quick Access'.
 
-The 'Quick Access', is a search box at the top-right of your workspace window:
+The 'Quick Access' is a search box at the top-right of your workspace window:
 
 [[/images/eclipse-quickaccess.png|eclipse quick access]]
 
@@ -92,11 +87,9 @@ on the currently selected nodes in the tree. Specificially:
   not launched via the Boot Dashboard itself (if any element is selected, the filter associated 
   with that element would remove the command from the menu). 
 
-### Managing Live Data Connections in Vscode
+### Managing Live Data Connections in Visual Studio Code
 
-In Vscode, press `CTRL-SHIFT-P` (or `CMD-SHIFT-P` on Mac) and select the command to
-"Manage Live Spring Boot Process Connections". A choice of actions to connect/refresh/disconnect
-to local processes found on your machine will then be presented.
+In Visual Studio Code or Theia, invoke the command palette (e.g. via `CTRL-SHIFT-P` or `CMD-SHIFT-P` on Mac) and select the command to "Manage Live Spring Boot Process Connections". A choice of actions to connect/refresh/disconnect to local processes found on your machine will then be presented.
 
 ## Live Information Details
 
@@ -258,15 +251,3 @@ For *Eclipse*, paste this snippet into *Preferences >> Language Servers >> Sprin
 For *Vscode*, enter it as the value for the configuration key `boot-java.remote-apps` (in either user or workspace settings).
 
 For *Atom*, enter it as the value in Atom's `Config` JSON for property `"remote-apps"` inside the object value of `"boot-java"` property
-
-## Completely Disabling this Feature
-
-A background thread is used to periodically scrape running processes for live information. This could negatively affect your machine's performance. This feature can be completely disabled: 
-
-* *Eclipse/Spring Tool Suite 4*: via the preferences `Language Servers -> Spring Language Server -> Spring Boot Language Server`
-[[/images/disable-live-hints-eclipse.png|Disable/Enable Live Hints Eclipse]]
-
-* *Vscode*: `Open User Settings` command and search for: `boot-java.boot-hints.on`.
-[[/images/disable-live-hints-vscode.png|Disable/Enable Live Hints Eclipse]]
-
-* *Atom*: `boot-hints` under `boot-java` in Atom's Config JSON.
