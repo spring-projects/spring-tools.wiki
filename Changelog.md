@@ -1,3 +1,16 @@
+## 2020-06-18 (4.7.0 RELEASE)
+
+* _(Spring Boot)_ bugfix: automatic live hover detection works again reliably
+* _(Eclipse)_ update: Spring Tools 4 for Eclipse distribution updated to Eclipse 2020-06 release
+* _(Eclipse)_ improvement: added support for multiple instances
+* _(Eclipse)_ improvement: added favorites dropdown to symbols view
+* _(Eclipse)_ improvement: boot dashboard shows request mappings, beans, and the environment of running apps now if SSH tunnel is enabled for the app on CF
+* _(Eclipse)_ update: Support SemVer format in Spring Initializr wizard ([#473](https://github.com/spring-projects/sts4/issues/473))
+* _(Eclipse)_ bugfix: STS 4.6.2 and Eclipse 2020-06 RC1: FrameworkEvent ERROR ([#477](https://github.com/spring-projects/sts4/issues/477))
+* _(Eclipse)_ bugfix: select manifest action for cf apps in boot dashboard doesn't show SSH option anymore
+* _(VSCode)_ improvement: Flag to configure the "JAVA_HOME or PATH..." message display ([#478](https://github.com/spring-projects/sts4/issues/478))
+* _(VSCode)_ bugfix: green live hovers markers are no longer gone after switching to a different editor
+
 ## 2020-05-28 (4.6.2 RELEASE)
 
 * _(Spring Boot)_ improvement: additional check to auto-connect live hovers only when actuators are on the project classpath ([#450](https://github.com/spring-projects/sts4/issues/450))
