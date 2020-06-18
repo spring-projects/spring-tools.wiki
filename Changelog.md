@@ -2,7 +2,7 @@
 
 * _(Spring Boot)_ bugfix: automatic live hover detection works again reliably
 * _(Eclipse)_ update: Spring Tools 4 for Eclipse distribution updated to Eclipse 2020-06 release
-* _(Eclipse)_ improvement: added support for multiple instances
+* _(Eclipse)_ improvement: added support for multiple instances of symbols view
 * _(Eclipse)_ improvement: added favorites dropdown to symbols view
 * _(Eclipse)_ improvement: boot dashboard shows request mappings, beans, and the environment of running apps now if SSH tunnel is enabled for the app on CF
 * _(Eclipse)_ update: Support SemVer format in Spring Initializr wizard ([#473](https://github.com/spring-projects/sts4/issues/473))
