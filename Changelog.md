@@ -13,7 +13,7 @@
 * _(Eclipse)_ fixed: "software user agreement" refers to untraceable license ([#484](https://github.com/spring-projects/sts4/issues/484))
 * _(Eclipse)_ fixed: STS4 Does Not Start After Installing Papyrus Plugin ([#499](https://github.com/spring-projects/sts4/issues/499))
 * _(Eclipse)_ fixed: language server now being shutdown correctly when used by new Spring Symbols view
-* _(Eclipse)_ fixed: it is possible now to install the Spring Tools 4 into an existing Eclipse via the Spring Tools 4 p2 repo only - the main Eclipse update site doesn't have to be enabled anymore
+* _(Eclipse)_ fixed: it is possible now to install the Spring Tools 4 into an existing Eclipse via the Spring Tools 4 p2 repo only - the main Eclipse update site doesn't have to be enabled anymore ([#497](https://github.com/spring-projects/sts4/issues/497))
 
 ## 2020-06-18 (4.7.0 RELEASE, incl. language servers version 1.19.0)
 
