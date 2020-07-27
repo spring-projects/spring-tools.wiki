@@ -1,3 +1,20 @@
+## 2020-07-30 (4.7.1 RELEASE, incl. language servers version 1.20.0)
+
+* _(Spring Boot)_ enhancement: Syntax check for Annotations with Spring Expression Language ([#475](https://github.com/spring-projects/sts4/issues/475))
+* _(Spring Boot)_ fixed: hard to reproduce BadLocationException inside of language server fixed now, occurred e.g. in ([#451](https://github.com/spring-projects/sts4/issues/451))
+* _(Concourse)_ fixed: Typo in README ([#494](https://github.com/spring-projects/sts4/issues/494))
+* _(Eclipse)_ new: early access update sites and distribution builds for Eclipse 2020-09 available now (and requires JDK11 to run)
+* _(Eclipse)_ new: Spring Symbols view has a button to refresh the output (re-run the search)
+* _(Eclipse)_ update: outdated support for Buildship 2 removed
+* _(Eclipse)_ improvement: old Spring Boot launch configs are now "fixed" automatically to exclude test classes again
+* _(Eclipse)_ improvement: new Spring Symbols view now works a lot better when selecting the file scope (also takes selections from package explorer into account)
+* _(Eclipse)_ improvement: cursor is now set to the end of the filter text field after selecting a predefined search (fixed on macOS)
+* _(Eclipse)_ improvement: boot dashboards properties page for live data of cf-deployed apps now show better hint when live data is missing
+* _(Eclipse)_ fixed: "software user agreement" refers to untraceable license ([#484](https://github.com/spring-projects/sts4/issues/484))
+* _(Eclipse)_ fixed: STS4 Does Not Start After Installing Papyrus Plugin ([#499](https://github.com/spring-projects/sts4/issues/499))
+* _(Eclipse)_ fixed: language server now being shutdown correctly when used by new Spring Symbols view
+* _(Eclipse)_ fixed: it is possible now to install the Spring Tools 4 into an existing Eclipse via the Spring Tools 4 p2 repo only - the main Eclipse update site doesn't have to be enabled anymore
+
 ## 2020-06-18 (4.7.0 RELEASE, incl. language servers version 1.19.0)
 
 * _(Spring Boot)_ bugfix: automatic live hover detection works again reliably
