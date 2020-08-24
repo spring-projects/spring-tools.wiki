@@ -1,3 +1,20 @@
+## 2020-08-27 (4.7.2 RELEASE, incl. language servers version 1.21.0)
+
+#### new wizard to add Spring Boot starters to existing projects
+
+* _(Eclipse)_ new: this releases introduces a completely new wizard in Eclipse to add Spring Boot starter modules to existing projects. Take a look at the user guide section about it to learn all about this new and way more flexible way to add modules to your Spring Boot projects.
+
+#### new experimental early version of support for Spring Boot on Docker (incl. Spring Boot container image support)
+
+* _(Eclipse)_ new: this releases introduces an experimental early version of support for the Spring Boot OCI image building support in combination with Docker. You can now use the Spring Boot Dashboard in Spring Tools 4 for Eclipse to create images and run them on docker, debug the app on Docker and use Spring Boot Devtools on Docker - and all this is just one click away. Check out the preliminary section about it in the user guide.
+
+#### additional changes
+
+* _(Eclipse)_ enhancement: Spring Tools 4 for Eclipse distributions now have the standard Eclipse tooling for Docker pre-installed
+* _(Eclipse)_ fixed: wizard to grab Spring guide projects now shows errors that happen while downloading the projects in dialog title section
+* _(Eclipse)_ fixed: live hover caused exceptions in certain situations, fix contributed to lsp4e project
+* _(Eclipse)_ enhancement: deploy Java 11 based Spring apps to Cloud Foundry now easier via the boot dashboard
+
 ## 2020-07-30 (4.7.1 RELEASE, incl. language servers version 1.20.0)
 
 * _(Spring Boot)_ enhancement: Syntax check for Annotations with Spring Expression Language ([#475](https://github.com/spring-projects/sts4/issues/475))
