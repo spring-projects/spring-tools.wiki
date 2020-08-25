@@ -14,8 +14,9 @@
   - [Boot Properties Editor](Boot-Properties-Editor)
   - [Boot Dashboard](Boot-Dashboard)
   - [Other Editors](Other-Editors)
-  - [STS3 - features in STS4](STS3-Features)
-  - [STS3 - how to migrate to Spring Tools 4](STS3-Migration)
+  - STS3
+    - [STS3 features in STS4](STS3-Features)
+    - [migrate STS3 workspaces to Spring Tools 4](STS3-Migration)
   - [Custom VM args](Custom-VM-Args)
 * [FAQ](FAQ)
 * [Changelog](https://github.com/spring-projects/sts4/wiki/Changelog)
