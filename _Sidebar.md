@@ -3,7 +3,10 @@
   - [Current VSCode Releases](Current-VSCode-Releases)
   - [Previous VSCode Releases](VSCode-Extensions-Downloads)
 * User Guide
-  - [Getting Started](Getting-Started)
+  - Getting Started
+    - [Create New Spring Boot Projects](Create-New-Spring-Boot-Projects)
+    - [Import a Spring Boot Guide](Import-A-Spring-Boot-Guide)
+    - [Add Spring Boot Starters to Projects](Add-Spring-Boot-Starters-To-Projects)
   - [Navigation](Navigation)
   - [Live Application Information](Live-Application-Information)
   - [Content Assist](Content-Assist)
