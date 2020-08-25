@@ -12,7 +12,10 @@
   - [Content Assist](Content-Assist)
   - [WebFlux Support](WebFlux-Support)
   - [Boot Properties Editor](Boot-Properties-Editor)
-  - [Boot Dashboard](Boot-Dashboard)
+  - Boot Dashboard
+    - [Introduction and Local Projects](Introduction-And-Working-With-Local-Projects)
+    - [Working with Docker](Working-With-Projects-On-Docker)
+    - [Working with Cloud Foundry](Working-With-Projects-On-Cloud-Foundry)
   - [Other Editors](Other-Editors)
   - STS3
     - [STS3 features in STS4](STS3-Features)
