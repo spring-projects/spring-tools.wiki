@@ -1,6 +1,6 @@
 Creating new Spring Boot projects is super easy due to the options that you get from https://start.spring.io (and the corresponding wizards in the IDEs). You select the starter modules - and go. To enable a comparable experience for working with existing projects, the Spring Tools 4 for Eclipse include a specialized wizard to add new starters to existing Spring Boot projects.
 
-# Add Spring Boot Starters to an existing project
+# Add Spring Boot Starters to an existing project _(new in 4.7.2)_
 
 When selecting a Spring Boot project or the corresponding included build files, the content-menu offers an action via `Spring -> Add Starters`.
 
