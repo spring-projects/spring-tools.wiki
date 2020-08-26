@@ -14,7 +14,7 @@ _The wizard does not analyze which starters the project might already use and tr
 
 Once you selected the starter modules you would like to add, press `Continue` to see what would happen to your project. On the next page of the wizard, you will get a detailed view of what the service at https://start.spring.io would generate if you select those starters and compares that with what you already have on your project.
 
-[[/images/add-startes-second-page.png|Boot Dashboard in Eclipse]]
+[[/images/add-starters-second-page.png|Boot Dashboard in Eclipse]]
 
 The first section of the wizard shows you the files that you might not already have on your project or files that files that already exist in your project, but the new starter modules would modify and add content to them.
 
