@@ -1,3 +1,24 @@
+## 2020-09-17 (4.8.0 RELEASE, incl. language servers version 1.22.0)
+
+#### major changes to the Spring Tools 4 for Eclipse distribution
+
+* updated to Eclipse 2020-09 release
+* requires an JDK11 to run on
+* ships with an embedded JDK14 runtime, no need to install or configure a specific JDK to run the IDE on anymore
+* includes Eclipse Docker tooling by default now (in addition to the nice docker integration for the Spring Boot Dashboard)
+* includes Wild Web Developer tooling now ([#354](https://github.com/spring-projects/sts4/issues/354)), including advanced support for JavaScript, TypeScript, HTML, and more
+
+#### additional changes
+
+* _(Spring Boot)_ fix: Eclips shows error on `@ConditionalOnExpression("${downlink.active:false}")` ([#529](https://github.com/spring-projects/sts4/issues/529))
+* _(Eclipse)_ improvement: added action to jump from boot dashboard docker integration to docker explorer
+* _(Eclipse)_ improvement: added actions to pause an resume docker containers
+* _(Eclipse)_ change: local cloud services are now hidden by default and can be enabled via the boot dashboard view drop-down
+* _(Eclipse)_ fixed: run spring boot app in debug mode in docker container now works with Spring Boot Devtools being enabled
+* _(Eclipse)_ fixed: add starters wizard now updates the projects definition automatically after pressing finish to get new resources into the right configuration automatically
+* _(Eclipse)_ fixed: improved a few icons for dark theme ([#472](https://github.com/spring-projects/sts4/issues/472))
+* _(Eclipse)_ fixed: check for JDK vs. JRE improved for JDK >= 9 case ([#530](https://github.com/spring-projects/sts4/issues/530), [#531](https://github.com/spring-projects/sts4/issues/531))
+
 ## 2020-08-27 (4.7.2 RELEASE, incl. language servers version 1.21.0)
 
 #### new wizard to add Spring Boot starters to existing projects
