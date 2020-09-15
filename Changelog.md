@@ -19,6 +19,10 @@
 * _(Eclipse)_ fixed: improved a few icons for dark theme ([#472](https://github.com/spring-projects/sts4/issues/472))
 * _(Eclipse)_ fixed: check for JDK vs. JRE improved for JDK >= 9 case ([#530](https://github.com/spring-projects/sts4/issues/530), [#531](https://github.com/spring-projects/sts4/issues/531))
 
+#### known limitations
+
+* _(Eclipse)_: due to the introduction of Wild Web Developer components to the default distribution package, you might hit a wrong error message when working with Spring Integration XML config files in your projects. This is caused by the project-related XSD namespace solution mechanism not yet being ported to the new XML tooling of the Wild Web Developer package. Therefore the XML language server which is embedded in there creates a wrong error message in certain cases. While we are working on porting the project-related XSD namespace resolution mechanism to this new context, you can workaround this issue by disabling the XML language server in the preferences. The details of this are described here: https://github.com/spring-projects/sts4/issues/447
+
 ## 2020-08-27 (4.7.2 RELEASE, incl. language servers version 1.21.0)
 
 #### new wizard to add Spring Boot starters to existing projects
