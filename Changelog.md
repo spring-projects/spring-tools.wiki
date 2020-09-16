@@ -3,7 +3,7 @@
 #### major changes to the Spring Tools 4 for Eclipse distribution
 
 * updated to Eclipse 2020-09 release
-* requires an JDK11 to run on
+* requires a JDK11 to run on
 * ships with an embedded JDK14 runtime, no need to install or configure a specific JDK to run the IDE on anymore
 * includes Eclipse Docker tooling by default now (in addition to the nice docker integration for the Spring Boot Dashboard)
 * includes Wild Web Developer tooling now ([#354](https://github.com/spring-projects/sts4/issues/354)), including advanced support for JavaScript, TypeScript, HTML, and more
