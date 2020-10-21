@@ -1,3 +1,33 @@
+## 2020-10-23 (4.8.1 RELEASE, incl. language servers version 1.23.0)
+
+#### reminder
+
+* the Eclipse-based distribution of the Spring Tools 4 requires a JDK11 (or newer) to run on
+* ships with an embedded JDK15 runtime, no need to install or configure a specific JDK to run the IDE on anymore
+
+#### additional changes
+
+* _(Spring Boot)_ fixed: Spring Boot Language Server processing java.util.Properties type configuration logic error ([#534](https://github.com/spring-projects/sts4/issues/534))
+* _(Spring Boot)_ fixed: Add support for Spring Boot multi-document properties files ([#533](https://github.com/spring-projects/sts4/issues/533))
+* _(Spring Boot)_ fixed: Support escaping of map keys with '[]' in Spring Boot property yaml files
+* _(Spring Boot)_ fixed: Tolerate '.[' for map navigation in .properties file
+* _(Eclipse)_ improvement: support container image creation and container deployment of Spring Boot apps without maven wrapper
+* _(Eclipse)_ improvement: better process label for live hovers from boot apps running in docker
+* _(Eclipse)_ improvement: allow docker-deployed boot apps to find each other (via simple network setup inside of docker)
+* _(Eclipse)_ improvement: automatically disable code hotswap when running a Spring Boot app with devtools in debug mode (to avoid conflicts between devtools and hot swap both try to update code in the running process)
+* _(Eclipse)_ update: updated embedded JRE to JDK15, including the src.zip now
+* _(Eclipse)_ update: re-organized Spring-related preference pages
+* _(Eclipse)_ update: removed `-Xverify:none` and `-noverify` from the default fast startup settings for boot app launch configs
+* _(Eclipse)_ update: default PWS endpoint URL removed from the dialog to create Cloud Foundry targets in the boot dashboard (since PWS is going away)
+* _(Eclipse)_ fixed: errors appear in log when pausing docker containers
+* _(Eclipse)_ fixed: do not show breakpoint warning when starting up a Spring Boot app
+* _(Eclipse)_ fixed: added missing high-res and dark-mode-compatible icons for docker support in Spring Boot dashboard
+* _(Eclipse)_ fixed: sometimes live hovers do not show up automatically after launching a boot app in docker
+* _(Eclipse)_ fixed: improved stability when deploying multiple apps simultaneously to docker via the boot dashboard
+* _(Eclipse)_ fixed: problem showing live request mappings for eureka-based apps
+* _(Eclipse)_ fixed: dropdown in Spring Symbols view shows up with transparent background on Linux
+* _(Concourse)_ fixed: support pipeline directory as well see ([#525](https://github.com/spring-projects/sts4/issues/525))
+
 ## 2020-09-17 (4.8.0 RELEASE, incl. language servers version 1.22.0)
 
 #### major changes to the Spring Tools 4 for Eclipse distribution
