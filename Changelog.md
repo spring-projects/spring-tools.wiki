@@ -11,6 +11,7 @@
 * _(Spring Boot)_ fixed: Add support for Spring Boot multi-document properties files ([#533](https://github.com/spring-projects/sts4/issues/533))
 * _(Spring Boot)_ fixed: Support escaping of map keys with '[]' in Spring Boot property yaml files
 * _(Spring Boot)_ fixed: Tolerate '.[' for map navigation in .properties file
+* _(Eclipse)_ new: early adopter support for Eclipse 4.18 (2020-12) ([#544](https://github.com/spring-projects/sts4/issues/544))
 * _(Eclipse)_ improvement: support container image creation and container deployment of Spring Boot apps without maven wrapper
 * _(Eclipse)_ improvement: better process label for live hovers from boot apps running in docker
 * _(Eclipse)_ improvement: allow docker-deployed boot apps to find each other (via simple network setup inside of docker)
@@ -26,7 +27,7 @@
 * _(Eclipse)_ fixed: improved stability when deploying multiple apps simultaneously to docker via the boot dashboard
 * _(Eclipse)_ fixed: problem showing live request mappings for eureka-based apps
 * _(Eclipse)_ fixed: dropdown in Spring Symbols view shows up with transparent background on Linux
-* _(Concourse)_ fixed: support pipeline directory as well see ([#525](https://github.com/spring-projects/sts4/issues/525))
+* _(Concourse)_ fixed: support pipeline directory as well see ([#524](https://github.com/spring-projects/sts4/issues/524), [#525](https://github.com/spring-projects/sts4/issues/525)) - contributed by @ramonskie
 
 ## 2020-09-17 (4.8.0 RELEASE, incl. language servers version 1.22.0)
 
