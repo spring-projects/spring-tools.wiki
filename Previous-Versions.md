@@ -1,3 +1,20 @@
+## Latest releases of Spring Tools:
+
+### Spring Tools 4.8.1 ([Changelog](https://github.com/spring-projects/sts4/wiki/Changelog#2020-10-23-481-release-incl-language-servers-version-1230))
+
+#### full distribution on Eclipse 2020-09 (4.17)
+
+  * https://download.springsource.com/release/STS4/4.8.1.RELEASE/dist/e4.17/spring-tool-suite-4-4.8.1.RELEASE-e4.17.0-win32.win32.x86_64.self-extracting.jar
+  * https://download.springsource.com/release/STS4/4.8.1.RELEASE/dist/e4.17/spring-tool-suite-4-4.8.1.RELEASE-e4.17.0-win32.win32.x86_64.zip
+  * https://download.springsource.com/release/STS4/4.8.1.RELEASE/dist/e4.17/spring-tool-suite-4-4.8.1.RELEASE-e4.17.0-macosx.cocoa.x86_64.dmg
+  * https://download.springsource.com/release/STS4/4.8.1.RELEASE/dist/e4.17/spring-tool-suite-4-4.8.1.RELEASE-e4.17.0-linux.gtk.x86_64.tar.gz
+
+#### p2 repositories
+
+  * p2 repo for Eclipse 2020-12 (4.18): https://download.springsource.com/release/TOOLS/sts4/update/4.8.1.RELEASE/e4.18/ ([zip](https://download.springsource.com/release/TOOLS/sts4/update/4.8.1.RELEASE/e4.18/sts4-4.8.1.RELEASE-e4.18.0-updatesite.zip))
+  * p2 repo for Eclipse 2020-09 (4.17): https://download.springsource.com/release/TOOLS/sts4/update/4.8.1.RELEASE/e4.17/ ([zip](https://download.springsource.com/release/TOOLS/sts4/update/4.8.1.RELEASE/e4.17/sts4-4.8.1.RELEASE-e4.17.0-updatesite.zip))
+  * p2 repo for Eclipse 2020-06 (4.16): https://download.springsource.com/release/TOOLS/sts4/update/4.8.1.RELEASE/e4.16/ ([zip](https://download.springsource.com/release/TOOLS/sts4/update/4.8.1.RELEASE/e4.16/sts4-4.8.0.RELEASE-e4.16.0-updatesite.zip))
+
 ## Previous releases of Spring Tools:
 
 ### Spring Tools 4.8.0 ([Changelog](https://github.com/spring-projects/sts4/wiki/Changelog#2020-09-17-480-release-incl-language-servers-version-1220))
@@ -6,14 +23,14 @@
 
   * https://download.springsource.com/release/STS4/4.8.0.RELEASE/dist/e4.17/spring-tool-suite-4-4.8.0.RELEASE-e4.17.0-win32.win32.x86_64.self-extracting.jar
   * https://download.springsource.com/release/STS4/4.8.0.RELEASE/dist/e4.17/spring-tool-suite-4-4.8.0.RELEASE-e4.17.0-win32.win32.x86_64.zip
-  * https://download.springsource.com/release/STS4/4.8.8.RELEASE/dist/e4.17/spring-tool-suite-4-4.8.0.RELEASE-e4.17.0-macosx.cocoa.x86_64.dmg
+  * https://download.springsource.com/release/STS4/4.8.0.RELEASE/dist/e4.17/spring-tool-suite-4-4.8.0.RELEASE-e4.17.0-macosx.cocoa.x86_64.dmg
   * https://download.springsource.com/release/STS4/4.8.0.RELEASE/dist/e4.17/spring-tool-suite-4-4.8.0.RELEASE-e4.17.0-linux.gtk.x86_64.tar.gz
 
 #### p2 repositories
 
-  * p2 repo for Eclipse 2020-09 (4.17): https://download.springsource.com/release/TOOLS/sts4/update/4.8.0.RELEASE/e4.17/
-  * p2 repo for Eclipse 2020-06 (4.16): https://download.springsource.com/release/TOOLS/sts4/update/4.8.0.RELEASE/e4.16/
-  * p2 repo for Eclipse 2020-03 (4.15): https://download.springsource.com/release/TOOLS/sts4/update/4.8.0.RELEASE/e4.15/
+  * p2 repo for Eclipse 2020-09 (4.17): https://download.springsource.com/release/TOOLS/sts4/update/4.8.0.RELEASE/e4.17/ ([zip](https://download.springsource.com/release/TOOLS/sts4/update/4.8.0.RELEASE/e4.17/sts4-4.8.0.RELEASE-e4.17.0-updatesite.zip))
+  * p2 repo for Eclipse 2020-06 (4.16): https://download.springsource.com/release/TOOLS/sts4/update/4.8.0.RELEASE/e4.16/ ([zip](https://download.springsource.com/release/TOOLS/sts4/update/4.8.0.RELEASE/e4.16/sts4-4.8.0.RELEASE-e4.16.0-updatesite.zip))
+  * p2 repo for Eclipse 2020-03 (4.15): https://download.springsource.com/release/TOOLS/sts4/update/4.8.0.RELEASE/e4.15/ ([zip](https://download.springsource.com/release/TOOLS/sts4/update/4.8.0.RELEASE/e4.15/sts4-4.8.0.RELEASE-e4.15.0-updatesite.zip))
 
 ### Spring Tools 4.7.2 ([Changelog](https://github.com/spring-projects/sts4/wiki/Changelog#2020-08-27-472-release-incl-language-servers-version-1210))
 
