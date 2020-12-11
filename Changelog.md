@@ -1,3 +1,22 @@
+## 2020-12-16 (4.9.0 RELEASE, incl. language servers version 1.24.0)
+
+#### reminder
+
+* the Eclipse-based distribution of the Spring Tools 4 requires a JDK11 (or newer) to run on
+* ships with an embedded JDK15 runtime, no need to install or configure a specific JDK to run the IDE on anymore
+
+#### additional changes
+
+* _(Spring Boot)_ new: show bean startup performance metrics in live hovers and code lenses (details in the user guide)
+* _(Spring Boot)_ new: show basic request mapping performance metrics in live hovers and code lensses (details in the user guide)
+* _(Spring Boot)_ new: provide content-assist for constructor-arg name in Spring XML config files ([#562](https://github.com/spring-projects/sts4/issues/562))
+* _(Spring Boot)_ fixed: language-server-internal exception happening when saving a file that has a space or other special characters in its name or path
+* _(Eclipse)_ improvement: added support for custom scripts to create docker images when deploying a boot app to docker in the boot dashboard (details in the user guide)
+* _(Eclipse)_ fixed: enable live hover action for more docker-related nodes in the boot dashboard
+* _(Concourse)_ fixed: navigation in pipeline files with VSCode Concourse CI extension doesn't work everytime ([#483](https://github.com/spring-projects/sts4/issues/483))
+
+_We skipped the 4.8.2 release due to no major updates or bug fixes around at that time, and focused our work on the 4.9.0 release instead._
+
 ## 2020-10-23 (4.8.1 RELEASE, incl. language servers version 1.23.0)
 
 #### reminder
