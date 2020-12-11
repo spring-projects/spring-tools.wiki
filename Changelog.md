@@ -1,5 +1,9 @@
 ## 2020-12-16 (4.9.0 RELEASE, incl. language servers version 1.24.0)
 
+#### major changes to the Spring Tools 4 for Eclipse distribution
+
+* updated to Eclipse 2020-12 release (including support for Java 15)
+
 #### reminder
 
 * the Eclipse-based distribution of the Spring Tools 4 requires a JDK11 (or newer) to run on
