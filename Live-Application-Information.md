@@ -107,6 +107,12 @@ Code Lens is displayed on a dedicated line right above the green highlight in th
 Both the hover and the Code Lens support multiple running Boot apps.
 
 [[/images/live-rm-eclipse.png|Live Request Mapping in Eclipse]]
+
+#### Rest endpoint metrics _(new in 4.9.0)_
+
+Spring Boot collects basic metrics information for each RESTful endpoint. The live application information for request mappings display a summary of those metrics. Since the live information is not refreshed automatically or periodically, you need to hit the refresh action in order to display the metrics for request mapping endpoints in the source code. Keep in mind that initially, right after you started the app, the live information is display automatically (at least in many cases) and due to the lack of the endpoint already being executed does not show any metrics information. As soon as you invoke the endpoint (once or several times) and hit the live information refresh action, the metrics will appear and give you an idea about how much time was spend at this endpoint.
+
+[[/images/live-rm-metrics-eclipse.png|Live Request Mapping Metrics in Eclipse]]
  
 ### Live Bean Information
 Live Beans information is displayed for a running Spring Boot application. Live Beans data is fetched from the application process. The data is mapped right onto the source code. Namely at the source code pieces where beans are injected or defined. Typically such places in the source code are Spring annotations but there are other places such as Component constructors, Spring Data repositories etc. These spots in the source code are highlighted with light green background.
@@ -133,6 +139,25 @@ The hover can display Live Beans information for more than one running app as yo
 Code Lens is displayed on a dedicated line right above the green highlight in the source code. The Live Bean information displayed by the Code Lens is a short one line summary list of wired in beans and injected into beans for the current bean. 
 
 [[/images/live-bean-codelens-eclipse.png|Live Bean Code Lens in Eclipse]]
+
+#### Startup metrics _(new in 4.9.0)_
+Spring Boot can collect information about how much time was spend during startup to initialize a specific bean. In order to collect this startup data, you need to modify the startup of your Spring Boot app slightly and use a buffering application startup. So instead of starting up your boot app like this:
+
+```
+SpringApplication.run(PetClinicApplication.class, args);
+```
+
+You need to use a buffering startup instead:
+
+```
+SpringApplication app = new SpringApplication(PetClinicApplication.class);
+app.setApplicationStartup(new BufferingApplicationStartup(1000));
+app.run(args);
+```
+
+Once you have this modification in place and start your app, the startup metrics will show up as part of the live application information for beans across the place (in the live hovers as well as in place with the code as part of the code lens):
+
+[[/images/live-startup-metrics-eclipse.png|Startup Metrics in Eclipse]]
 
 ### Conditional Beans Information
 
