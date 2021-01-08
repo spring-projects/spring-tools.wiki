@@ -25,8 +25,10 @@
 * [Changelog](https://github.com/spring-projects/sts4/wiki/Changelog)
 * [Known Limitations & Issues](https://github.com/spring-projects/sts4/wiki/Known-Limitations-&-Issues)
 * [Report an Issue](https://github.com/spring-projects/sts4/issues)
-* [Developer Documentation](Developer-Documentation)
-  - [Communication with JDT LS](Communication-with-JDT-LS)
+* Developer Manual
+  - [Overview](developer-manual/Developer-Manual-Overview)
+  - [Language Server Integration into Clients](developer-manual/Integrate-Language-Server-Into-Client)
+  - [Communication with JDT LS](developer-manual/Communication-with-JDT-LS)
   - STS4 Language Server Protocol Extensions
      - [Miscellaneous Messages](Misc-Messages)
      - [Java Messages](Java-Messages)
