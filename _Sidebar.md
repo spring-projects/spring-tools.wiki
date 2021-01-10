@@ -28,7 +28,7 @@
 * Developer Manual
   - [Overview](Developer-Manual-Overview)
   - [Language Server Integration into Clients](Developer-Manual-Integrate-Language-Server-Into-Client)
-  - [Communication with JDT LS](Developer-Menual-Communication-with-JDT-LS)
+  - [Communication with JDT LS](Developer-Manual-Communication-with-JDT-LS)
   - STS4 Language Server Protocol Extensions
-     - [Miscellaneous Messages](Developer-Manuel-Misc-Messages)
+     - [Miscellaneous Messages](Developer-Manual-Misc-Messages)
      - [Java Messages](Developer-Manual-Java-Messages)
