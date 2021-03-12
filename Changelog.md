@@ -19,7 +19,7 @@
 * _(Eclipse)_ fixed: Error on installing Mylyn JIRA Connector in STS 4.9.0 ([#599](https://github.com/spring-projects/sts4/issues/599))
 * _(Eclipse)_ fixed: Duplicate com.sun.xml.bind installed screw other plugins ([#588](https://github.com/spring-projects/sts4/issues/588))
 * _(Eclipse)_ update: remove WTP-based HTML tooling from Spring Tools 4 distribution ([#572](https://github.com/spring-projects/sts4/issues/572))
-* _(CF-Manifest)_ fixed: Error writing config: rename ~\.cf\temp-config025076595 ~\.cf\config.json: Access is denied. ([#577](https://github.com/spring-projects/sts4/issues/577))
+* _(CF Manifest)_ fixed: Error writing config: `rename ~\.cf\temp-config025076595 ~\.cf\config.json: Access is denied.` ([#577](https://github.com/spring-projects/sts4/issues/577))
 * _(OpenVSX)_ fixed: the Spring extensions are back on the OpenVSX marketplace ([#583](https://github.com/spring-projects/sts4/issues/583))
 * _(Concourse)_ improvement: Add display property to pipeline schema ([#607](https://github.com/spring-projects/sts4/pull/607)) - contributed by [@jghiloni](https://github.com/jghiloni)
 
