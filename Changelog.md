@@ -1,3 +1,30 @@
+## 2021-03-17 (4.10.0 RELEASE, incl. language servers version 1.25.0)
+
+#### major changes to the Spring Tools 4 for Eclipse distribution
+
+* updated to Eclipse 2021-03 release
+
+#### reminder
+
+* the Eclipse-based distribution of the Spring Tools 4 requires a JDK11 (or newer) to run on
+* ships with an embedded JDK15 runtime, no need to install or configure a specific JDK to run the IDE on anymore
+
+#### additional changes
+
+* _(Spring Boot)_ enhancement: `.sts4` dir location now configurable ([#601](https://github.com/spring-projects/sts4/issues/601))
+* _(Spring Boot)_ fixed: sometimes live hovers do not disappear ([#609](https://github.com/spring-projects/sts4/issues/609))
+* _(Eclipse)_ fixed: debugger didn't connect automatically to apps deployed to docker from the boot dashboard
+* _(Eclipse)_ fixed: STS 4.8.0 template proposals invalid ([#579](https://github.com/spring-projects/sts4/issues/579))
+* _(Eclipse)_ fixed: Fresh sts-4.9.0 starts with errors - no way to add Task repository ([#606](https://github.com/spring-projects/sts4/issues/606))
+* _(Eclipse)_ fixed: Error on installing Mylyn JIRA Connector in STS 4.9.0 ([#599](https://github.com/spring-projects/sts4/issues/599))
+* _(Eclipse)_ fixed: Duplicate com.sun.xml.bind installed screw other plugins ([#588](https://github.com/spring-projects/sts4/issues/588))
+* _(Eclipse)_ update: remove WTP-based HTML tooling from Spring Tools 4 distribution ([#572](https://github.com/spring-projects/sts4/issues/572))
+* _(CF-Manifest)_ fixed: Error writing config: rename ~\.cf\temp-config025076595 ~\.cf\config.json: Access is denied. ([#577](https://github.com/spring-projects/sts4/issues/577))
+* _(OpenVSX)_ fixed: the Spring extensions are back on the OpenVSX marketplace ([#583](https://github.com/spring-projects/sts4/issues/583))
+* _(Concourse)_ improvement: Add display property to pipeline schema ([#607](https://github.com/spring-projects/sts4/pull/607)) - contributed by [@jghiloni](https://github.com/jghiloni)
+
+_We skipped further 4.9.x release due to no major updates or bug fixes around at that time, and focused our work on the 4.10.0 release instead._
+
 ## 2020-12-16 (4.9.0 RELEASE, incl. language servers version 1.24.0)
 
 #### major changes to the Spring Tools 4 for Eclipse distribution
