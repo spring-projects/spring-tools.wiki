@@ -4,7 +4,7 @@ The language server launcher will look for JVM to launch with. It looks in these
 
 - the location configures via `spring-boot.ls.java.home` in vscode settings.
 - the location in `JAVA_HOME` environment variable
-- a `java` executable in the PATH
+- a `java` executable in the `PATH`
 
 It is possible to use the tooling with projects that require older JRE to compile and run since the JRE used for this purpose is
 independent of the JRE used to launch the language server. The best way to configure the JRE for the language server independently
