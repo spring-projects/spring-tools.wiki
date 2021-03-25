@@ -8,7 +8,7 @@ Yes, the Spring Tools 4 are ready for usage with the latest Spring Boot versions
 The ready-to-use Spring Tools 4 distribution on top of Eclipse includes the standard Java language tooling of Eclipse out-of-the-box. For Visual Studio Code, you should install the Java Extension Pack, which is a combination of the regular Java language tooling (provided from RedHat and Eclipse) and the launching, testing, and debugging support for Java for Visual Studio Code (from Microsoft). For Theia, you can use the same Java extensions as you would install into Visual Studio Code.
 
 ### Do the Spring Tools 4 support JDK8?
-Yes. You can only use JDK 11+ to run your Spring Tools 4 but you can use version 8 or higher Java language versions in your projects.
+Yes. While you need to use a JDK 11+ to run the Spring Tools 4 language servers this is independent of the Java version /JRE used to run and build the code in your own projects. Use the vscode settings of the form `${language-server-name}`.ls.java.home` to control JVM used to launche our language servers and refer to [VSCode-Java extension documentation](https://code.visualstudio.com/docs/java/java-tutorial#_supported-java-versions) to control the JRE configurations used for building and launching code from your own projects.  
 
 ### Do the Spring Tools 4 support Lombok?
 Yes, you can use Lombok in your projects when using the Spring Tools 4 in the various environments.
