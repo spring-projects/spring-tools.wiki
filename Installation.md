@@ -2,13 +2,11 @@ This guides you through the various installation steps for the STS4 components o
 
 The language server launcher will look for JVM to launch with. It looks in these places and uses the first `java` executable found:
 
-- the location configures via `spring-boot.ls.java.home` in vscode settings.
+- the location configured via `${language-server-name}.ls.java.home`settings. Where `${language-server-name}` is one of `srping-boot`, `concourse`, `cloudfoundry-manifest` or `bosh`. This setting is specific fora  particular language server and only affects how that server launches. 
 - the location in `JAVA_HOME` environment variable
 - a `java` executable in the `PATH`
 
-It is possible to use the tooling with projects that require older JRE to compile and run since the JRE used for this purpose is
-independent of the JRE used to launch the language server. The best way to configure the JRE for the language server independently
-is to set `spring-boot.ls.java.home` in vscode's settings.
+It is possible to use the spring-boot and Java tooling with projects that require older JRE to compile and run since the JRE used for this purpose is independent of the JRE used to launch the language server itself. The best way to configure the JRE for the language server independently is to set `${language-server-name}.ls.java.home` in vscode's user or workspace settings.
 
 ## Spring Tool Suite 4 (the Eclipse-based distribution)
 
