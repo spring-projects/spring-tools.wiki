@@ -1,8 +1,41 @@
+## 2021-06-18 (4.11.0 RELEASE, incl. language servers version 1.26.0)
+
+#### major changes to the Spring Tools 4 for Eclipse distribution
+
+* updated to Eclipse 2021-06 release (including support for Java 16) ([new and noteworthy](https://www.eclipse.org/eclipseide/2021-06/))
+* early-access builds for Apple Silicon platform (ARM M1) available
+
+#### reminder
+
+* the Eclipse-based distribution of the Spring Tools 4 requires a JDK11 (or newer) to run on
+* the Eclipse-based distribution ships with an embedded JDK16 runtime, no need to install or configure a specific JDK to run the IDE on anymore
+
+#### additional changes
+
+* _(Spring Boot)_ fixed: Live data highlights disapearing after closing and reopening editor ([#616](https://github.com/spring-projects/sts4/issues/616))
+* _(Spring Boot)_ fixed: In application.yml deprecated 'spring.profiles' is not showing a warning ([#615](https://github.com/spring-projects/sts4/issues/615))
+* _(Spring Boot)_ fixed: Rename BootLanguagServerBootApp to BootLanguageServerBootApp ([#631](https://github.com/spring-projects/sts4/issues/631))
+* _(VS Code, Spring Boot)_ new: new walkthrough contribution to get started with Spring Boot in VS Code
+* _(VS Code, Spring Boot)_ fixed: not work when change LightWeight mode to Standard ([#628](https://github.com/spring-projects/sts4/issues/628))
+* _(VS Code, Spring Boot)_ fixed: spring boot language server causing long waits for Java outline view when running in lightweight mode ([#642](https://github.com/spring-projects/sts4/issues/642))
+* _(VS Code, Spring Boot)_ fixed: language server processes doesn't get shutdown properly in VSCode ([#636](https://github.com/spring-projects/sts4/issues/636))
+* _(VS Code, Spring Boot)_ fixed: nothing shown in VS Code Outline view ([#627](https://github.com/spring-projects/sts4/issues/627))
+* _(VS Code, Spring Boot)_ fixed: vscode spring boot language server not starting up ([#635](https://github.com/spring-projects/sts4/issues/635))
+* _(VS Code, Spring Boot)_ fixed: VSCode extension JDK version ([#612](https://github.com/spring-projects/sts4/issues/612))
+* _(Eclipse)_ improvement: Hide from Boot Dash" has no effect ([#613](https://github.com/spring-projects/sts4/issues/613))
+* _(Eclipse)_ improvement: Boot Dash: flexible and configurable filters ([#614](https://github.com/spring-projects/sts4/issues/614))
+* _(Eclipse)_ improvement: hide projects without a main class from boot dashboard automatically ([#605](https://github.com/spring-projects/sts4/issues/605))
+* _(Eclipse)_ fixed: Very faint warnings in embedded property editor ([#611](https://github.com/spring-projects/sts4/issues/611))
+* _(Concourse)_ improvement: VSCode extension doesn't understand glob patterns in group config ([#639](https://github.com/spring-projects/sts4/issues/639))
+* _(Concourse)_ improvement: Step and properties not recognized ([#633](https://github.com/spring-projects/sts4/issues/633))
+
+_We skipped further 4.10.x release due to no major updates or bug fixes around at that time, and focused our work on the 4.11.0 release instead._
+
 ## 2021-03-17 (4.10.0 RELEASE, incl. language servers version 1.25.0)
 
 #### major changes to the Spring Tools 4 for Eclipse distribution
 
-* updated to Eclipse 2021-03 release
+* updated to Eclipse 2021-03 release ([new and noteworthy](https://www.eclipse.org/eclipseide/2021-03/))
 
 #### reminder
 
@@ -29,7 +62,7 @@ _We skipped further 4.9.x release due to no major updates or bug fixes around at
 
 #### major changes to the Spring Tools 4 for Eclipse distribution
 
-* updated to Eclipse 2020-12 release (including support for Java 15)
+* updated to Eclipse 2020-12 release (including support for Java 15) ([new and noteworthy](https://www.eclipse.org/eclipseide/2020-12/))
 
 #### reminder
 
