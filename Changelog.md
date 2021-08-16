@@ -1,3 +1,18 @@
+## 2021-08-18 (4.11.1 RELEASE, incl. language servers version 1.27.0)
+
+* _(VS Code, Spring Boot)_ fixed: [codespaces] spring boot extension starting up multiple times in Codespaces setting ([#669](https://github.com/spring-projects/sts4/issues/669))
+* _(VS Code, Spring Boot)_ fixed: [codespaces] spring boot extension doesn't find the right JDK when connecting to a codespace ([#670](https://github.com/spring-projects/sts4/issues/670))
+* _(VS Code, Spring Boot)_ fixed: JAVA_Home should be right but still shows "Note Java 8 can still be used in your own projects" ([#664](https://github.com/spring-projects/sts4/issues/664))
+* _(Eclipse)_ improvement: progress view shows many AsyncLiveExpression refresh messages and doesn't respond anymore ([#653](https://github.com/spring-projects/sts4/issues/653))
+* _(Eclipse)_ improvement: latest CI builds do not show port of running app anymore ([#659](https://github.com/spring-projects/sts4/issues/659))
+* _(Concourse)_ improvement: Property 'commit_message' not recognized for semver resources ([#655](https://github.com/spring-projects/sts4/issues/655))
+* _(Concourse)_ improvement: GitResource schema, add missing properties ([#671](https://github.com/spring-projects/sts4/issues/671))
+* _(Concourse)_ improvement: Unknown property 'fetch_tags' for type 'GitSource'(YamlSchemaProblem) ([#668](https://github.com/spring-projects/sts4/issues/668))
+
+#### known issues
+
+* _(Eclipse):_ There is an issue with the internal web browser opening HTTP URLs on macOS, showing an error popup from the operating system instead of opening the HTTP URL. The best way to workaround this is to switch to an external browser in the preferences via `Preferences -> General -> Web Browser` and then select `Use External Web Browser`.
+
 ## 2021-06-18 (4.11.0 RELEASE, incl. language servers version 1.26.0)
 
 #### major changes to the Spring Tools 4 for Eclipse distribution
