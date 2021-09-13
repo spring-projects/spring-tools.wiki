@@ -1,3 +1,22 @@
+## 2021-09-15 (4.12.0 RELEASE, incl. language servers version 1.28.0)
+
+#### major changes to the Spring Tools 4 for Eclipse distribution
+
+* updated to Eclipse 2021-09 release (including support for Java 16) ([new and noteworthy](https://www.eclipse.org/eclipseide/2021-09/))
+* Java 17 support available ([via separate add-on](https://marketplace.eclipse.org/content/java-17-support-eclipse-2021-09-421))
+* [early-access builds for Apple Silicon platform (ARM M1) available](https://github.com/spring-projects/sts4/wiki/Previous-Versions)
+
+#### additional changes
+
+* _(VS Code, Spring Boot)_ fixed: [codespaces] vscode extension crashes if specified log output location doesn't work ([#676](https://github.com/spring-projects/sts4/issues/676))
+* _(Eclipse, Spring Boot)_ improvement: Little UX improvement for Tags Editor in the Properties View ([#649](https://github.com/spring-projects/sts4/issues/649))
+* _(Eclipse, Spring Boot)_ fixed: symbols don't work anymore in Eclipse ([#682](https://github.com/spring-projects/sts4/issues/682))
+* _(Eclipse, Spring Boot)_ fixed: Problem with the STS/eclipse initializr for custom project types ([#660](https://github.com/spring-projects/sts4/issues/660))
+
+#### known issues
+
+* _(Eclipse):_ There is an issue with the internal web browser opening HTTP URLs on macOS, showing an error popup from the operating system instead of opening the HTTP URL. The best way to workaround this is to switch to an external browser in the preferences via `Preferences -> General -> Web Browser` and then select `Use External Web Browser`.
+
 ## 2021-08-18 (4.11.1 RELEASE, incl. language servers version 1.27.0)
 
 * _(VS Code, Spring Boot)_ fixed: [codespaces] spring boot extension starting up multiple times in Codespaces setting ([#669](https://github.com/spring-projects/sts4/issues/669))
