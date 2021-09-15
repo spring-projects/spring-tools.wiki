@@ -16,6 +16,7 @@
 #### known issues
 
 * _(Eclipse):_ There is an issue with the internal web browser opening HTTP URLs on macOS, showing an error popup from the operating system instead of opening the HTTP URL. The best way to workaround this is to switch to an external browser in the preferences via `Preferences -> General -> Web Browser` and then select `Use External Web Browser`.
+* _(Eclipse):_ The docker integration inside of the Boot Dashboard doesn't work on Apple Silicon ([#684](https://github.com/spring-projects/sts4/issues/684))
 
 ## 2021-08-18 (4.11.1 RELEASE, incl. language servers version 1.27.0)
 
