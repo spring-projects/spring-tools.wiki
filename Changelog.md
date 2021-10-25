@@ -1,3 +1,20 @@
+## 2021-10-27 (4.12.1 RELEASE, incl. language servers version 1.29.0)
+
+#### important updates to the Spring Tools 4 for Eclipse distribution
+
+* Java 17 support available ([via separate add-on](https://marketplace.eclipse.org/content/java-17-support-eclipse-2021-09-421))
+* [early-access builds for upcoming Eclipse 2021-12 release available](https://github.com/spring-projects/sts4/wiki/Previous-Versions)
+* [early-access builds for Apple Silicon platform (ARM M1) available](https://github.com/spring-projects/sts4/wiki/Previous-Versions)
+
+#### additional changes
+
+* _(Eclipse)_ fixed: Alway Download sources and javadoc when I open sts (distribution includes latest m2e 1.18.2 release now) ([#692](https://github.com/spring-projects/sts4/issues/692))
+* _(Eclipse)_ fixed: docker integration doesn't work on Apple Silicon ([#684](https://github.com/spring-projects/sts4/issues/684))
+
+#### known issues
+
+* _(Eclipse):_ There is an issue with the internal web browser opening HTTP URLs on macOS, showing an error popup from the operating system instead of opening the HTTP URL. The best way to workaround this is to switch to an external browser in the preferences via `Preferences -> General -> Web Browser` and then select `Use External Web Browser`.
+
 ## 2021-09-15 (4.12.0 RELEASE, incl. language servers version 1.28.0)
 
 #### major changes to the Spring Tools 4 for Eclipse distribution
