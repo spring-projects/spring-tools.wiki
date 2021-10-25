@@ -11,6 +11,7 @@
 
 * _(Eclipse)_ fixed: Alway Download sources and javadoc when I open sts (distribution includes latest m2e 1.18.2 release now) ([#692](https://github.com/spring-projects/sts4/issues/692))
 * _(Eclipse)_ fixed: docker integration doesn't work on Apple Silicon ([#684](https://github.com/spring-projects/sts4/issues/684))
+* _(Eclipse)_ fixed: Annoying error message on every eclipse startup if CF destination is not reachable ([#688](https://github.com/spring-projects/sts4/issues/688))
 
 #### known issues
 
