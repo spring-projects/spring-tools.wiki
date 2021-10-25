@@ -2,6 +2,7 @@
 
 #### important updates to the Spring Tools 4 for Eclipse distribution
 
+* embedded runtime upgraded to JDK17 (across all distributions, including Apple Silicon)
 * Java 17 support available ([via separate add-on](https://marketplace.eclipse.org/content/java-17-support-eclipse-2021-09-421))
 * [early-access builds for upcoming Eclipse 2021-12 release available](https://github.com/spring-projects/sts4/wiki/Previous-Versions)
 * [early-access builds for Apple Silicon platform (ARM M1) available](https://github.com/spring-projects/sts4/wiki/Previous-Versions)
