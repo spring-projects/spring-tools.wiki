@@ -1,4 +1,4 @@
-## 2021-10-27 (4.12.1 RELEASE, incl. language servers version 1.29.0)
+## 2021-10-27 (4.12.1 RELEASE, no language server updates)
 
 #### important updates to the Spring Tools 4 for Eclipse distribution
 
