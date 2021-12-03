@@ -1,3 +1,23 @@
+## 2021-12-08 (4.13.0 RELEASE, incl. language servers version 1.29.0)
+
+#### major changes to the Spring Tools 4 for Eclipse distribution
+
+* updated to Eclipse 2021-12 release (including support for Java 17) ([new and noteworthy](https://www.eclipse.org/eclipseide/2021-12/))
+* [early-access builds for Apple Silicon platform (ARM M1) available](https://github.com/spring-projects/sts4/wiki/Previous-Versions)
+
+#### additional changes
+
+* _(Spring Boot)_ fixed: STS 4.12.0 (for eclipse) *.yml can't automatic prompt ([#690](https://github.com/spring-projects/sts4/issues/690))
+* _(Spring Boot)_ fixed: A StackOverFlow error for serializable Kotlin data class for autocompletion in the Eclipse IDE ([#693](https://github.com/spring-projects/sts4/issues/693))
+* _(Eclipse)_ fixed: Typescript comparison: An internal error occurred during: "LSP4E Linked Editing Highlight" ([#700](https://github.com/spring-projects/sts4/issues/700))
+* _(Eclipse)_ fixed: js syntax highlight disabled by STS4 ([#702](https://github.com/spring-projects/sts4/issues/702))
+* _(Eclipse)_ fixed: Cannot copy/paste from ANSI console without escape sequences ([#667](https://github.com/spring-projects/sts4/issues/667)) - fixed in ANSI Color Console project thanks to @mihnita
+
+#### known issues
+
+* _(Eclipse):_ There is an issue with the internal web browser opening HTTP URLs on macOS, showing an error popup from the operating system instead of opening the HTTP URL. The best way to workaround this is to switch to an external browser in the preferences via `Preferences -> General -> Web Browser` and then select `Use External Web Browser`.
+* _(Spring Boot):_ Importing Spring Guides into the IDE using Gradle can result in an exception error dialog showing up, complaining about an incompatible class file version. This is most likely due to the IDE running on the embedded JDK17 by default, but the Gradle version in some Spring Guides is not yet updated to a JDK17-compatible version of Gradle. If you face this issue, please import the Spring Guide using Gradle, as usual, ignore the error dialog, and switch to Gradle 7.3 in the `gradle-wrapper.properties` file of the imported project. Then trigger a refresh of the Gradle project using the context menu.
+
 ## 2021-10-27 (4.12.1 RELEASE, no language server updates)
 
 #### important updates to the Spring Tools 4 for Eclipse distribution
