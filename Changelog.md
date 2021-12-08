@@ -3,7 +3,7 @@
 #### major changes to the Spring Tools 4 for Eclipse distribution
 
 * updated to Eclipse 2021-12 release (including support for Java 17) ([new and noteworthy](https://www.eclipse.org/eclipseide/2021-12/))
-* [early-access builds for Apple Silicon platform (ARM M1) available](https://github.com/spring-projects/sts4/wiki/Previous-Versions)
+* builds for Apple Silicon platform (ARM M1) are available now from the regular download page
 
 #### additional changes
 
