@@ -1,3 +1,17 @@
+### STS 4.13.1.RELEASE (Language Server 1.30)
+
+- [vscode-bosh-1.30.0-RC.1.vsix](https://dist.springsource.com/release/STS4/vscode/vscode-bosh-1.30.0-RC.1.vsix)
+- [vscode-concourse-1.30.0-RC.1.vsix](https://dist.springsource.com/release/STS4/vscode/vscode-concourse-1.30.0-RC.1.vsix)
+- [vscode-manifest-yaml-1.30.0-RC.1.vsix](https://dist.springsource.com/release/STS4/vscode/vscode-manifest-yaml-1.30.0-RC.1.vsix)
+- [vscode-spring-boot-1.30.0-RC.1.vsix](https://dist.springsource.com/release/STS4/vscode/vscode-spring-boot-1.30.0-RC.1.vsix)
+
+### STS 4.13.0.RELEASE (Language Server 1.29)
+
+- [vscode-bosh-1.29.0-RC.1.vsix](https://dist.springsource.com/release/STS4/vscode/vscode-bosh-1.29.0-RC.1.vsix)
+- [vscode-concourse-1.29.0-RC.1.vsix](https://dist.springsource.com/release/STS4/vscode/vscode-concourse-1.29.0-RC.1.vsix)
+- [vscode-manifest-yaml-1.29.0-RC.1.vsix](https://dist.springsource.com/release/STS4/vscode/vscode-manifest-yaml-1.29.0-RC.1.vsix)
+- [vscode-spring-boot-1.29.0-RC.1.vsix](https://dist.springsource.com/release/STS4/vscode/vscode-spring-boot-1.29.0-RC.1.vsix)
+
 ### STS 4.12.0.RELEASE (Language Server 1.28)
 
 - [vscode-bosh-1.28.0-RC.1.vsix](https://dist.springsource.com/release/STS4/vscode/vscode-bosh-1.28.0-RC.1.vsix)
