@@ -2,7 +2,7 @@
 
 #### import changes
 
-* _(VSCode)_ enhancement: live hovers are now automatically show up when you launch a Spring Boot application in VSCode. Additional JVM args for the Spring Boot app to enable JMX are added to the launch automatically.
+* _(VSCode)_ enhancement: live hovers are now automatically show up when you launch a Spring Boot application in VSCode. Additional JVM args for the Spring Boot app to enable JMX are added to the launch automatically. More details can be found in the user guide section about ([Live Application Information](https://github.com/spring-projects/sts4/wiki/Live-Application-Information)).
 
 #### fixes and improvements
 
