@@ -1,3 +1,21 @@
+## 2022-04-27 (4.14.1 RELEASE, incl. language servers version 1.33.0)
+
+#### import changes
+
+* _(VSCode)_ enhancement: live hovers are now automatically show up when you launch a Spring Boot application in VSCode. Additional JVM args for the Spring Boot app to enable JMX are added to the launch automatically.
+
+#### fixes and improvements
+
+* _(Spring Boot)_ fixed: use `startupSnapshot` instead of `startup` timer call to avoid wiping out the underlying data
+* _(Spring Boot, VSCode)_ fixed: When vscode opens a Java project for about 2 hours, the suggestion function will fail ([#750](https://github.com/spring-projects/sts4/issues/750))
+* _(VSCode)_ improvement: add extension APIs to get live data ([#751](https://github.com/spring-projects/sts4/pull/751))
+
+#### known issues
+
+* _(Eclipse):_ There is an issue with the internal web browser opening HTTP URLs on macOS, showing an error popup from the operating system instead of opening the HTTP URL. Therefore, the default setting has changed to use the external system browser by default.
+
+* _(Spring Boot):_ Importing Spring Guides into the IDE using Gradle can result in an exception error dialog showing up, complaining about an incompatible class file version. This is most likely due to the IDE running on the embedded JDK17 by default, but the Gradle version in some Spring Guides is not yet updated to a JDK17-compatible version of Gradle. If you face this issue, please import the Spring Guide using Gradle, as usual, ignore the error dialog, and switch to Gradle 7.3 in the `gradle-wrapper.properties` file of the imported project. Then trigger a refresh of the Gradle project using the context menu.
+
 ## 2022-03-16 (4.14.0 RELEASE, incl. language servers version 1.32.0)
 
 #### major changes to the Spring Tools 4 for Eclipse distribution
