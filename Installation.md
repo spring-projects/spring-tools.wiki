@@ -32,7 +32,6 @@ You can also use a p2 repository to install individual components of Spring Tool
 
   * Eclipse 4.23: https://download.springsource.com/release/TOOLS/sts4/update/e4.23/
   * Eclipse 4.22: https://download.springsource.com/release/TOOLS/sts4/update/e4.22/
-  * Eclipse 4.21: https://download.springsource.com/release/TOOLS/sts4/update/e4.21/
 
 Select the main features you wish to install and proceed. The standard set of features is this:
 
