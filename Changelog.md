@@ -1,3 +1,23 @@
+## 2022-06-15 (4.15.0 RELEASE, incl. language servers version 1.34.0)
+
+#### major changes to the Spring Tools 4 for Eclipse distribution
+
+* updated to Eclipse 2022-06 release ([new and noteworthy](https://www.eclipse.org/eclipseide/2022-06/))
+
+#### fixes and improvements
+
+* _(Spring Boot)_ fixed: vscode-sts: an edge case of workspace symbol for @PutMapping ([#781](https://github.com/spring-projects/sts4/issues/781))
+* _(VSCode)_ fixed: Failed to refresh live data from process 12704 - com.xxxx.xx.xxx.BillingServiceApp after retries: 10 ([#748](https://github.com/spring-projects/sts4/issues/748))
+* _(Eclipse)_ fixed: The Spring Boot Language Server is not immediately shutdown after closing the last open editor to avoid the need to restart the server when you open the next file (related to [#568](https://github.com/spring-projects/sts4/issues/568))
+* _(Eclipse)_ fixed: When opening symbols, open the compilation unit from the relevant project ([#769](https://github.com/spring-projects/sts4/issues/769))
+* _(Eclipse)_ fixed: The issue with the internal web browser not being able to open HTTP URLs on macOS got fixed. If you prefer to use the internal browser instead of an external one, you can make that switch in the preferences.
+* _(Concourse)_ fixed: Update Concourse registry-image schema ([#777](https://github.com/spring-projects/sts4/issues/777))
+* _(Concourse)_ fixed: Add registry_mirror & across as a known properties ([#752](https://github.com/spring-projects/sts4/issues/752))
+
+#### known issues
+
+* _(Eclipse)_: Due to additional third-party add-ons being installed by default into the Spring Tools 4 for Eclipse distribution, the Maven POM file editor still uses the old XML editor when selecting the source page of that editor (instead of the new, XML language server based one). You can workaround that by manually opening the `pom.xml` file with `Open With` and select the `Generic Editor`.
+
 ## 2022-04-27 (4.14.1 RELEASE, incl. language servers version 1.33.0)
 
 #### import changes
