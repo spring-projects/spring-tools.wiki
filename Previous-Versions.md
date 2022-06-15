@@ -1,6 +1,6 @@
 ## Latest releases of Spring Tools:
 
-### Spring Tools 4.15.0 ([Changelog](https://github.com/spring-projects/sts4/wiki/Changelog#2022-04-27-4141-release-incl-language-servers-version-1330))
+### Spring Tools 4.15.0 ([Changelog](https://github.com/spring-projects/sts4/wiki/Changelog#2022-06-15-4150-release-incl-language-servers-version-1340))
 
 #### full distribution on Eclipse 2022-06 (4.24)
 
