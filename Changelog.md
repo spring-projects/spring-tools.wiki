@@ -1,3 +1,16 @@
+## 2022-06-17 (4.15.1 RELEASE, incl. language servers version 1.36.0)
+
+#### fixes and improvements
+
+* _(Spring Boot)_ fixed: VScode incorrectly suggests removing @Autowired annotation from methods ([#787](https://github.com/spring-projects/sts4/issues/787))
+* _(Spring Boot)_ fixed: VScode quick fix should not suggest removing @Autowired annotation from JUnit tests ([#786](https://github.com/spring-projects/sts4/issues/786))
+* _(Eclipse)_ fixed: Not able to extract the new version of spring-tool-suite-4-4.15.0.RELEASE-e4.24.0-win32.win32.x86_64.self-extracting.jar on windows 11 ([#788](https://github.com/spring-projects/sts4/issues/788))
+* _(Eclipse)_ fixed: Cannot open Spring Boot Language Server Java Editor settings menu ([#789](https://github.com/spring-projects/sts4/issues/789))
+
+#### known issues
+
+* _(Eclipse)_: Due to additional third-party add-ons being installed by default into the Spring Tools 4 for Eclipse distribution, the Maven POM file editor still uses the old XML editor when selecting the source page of that editor (instead of the new, XML language server based one). You can workaround that by manually opening the `pom.xml` file with `Open With` and select the `Generic Editor`.
+
 ## 2022-06-15 (4.15.0 RELEASE, incl. language servers version 1.34.0)
 
 #### major changes to the Spring Tools 4 for Eclipse distribution
