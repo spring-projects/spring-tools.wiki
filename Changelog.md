@@ -1,3 +1,20 @@
+## 2022-08-03 (4.15.2 RELEASE, incl. language servers version 1.37.0)
+
+#### fixes and improvements
+
+* _(Spring Boot)_ fixed: Validation errors on @@ placeholders in YAML editor ([#711](https://github.com/spring-projects/sts4/issues/711))
+* _(VSCode)_ fixed: Live process is not auto connected when app is launched in internalConsole ([#794](https://github.com/spring-projects/sts4/issues/794))
+* _(Eclipse)_ fixed: Cleanup / reduce verbosity of diagnostic output in Eclipse logs ([#798](https://github.com/spring-projects/sts4/issues/798))
+* _(Eclipse)_ fixed: `Not properly disposed SWT resource` was caused Spring Starter Project ([#797](https://github.com/spring-projects/sts4/issues/797))
+* _(Eclipse)_ fixed: avoid live hover connection attempt when deploying app to docker without actuator ([#716](https://github.com/spring-projects/sts4/issues/716))
+* _(Eclipse)_ fixed: Devtools integration with boot dash docker is broken ([#724](https://github.com/spring-projects/sts4/issues/724))
+* _(Eclipse)_ fixed: Pause / Resume for docker boot dash malfunctions ([#783](https://github.com/spring-projects/sts4/issues/783))
+* _(Concourse)_ fixed: Concourse extension (in vscode) doesn't allow on_error in Steps ([#737](https://github.com/spring-projects/sts4/issues/737))
+
+#### known issues
+
+* _(Eclipse)_: Due to additional third-party add-ons being installed by default into the Spring Tools 4 for Eclipse distribution, the Maven POM file editor still uses the old XML editor when selecting the source page of that editor (instead of the new, XML language server based one). You can workaround that by manually opening the `pom.xml` file with `Open With` and select the `Generic Editor`.
+
 ## 2022-06-17 (4.15.1 RELEASE, incl. language servers version 1.36.0)
 
 #### fixes and improvements
