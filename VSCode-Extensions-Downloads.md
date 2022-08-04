@@ -1,3 +1,10 @@
+### STS 4.15.2.RELEASE (Language Server 1.37)
+
+- [vscode-bosh-1.37.0-RC.2.vsix](https://dist.springsource.com/release/STS4/vscode/vscode-bosh-1.37.0-RC.2.vsix)
+- [vscode-concourse-1.37.0-RC.2.vsix](https://dist.springsource.com/release/STS4/vscode/vscode-concourse-1.37.0-RC.2.vsix)
+- [vscode-manifest-yaml-1.37.0-RC.2.vsix](https://dist.springsource.com/release/STS4/vscode/vscode-manifest-yaml-1.37.0-RC.2.vsix)
+- [vscode-spring-boot-1.37.0-RC.2.vsix](https://dist.springsource.com/release/STS4/vscode/vscode-spring-boot-1.37.0-RC.2.vsix)
+
 ### STS 4.15.1.RELEASE (Language Server 1.36)
 
 - [vscode-bosh-1.36.0-RC.2.vsix](https://dist.springsource.com/release/STS4/vscode/vscode-bosh-1.36.0-RC.2.vsix)
