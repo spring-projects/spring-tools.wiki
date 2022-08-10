@@ -2,7 +2,7 @@ This guides you through the various installation steps for the STS4 components o
 
 The language server launcher will look for JVM to launch with. It looks in these places and uses the first `java` executable found:
 
-- the location configured via `${language-server-name}.ls.java.home`settings. Where `${language-server-name}` is one of `srping-boot`, `concourse`, `cloudfoundry-manifest` or `bosh`. This setting is specific fora  particular language server and only affects how that server launches. 
+- the location configured via `${language-server-name}.ls.java.home`settings. Where `${language-server-name}` is one of `spring-boot`, `concourse`, `cloudfoundry-manifest` or `bosh`. This setting is specific fora  particular language server and only affects how that server launches. 
 - the location in `JAVA_HOME` environment variable
 - a `java` executable in the `PATH`
 
