@@ -1,3 +1,14 @@
+## 2022-08-11 (4.15.3 RELEASE, incl. language servers version 1.38.0)
+
+#### fixes and improvements
+
+* _(Spring Boot)_ fixed: Spring Boot Tools slow down code complete ([#808](https://github.com/spring-projects/sts4/issues/808))
+* _(Spring Boot)_ fixed: Copied files should retain copyright ownership ([#807](https://github.com/spring-projects/sts4/issues/807))
+
+#### known issues
+
+* _(Eclipse)_: Due to additional third-party add-ons being installed by default into the Spring Tools 4 for Eclipse distribution, the Maven POM file editor still uses the old XML editor when selecting the source page of that editor (instead of the new, XML language server based one). You can workaround that by manually opening the `pom.xml` file with `Open With` and select the `Generic Editor`.
+
 ## 2022-08-03 (4.15.2 RELEASE, incl. language servers version 1.37.0)
 
 #### fixes and improvements
