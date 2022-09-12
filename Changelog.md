@@ -1,3 +1,33 @@
+## 2022-09-14 (4.16.0 RELEASE, incl. language servers version 1.39.0)
+
+#### major changes to the Spring Tools 4 for Eclipse distribution
+
+* updated to Eclipse 2022-09 release ([new and noteworthy](https://www.eclipse.org/eclipseide/2022-09/))
+
+#### fixes and improvements
+
+* _(Spring Boot)_ fixed: Workspace symbol null on custom annotations ([#818](https://github.com/spring-projects/sts4/issues/818))
+* _(Spring Boot)_ fixed: organize imports causes communication issues with the language server ([#806](https://github.com/spring-projects/sts4/issues/806))
+* _(Spring Boot)_ enhancement: Quick fix action to refactor field injection to constructor injection ([#522](https://github.com/spring-projects/sts4/issues/522))
+* _(Spring Boot)_ fixed: Workspace symbol null on custom annotations ([#818](https://github.com/spring-projects/sts4/issues/818))
+* _(Eclipse)_ enhancement: adapt boot launch support to new platform-enabled ansi console coloring support ([#823](https://github.com/spring-projects/sts4/issues/823))
+* _(Eclipse)_ fixed: cleanup/remove more entries from Error Log ([#802](https://github.com/spring-projects/sts4/issues/802))
+* _(Eclipse)_ fixed: switch live hovers in Eclipse to direct-connect after launch ([#832](https://github.com/spring-projects/sts4/issues/832))
+* _(VSCode)_ fixed: Extension never activates, throwing error "Header must provide a Content-Length property" ([#811](https://github.com/spring-projects/sts4/issues/811))
+* _(Concourse)_ fixed: Concourse extension doesn't know about "check_every: never" for a resource ([#816](https://github.com/spring-projects/sts4/issues/816))
+* _(Concourse)_ fixed: Concourse extension doesn't know about "depth" for a semver resource ([#830](https://github.com/spring-projects/sts4/issues/830))
+* _(Concourse)_ fixed: Concourse extension doesn't recognize URL for "registry_mirror" with a docker-image resource ([#831](https://github.com/spring-projects/sts4/issues/831))
+* _(Concourse)_ fixed: vscode-concourse: support both .yml and .yaml files ([#838](https://github.com/spring-projects/sts4/issues/838)) - contributed by [bmalehorn](https://github.com/bmalehorn)
+* _(Concourse)_ fixed: vscode-concourse: add language icon for pipelines & tasks ([#839](https://github.com/spring-projects/sts4/issues/839)) - contributed by [bmalehorn](https://github.com/bmalehorn)
+
+#### known issues
+
+* _(Eclipse)_: Due to the major update to m2e 2.0, several additional third-party m2e connector extensions that the Spring Tools 4 for Eclipse distribution had installed in the past are no longer compatible. This prevents the automatic update of installations of Spring Tools prior to 4.16.0 to the just release version. There are two possible ways to deal with this:
+  * start with a fresh install of Spring Tools 4.16.0 for Eclipse
+  * go to the `Preferences -> Installation Details` and uninstall the following features via the `Uninstall` button. Then restart the IDE and do an `Check for Updates`. The automatic update to the latest version should work now.
+    * `tbd`
+    * `tbd`
+
 ## 2022-08-11 (4.15.3 RELEASE, incl. language servers version 1.38.0)
 
 #### fixes and improvements
