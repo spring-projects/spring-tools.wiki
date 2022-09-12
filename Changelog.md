@@ -27,7 +27,7 @@
   * go to the `Preferences -> Installation Details` and uninstall the following features via the `Uninstall` button. Then restart the IDE and do an `Check for Updates`. The automatic update to the latest version should work now.
     * `tbd`
     * `tbd`
-* _(Eclipse)_: The updated version of the APT integration for m2e has a bug in the preferences, which causes an exception to be thrown when you try to change the preference setting. As soon as there is a fixed version, we will provide an update for that.
+* _(Eclipse)_: The updated version of the APT integration for m2e has a bug in the preferences, which causes an exception to be thrown when you try to change the preference setting (see [m2e/core #896](https://github.com/eclipse-m2e/m2e-core/issues/896)). As soon as there is a fixed version, we will provide an update for that.
 
 ## 2022-08-11 (4.15.3 RELEASE, incl. language servers version 1.38.0)
 
