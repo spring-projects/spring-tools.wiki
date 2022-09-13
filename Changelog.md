@@ -4,6 +4,16 @@
 
 * updated to Eclipse 2022-09 release ([new and noteworthy](https://www.eclipse.org/eclipseide/2022-09/))
 
+#### important note for upgrading from a previous installation on Eclipse
+
+* Due to the major update to m2e 2.0 that comes with the Eclipse 2022-09 release, several additional third-party m2e connector extensions that the Spring Tools 4 for Eclipse distribution had installed in the past are no longer compatible. This prevents the automatic update of installations of Spring Tools prior to 4.16.0 to the new release. There are two options how to mitigate this:
+  * start with a fresh install of Spring Tools 4.16.0 for Eclipse
+  * go to the `Preferences -> Installation Details` and uninstall the following features via the `Uninstall` button, then restart the IDE, do a `Check for Updates`, and do the upgrade.
+    * `Maven Integration for Eclipse JDT Annotation Processor Toolkit`
+    * `m2e connector for mavenarchiver pom properties`
+    * `m2e connector for build-helper-maven-plugin`
+* Eclipse 2022-09 comes with ANSI coloring for the console view built-in, so we don't need to third-party extension `Ansi Console` anymore. If you upgrade an existing installation, please uninstall this extension prior or after upgrading Spring Tools 4 for Eclipse.
+
 #### fixes and improvements
 
 * _(Spring Boot)_ fixed: Workspace symbol null on custom annotations ([#818](https://github.com/spring-projects/sts4/issues/818))
@@ -22,11 +32,6 @@
 
 #### known issues
 
-* _(Eclipse)_: Due to the major update to m2e 2.0, several additional third-party m2e connector extensions that the Spring Tools 4 for Eclipse distribution had installed in the past are no longer compatible. This prevents the automatic update of installations of Spring Tools prior to 4.16.0 to the just release version. There are two possible ways to deal with this:
-  * start with a fresh install of Spring Tools 4.16.0 for Eclipse
-  * go to the `Preferences -> Installation Details` and uninstall the following features via the `Uninstall` button. Then restart the IDE and do an `Check for Updates`. The automatic update to the latest version should work now.
-    * `tbd`
-    * `tbd`
 * _(Eclipse)_: The updated version of the APT integration for m2e has a bug in the preferences, which causes an exception to be thrown when you try to change the preference setting (see [m2e/core #896](https://github.com/eclipse-m2e/m2e-core/issues/896)). As soon as there is a fixed version, we will provide an update for that.
 
 ## 2022-08-11 (4.15.3 RELEASE, incl. language servers version 1.38.0)
