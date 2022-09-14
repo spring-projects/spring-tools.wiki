@@ -3,6 +3,8 @@
 #### major changes to the Spring Tools 4 for Eclipse distribution
 
 * updated to Eclipse 2022-09 release ([new and noteworthy](https://www.eclipse.org/eclipseide/2022-09/))
+* new distribution build for Linux on ARM included now (experimental) - [downloads are here](https://github.com/spring-projects/sts4/wiki/Previous-Versions)
+* m2e 2.0.5 release included in distribution builds for Eclipse
 
 #### important note for upgrading from a previous installation on Eclipse
 
@@ -23,16 +25,15 @@
 * _(Eclipse)_ enhancement: adapt boot launch support to new platform-enabled ansi console coloring support ([#823](https://github.com/spring-projects/sts4/issues/823))
 * _(Eclipse)_ fixed: cleanup/remove more entries from Error Log ([#802](https://github.com/spring-projects/sts4/issues/802))
 * _(Eclipse)_ fixed: switch live hovers in Eclipse to direct-connect after launch ([#832](https://github.com/spring-projects/sts4/issues/832))
+* _(Eclipse)_ fixed: add switch in boot launch config to enable/disable automatic live hover connect ([#843](https://github.com/spring-projects/sts4/issues/843))
+* _(Eclipse)_ fixed: live hover auto-connect on launch should check for actuators ([#842](https://github.com/spring-projects/sts4/issues/842))
+* _(Eclipse)_ enhancement: spring tool suite linux arm distribution ([#841](https://github.com/spring-projects/sts4/issues/841))
 * _(VSCode)_ fixed: Extension never activates, throwing error "Header must provide a Content-Length property" ([#811](https://github.com/spring-projects/sts4/issues/811))
 * _(Concourse)_ fixed: Concourse extension doesn't know about "check_every: never" for a resource ([#816](https://github.com/spring-projects/sts4/issues/816))
 * _(Concourse)_ fixed: Concourse extension doesn't know about "depth" for a semver resource ([#830](https://github.com/spring-projects/sts4/issues/830))
 * _(Concourse)_ fixed: Concourse extension doesn't recognize URL for "registry_mirror" with a docker-image resource ([#831](https://github.com/spring-projects/sts4/issues/831))
 * _(Concourse)_ fixed: vscode-concourse: support both .yml and .yaml files ([#838](https://github.com/spring-projects/sts4/issues/838)) - contributed by [bmalehorn](https://github.com/bmalehorn)
 * _(Concourse)_ fixed: vscode-concourse: add language icon for pipelines & tasks ([#839](https://github.com/spring-projects/sts4/issues/839)) - contributed by [bmalehorn](https://github.com/bmalehorn)
-
-#### known issues
-
-* _(Eclipse)_: The updated version of the APT integration for m2e has a bug in the preferences, which causes an exception to be thrown when you try to change the preference setting (see [m2e/core #896](https://github.com/eclipse-m2e/m2e-core/issues/896)). As soon as there is a fixed version, we will provide an update for that.
 
 ## 2022-08-11 (4.15.3 RELEASE, incl. language servers version 1.38.0)
 
