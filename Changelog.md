@@ -1,4 +1,4 @@
-## 2022-09-14 (4.16.0 RELEASE, incl. language servers version 1.39.0)
+## 2022-09-16 (4.16.0 RELEASE, incl. language servers version 1.39.0)
 
 #### major changes to the Spring Tools 4 for Eclipse distribution
 
