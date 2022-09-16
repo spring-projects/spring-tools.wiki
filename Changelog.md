@@ -3,7 +3,7 @@
 #### major changes to the Spring Tools 4 for Eclipse distribution
 
 * updated to Eclipse 2022-09 release ([new and noteworthy](https://www.eclipse.org/eclipseide/2022-09/))
-* new distribution build for Linux on ARM included now (experimental) - [downloads are here](https://github.com/spring-projects/sts4/wiki/Previous-Versions)
+* new distribution build for Linux on ARM included now (experimental) - [downloads are here](https://github.com/spring-projects/sts4/wiki/Previous-Versions#full-distribution-on-eclipse-2022-09-425)
 * m2e 2.0.5 release included in distribution builds for Eclipse
 
 #### important note for upgrading from a previous installation on Eclipse
