@@ -1,5 +1,9 @@
 ## 2022-10-26 (4.16.1 RELEASE, incl. language servers version 1.40.0)
 
+#### major changes to the Spring Tools 4 for Eclipse distribution
+
+* early access builds available for Spring Tools 4 on Eclipse 2022-12 milestones
+
 #### important note for upgrading from a release prior to 4.16.0 on Eclipse
 
 * If you are upgrading an existing Spring Tools 4 for Eclipse distribution 4.15.3 or older to 4.16.1, please take a look at the necessary manual [steps described for the upgrade to 4.16.0](https://github.com/spring-projects/sts4/wiki/Changelog#important-note-for-upgrading-from-a-previous-installation-on-eclipse).
