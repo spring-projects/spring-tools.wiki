@@ -1,3 +1,18 @@
+## 2022-10-26 (4.16.1 RELEASE, incl. language servers version 1.40.0)
+
+#### important note for upgrading from a release prior to 4.16.0 on Eclipse
+
+* If you are upgrading an existing Spring Tools 4 for Eclipse distribution 4.15.3 or older to 4.16.1, please take a look at the necessary manual [steps described for the upgrade to 4.16.0](https://github.com/spring-projects/sts4/wiki/Changelog#important-note-for-upgrading-from-a-previous-installation-on-eclipse).
+
+#### fixes and improvements
+
+* _(Spring Boot)_ fixed: Spring XML Config support does not show symbols with scope "File" ([#860](https://github.com/spring-projects/sts4/issues/860))
+* _(Spring Boot)_ fixed: [open-rewrite] exception when executing quick fix for project ([#853](https://github.com/spring-projects/sts4/issues/853))
+* _(Spring Boot)_ fixed: [refactoring] quick fix to convert autowired field to constructor param shows up even if the constructor param already exists ([#815](https://github.com/spring-projects/sts4/issues/815))
+* _(VSCode)_ fixed: Vscode Spring Boot Tools 1.39.0 prevents Java project from Running/Debugging ([#847](https://github.com/spring-projects/sts4/issues/847))
+* _(Eclipse)_ fixed: Web Tools Platform (WTP) validation is activated by default ([#859](https://github.com/spring-projects/sts4/issues/859))
+* _(Eclipse)_ fixed: ask user to save dirty editors before deploying on docker ([#803](https://github.com/spring-projects/sts4/issues/803))
+
 ## 2022-09-16 (4.16.0 RELEASE, incl. language servers version 1.39.0)
 
 #### major changes to the Spring Tools 4 for Eclipse distribution
