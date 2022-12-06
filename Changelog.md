@@ -34,7 +34,7 @@
 * _(Eclipse)_ fixed: Upgrade commons-text-1.9.jar ([#892](https://github.com/spring-projects/sts4/issues/892))
 * _(Eclipse)_ fixed: Add checksums at download page ([#906](https://github.com/spring-projects/sts4/issues/906))
 * _(Eclipse)_ fixed: NPE in Eclipse TextMate Grammar preference page ([#912](https://github.com/spring-projects/sts4/issues/912))
-* (_VSCode)_ fixed: make sure VSCode shows an error message when running on a JDK <17 ([#903](https://github.com/spring-projects/sts4/issues/903))
+* _(VSCode)_ fixed: make sure VSCode shows an error message when running on a JDK <17 ([#903](https://github.com/spring-projects/sts4/issues/903))
 * _(VSCode)_ enhancement: Add shortcut to dashboard ([#876](https://github.com/spring-projects/sts4/issues/876)) - contributed by [Eskibear](https://github.com/Eskibear))
 * _(VSCode)_ enhancement: refine walkthrough steps ([#907](https://github.com/spring-projects/sts4/issues/907)) - contributed by [Eskibear](https://github.com/Eskibear))
 * _(VSCode)_ enhancement: update walkthrough about creating projects ([#916](https://github.com/spring-projects/sts4/issues/916)) - contributed by [Eskibear](https://github.com/Eskibear))
