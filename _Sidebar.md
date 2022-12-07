@@ -10,6 +10,9 @@
   - [Navigation](Navigation)
   - [Live Application Information](Live-Application-Information)
   - [Content Assist](Content-Assist)
+  - [Version Validation](Version-Validation)
+  - [Upgrade Support](Upgrade-Support)
+  - [Validations and Quick Fixes](Validations-And-Quick-Fixes)
   - [WebFlux Support](WebFlux-Support)
   - [Boot Properties Editor](Boot-Properties-Editor)
   - Boot Dashboard
