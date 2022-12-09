@@ -2,7 +2,7 @@
 
 #### major changes to the Spring Tools 4 for Eclipse distribution
 
-* updated to Eclipse 2022-12 release ([new and noteworthy](https://www.eclipse.org/eclipseide/2022-12/))
+* updated to Eclipse 2022-12 release ([new and noteworthy](https://eclipseide.org/release/noteworthy/))
 
 #### fixes and improvements
 
