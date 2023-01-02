@@ -7,7 +7,6 @@
 * _(Spring Boot)_ fixed: OpenRewrite unchecked，but always Language Server Background Job(Loading Rewrite Recipes) ([#925](https://github.com/spring-projects/sts4/issues/925))
 * _(Spring Boot)_ fixed: [validation] spring.factories EnableAutoConfiguration key for boot 3.0 ignores 'on' setting ([#917](https://github.com/spring-projects/sts4/issues/917))
 * _(VSCode)_ fixed: [vscode] Boot LS is broken if Java LS launch mode is 'Hybrid' ([#919](https://github.com/spring-projects/sts4/issues/919))
-* _(VSCode, Concourse)_ fixed: Java Redhat extension not recognized in VSCode Concourse CI extension ([#924](https://github.com/spring-projects/sts4/issues/924))
 
 #### known issues
 
