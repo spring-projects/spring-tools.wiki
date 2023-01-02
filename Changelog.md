@@ -1,3 +1,18 @@
+## 2023-01-03 (4.17.1 RELEASE, incl. language servers version 1.43.0)
+
+#### fixes and improvements
+
+* _(Spring Boot)_ fixed: Eclipse STS 4.17 takes 96 % processor time on Intel i9 ([#934](https://github.com/spring-projects/sts4/issues/934))
+* _(Spring Boot)_ fixed: BootLanguageServerBootApp class is taking all available cpu continuously ([#932](https://github.com/spring-projects/sts4/issues/932))
+* _(Spring Boot)_ fixed: OpenRewrite unchecked，but always Language Server Background Job(Loading Rewrite Recipes) ([#925](https://github.com/spring-projects/sts4/issues/925))
+* _(Spring Boot)_ fixed: [validation] spring.factories EnableAutoConfiguration key for boot 3.0 ignores 'on' setting ([#917](https://github.com/spring-projects/sts4/issues/917))
+* _(VSCode)_ fixed: [vscode] Boot LS is broken if Java LS launch mode is 'Hybrid' ([#919](https://github.com/spring-projects/sts4/issues/919))
+* _(VSCode, Concourse)_ fixed: Java Redhat extension not recognized in VSCode Concourse CI extension ([#924](https://github.com/spring-projects/sts4/issues/924))
+
+#### known issues
+
+* _(Spring Boot)_: The newly introduced additional reconciling for Java source files which is used to show up additional validations and quick fixes can cause increased memory and CPU consumption. In case you stumble upon issues in this area, feel free to disable the reconciling via `Preferences -> Extensions -> Spring Boot Tools -> Open Rewrite` (in VSCode) or `Preferences -> Language Servers -> Spring Language Servers -> Spring Boot Language Server -> Open Rewrite` (in Eclipse).
+
 ## 2022-12-07 (4.17.0 RELEASE, incl. language servers version 1.41.0)
 
 #### major changes to the Spring Tools 4 for Eclipse distribution
