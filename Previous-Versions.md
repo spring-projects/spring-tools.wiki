@@ -1,5 +1,24 @@
 ## Latest releases of Spring Tools:
 
+### Spring Tools 4.17.1 ([Changelog](https://github.com/spring-projects/sts4/wiki/Changelog#2023-01-03-4171-release-incl-language-servers-version-1430))
+
+#### full distribution on Eclipse 2022-12 (4.26)
+
+  * https://download.springsource.com/release/STS4/4.17.1.RELEASE/dist/e4.26/spring-tool-suite-4-4.17.1.RELEASE-e4.26.0-win32.win32.x86_64.self-extracting.jar
+  * https://download.springsource.com/release/STS4/4.17.1.RELEASE/dist/e4.26/spring-tool-suite-4-4.17.1.RELEASE-e4.26.0-win32.win32.x86_64.zip
+  * https://download.springsource.com/release/STS4/4.17.1.RELEASE/dist/e4.26/spring-tool-suite-4-4.17.1.RELEASE-e4.26.0-macosx.cocoa.x86_64.dmg
+  * https://download.springsource.com/release/STS4/4.17.1.RELEASE/dist/e4.26/spring-tool-suite-4-4.17.1.RELEASE-e4.26.0-macosx.cocoa.aarch64.dmg
+  * https://download.springsource.com/release/STS4/4.17.1.RELEASE/dist/e4.26/spring-tool-suite-4-4.17.1.RELEASE-e4.26.0-linux.gtk.x86_64.tar.gz
+  * https://download.springsource.com/release/STS4/4.17.1.RELEASE/dist/e4.26/spring-tool-suite-4-4.17.1.RELEASE-e4.26.0-linux.gtk.aarch64.tar.gz
+
+#### p2 repositories
+
+  * p2 repo for Eclipse 2022-12 (4.26): https://download.springsource.com/release/TOOLS/sts4/update/4.17.1.RELEASE/e4.26/ ([zip](https://download.springsource.com/release/TOOLS/sts4/update/4.17.1.RELEASE/e4.26/sts4-4.17.1.RELEASE-e4.26.0-updatesite.zip))
+  * p2 repo for Eclipse 2022-09 (4.25): https://download.springsource.com/release/TOOLS/sts4/update/4.17.1.RELEASE/e4.25/ ([zip](https://download.springsource.com/release/TOOLS/sts4/update/4.17.1.RELEASE/e4.25/sts4-4.17.1.RELEASE-e4.25.0-updatesite.zip))
+  * p2 repo for Eclipse 2022-06 (4.24): https://download.springsource.com/release/TOOLS/sts4/update/4.17.1.RELEASE/e4.24/ ([zip](https://download.springsource.com/release/TOOLS/sts4/update/4.17.1.RELEASE/e4.24/sts4-4.17.1.RELEASE-e4.24.0-updatesite.zip))
+
+## Previous releases of Spring Tools:
+
 ### Spring Tools 4.17.0 ([Changelog](https://github.com/spring-projects/sts4/wiki/Changelog#2022-12-07-4170-release-incl-language-servers-version-1410))
 
 #### full distribution on Eclipse 2022-12 (4.26)
@@ -17,8 +36,6 @@
   * p2 repo for Eclipse 2022-09 (4.25): https://download.springsource.com/release/TOOLS/sts4/update/4.17.0.RELEASE/e4.25/ ([zip](https://download.springsource.com/release/TOOLS/sts4/update/4.17.0.RELEASE/e4.25/sts4-4.17.0.RELEASE-e4.25.0-updatesite.zip))
   * p2 repo for Eclipse 2022-06 (4.24): https://download.springsource.com/release/TOOLS/sts4/update/4.17.0.RELEASE/e4.24/ ([zip](https://download.springsource.com/release/TOOLS/sts4/update/4.17.0.RELEASE/e4.24/sts4-4.17.0.RELEASE-e4.24.0-updatesite.zip))
   * p2 repo for Eclipse 2022-03 (4.23): https://download.springsource.com/release/TOOLS/sts4/update/4.17.0.RELEASE/e4.23/ ([zip](https://download.springsource.com/release/TOOLS/sts4/update/4.17.0.RELEASE/e4.23/sts4-4.17.0.RELEASE-e4.23.0-updatesite.zip))
-
-## Previous releases of Spring Tools:
 
 ### Spring Tools 4.16.1 ([Changelog](https://github.com/spring-projects/sts4/wiki/Changelog#2022-10-26-4161-release-incl-language-servers-version-1400))
 
