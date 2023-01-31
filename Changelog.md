@@ -1,4 +1,4 @@
-## 2023-01-31 (4.17.2 RELEASE, incl. language servers version 1.44.0)
+## 2023-02-01 (4.17.2 RELEASE, incl. language servers version 1.44.0)
 
 #### updates to the Spring Tools 4 for Eclipse distribution
 
