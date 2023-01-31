@@ -1,3 +1,34 @@
+## 2023-01-31 (4.17.2 RELEASE, incl. language servers version 1.44.0)
+
+#### fixes and improvements
+
+* _(Spring Boot)_ fixed: [symbols] do not auto-limit the result of the workspace symbol request ([#915](https://github.com/spring-projects/sts4/issues/915))
+* _(Spring Boot)_ fixed: Unit test MavenProjectParser ([#918](https://github.com/spring-projects/sts4/issues/918))
+* _(Spring Boot)_ fixed: Give user more information about what is "java sources reconciling" ([#920](https://github.com/spring-projects/sts4/issues/920))
+* _(Spring Boot)_ fixed: [Java-17] Enable jdt.ls.commons.test tests to execute in the maven build ([#928](https://github.com/spring-projects/sts4/issues/928))
+* _(Spring Boot)_ fixed: update generated parser for Java properties with latest ANTLR runtime version ([#946](https://github.com/spring-projects/sts4/issues/946))
+* _(Spring Boot)_ fixed: Bad Escape exception showing up in log ([#950](https://github.com/spring-projects/sts4/issues/950))
+* _(Spring Boot)_ fixed: various exceptions while reconciling ([#951](https://github.com/spring-projects/sts4/issues/951))
+* _(Spring Boot)_ fixed: NPE from OpenRewrite Java Parser - Cannot read field "info" because "env" is null ([#952](https://github.com/spring-projects/sts4/issues/952))
+* _(Spring Boot)_ fixed: Unknown property error shown in application.yml when using java records ([#955](https://github.com/spring-projects/sts4/issues/955))
+* _(Spring Boot)_ fixed: [upgrading] running upgrade recipe for Spring Boot 3 causes exception ([#958](https://github.com/spring-projects/sts4/issues/958))
+* _(VSCode)_ fixed: Is it feasible to drop the activation event onLanguage:xml? ([#926](https://github.com/spring-projects/sts4/issues/926))
+* _(VSCode)_ fixed: Error: command 'sts.vscode-spring-boot.enableClasspathListening' not found ([#939](https://github.com/spring-projects/sts4/issues/939))
+* _(Eclipse)_ fixed: "Not properly disposed SWT resource" was caused Spring Starter Project ([#797](https://github.com/spring-projects/sts4/issues/797))
+* _(Eclipse)_ fixed: BadLocationException shows up in error log view ([#937](https://github.com/spring-projects/sts4/issues/937))
+* _(Eclipse)_ fixed: set focus on name field in starters wizard ([#943](https://github.com/spring-projects/sts4/issues/943))
+* _(Eclipse)_ fixed: Could not resolve module: org.springframework.tooling.ls.eclipse.gotosymbol ([#962](https://github.com/spring-projects/sts4/issues/962))
+* _(Concourse)_ fixed: Add instance_vars to Concourse schema ([#942](https://github.com/spring-projects/sts4/issues/942))
+* _(Concourse)_ fixed: Add var_sources to Concourse schema ([#944](https://github.com/spring-projects/sts4/issues/944))
+
+#### known issues
+
+
+
+* _(Spring Boot)_: The newly introduced additional reconciling for Java source files which is used to show up additional validations and quick fixes can cause increased memory and CPU consumption. In case you stumble upon issues in this area, feel free to disable the reconciling via `Preferences -> Extensions -> Spring Boot Tools -> Open Rewrite` (in VSCode) or `Preferences -> Language Servers -> Spring Language Servers -> Spring Boot Language Server -> Open Rewrite` (in Eclipse).
+
+* _(Eclipse)_: Due to a bug in the Maven Integration for Eclipse, you might some across the problem that resource files are no longer copied into the target directories ([#929](https://github.com/spring-projects/sts4/issues/929)). Unfortunately there is no release of the Maven Integration for Eclipse available yet that contains a fix for the issue. You can workaround this my manually triggering a `Maven -> package` build from within Eclipse or by installing the latest snapshot of the Maven Integration for Eclipse (as described in the issue).
+
 ## 2023-01-03 (4.17.1 RELEASE, incl. language servers version 1.43.0)
 
 #### fixes and improvements
