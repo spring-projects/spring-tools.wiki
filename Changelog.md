@@ -1,5 +1,9 @@
 ## 2023-01-31 (4.17.2 RELEASE, incl. language servers version 1.44.0)
 
+#### updates to the Spring Tools 4 for Eclipse distribution
+
+* early-access builds for upcoming Eclipse 2023-03 release available via update site
+
 #### fixes and improvements
 
 * _(Spring Boot)_ fixed: [symbols] do not auto-limit the result of the workspace symbol request ([#915](https://github.com/spring-projects/sts4/issues/915))
@@ -22,8 +26,6 @@
 * _(Concourse)_ fixed: Add var_sources to Concourse schema ([#944](https://github.com/spring-projects/sts4/issues/944))
 
 #### known issues
-
-
 
 * _(Spring Boot)_: The newly introduced additional reconciling for Java source files which is used to show up additional validations and quick fixes can cause increased memory and CPU consumption. In case you stumble upon issues in this area, feel free to disable the reconciling via `Preferences -> Extensions -> Spring Boot Tools -> Open Rewrite` (in VSCode) or `Preferences -> Language Servers -> Spring Language Servers -> Spring Boot Language Server -> Open Rewrite` (in Eclipse).
 
