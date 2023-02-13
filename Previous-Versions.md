@@ -16,7 +16,6 @@
   * p2 repo for Eclipse 2023-03 (4.27): https://download.springsource.com/release/TOOLS/sts4/update/4.17.2.RELEASE/e4.27/ ([zip](https://download.springsource.com/release/TOOLS/sts4/update/4.17.2.RELEASE/e4.27/sts4-4.17.2.RELEASE-e4.27.0-updatesite.zip))
   * p2 repo for Eclipse 2022-12 (4.26): https://download.springsource.com/release/TOOLS/sts4/update/4.17.2.RELEASE/e4.26/ ([zip](https://download.springsource.com/release/TOOLS/sts4/update/4.17.2.RELEASE/e4.26/sts4-4.17.1.RELEASE-e4.26.0-updatesite.zip))
   * p2 repo for Eclipse 2022-09 (4.25): https://download.springsource.com/release/TOOLS/sts4/update/4.17.2.RELEASE/e4.25/ ([zip](https://download.springsource.com/release/TOOLS/sts4/update/4.17.2.RELEASE/e4.25/sts4-4.17.1.RELEASE-e4.25.0-updatesite.zip))
-  * p2 repo for Eclipse 2022-06 (4.24): https://download.springsource.com/release/TOOLS/sts4/update/4.17.2.RELEASE/e4.24/ ([zip](https://download.springsource.com/release/TOOLS/sts4/update/4.17.2.RELEASE/e4.24/sts4-4.17.1.RELEASE-e4.24.0-updatesite.zip))
 
 ## Previous releases of Spring Tools:
 
