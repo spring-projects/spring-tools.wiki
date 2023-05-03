@@ -1,5 +1,9 @@
 ## 2023-05-05 (4.18.1 RELEASE, incl. language servers version 1.46.0)
 
+#### updates to the Spring Tools 4 for Eclipse distribution
+
+* early-access builds available for early Eclipse 2023-06 milestones (via the Eclipse Marketplace or the corresponding update site)
+
 #### fixes and improvements
 
 * _(Spring Boot)_ fixed: [vscode-spring-boot] Support navigating to a Spring property file when inspecting on @Value annotations ([#761](https://github.com/spring-projects/sts4/issues/761))
