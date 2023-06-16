@@ -18,6 +18,7 @@
 
 * _(Spring Boot)_: Even vastly improved over the previous releases, the newly introduced additional reconciling for Java source files which is used to show up additional validations and quick fixes can still cause increased memory and CPU consumption. In case you stumble upon issues in this area, feel free to disable the reconciling via `Preferences -> Extensions -> Spring Boot Tools -> Open Rewrite` (in VSCode) or `Preferences -> Language Servers -> Spring Language Servers -> Spring Boot Language Server -> Open Rewrite` (in Eclipse).
 
+* _(Eclipse)_: It still seems to happen sometimes that resource files like the `application.properties` do not get copied correctly into the target folders after changing those files, sometimes those resource files disappear from the target folder entirely. We are investigating the problem and will provide updates and workaround on issue #929 
 ## 2023-05-05 (4.18.1 RELEASE, incl. language servers version 1.46.0)
 
 #### updates to the Spring Tools 4 for Eclipse distribution
