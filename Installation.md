@@ -67,48 +67,21 @@ Install from the Visual Studio Marketplace:
 More detailed instructions on installing extension from Visual Studio Marketplace can be found [here](https://code.visualstudio.com/docs/editor/extension-gallery)
 
 ## Theia
-Theia IDE is not a "box" product that can be just downloaded. It is usually deployed either in a Cloud and served over the web or locally on the desktop as Electron application. For more information about Theia see https://www.theia-ide.org/
 
-Theia now supports installing and [using VS Code extensions in Theia](https://eclipsesource.com/blogs/2019/10/31/using-vs-code-extensions-in-eclipse-theia-and-che/)
-and we no longer build or support the STS Theia extensions that we produced upto STS version 4.4. 
+Download and install [Theia](https://theia-ide.org/docs/) for desktop:
 
-Fear not, however, we are still supporting Theia via our VScode extensions, which have been tested and work
-fine within Theia.
+* [Theia Blueprint](https://theia-ide.org/docs/blueprint_download)
 
-If Theia IDE is deployed and running somewhere then STS extensions can be installed into Theia with the [Extension Manager](https://www.youtube.com/watch?time_continue=37&v=1SwQbOL4gdQ). You can use the Extension Manager to install the STS 4 vscode extensions which you can get from our [[VSCode Extensions Downloads]] page.
+Install from the **Extensions** view:
+* [Spring Boot Extension Pack](https://marketplace.visualstudio.com/items?itemName=vmware.vscode-boot-dev-pack) (Automatically installs RedHat Java extension)
+
+More detailed instructions on installing extension from Visual Studio Marketplace can be found [here](https://theia-ide.org/docs/user_install_vscode_extensions/)
+
+Theia IDE can be deployed in a Cloud environment and served over the web. (See [Instructions for Deployment in the Cloud](https://theia-cloud.io/)) If Theia IDE is deployed and running somewhere then STS extensions can be installed into Theia with the [Extension Manager](https://www.youtube.com/watch?time_continue=37&v=1SwQbOL4gdQ). You can use the Extension Manager to install the STS 4 vscode extensions which you can get from our [[VSCode Extensions Downloads]] page.
 Note that in order for this to work your Theia instance must have both the:
  
  - the Extension Manager (package `@theia/plugin-ext`) *and* the 
  - VSCode extension compatibility support (package `@theia/plugin-ext-vscode`) included.
-
-If you don't have a Theia IDE with these two packages already running, then you essentially have to build and
-run your own instance. In this case you can set it up so that STS 4 vscode extensions are automatically pre-installed at build-time.
-
-To understand how to do this, you can refer to how we build our own Theia test instance
-into a Docker image [here](https://github.com/spring-projects/sts4/tree/master/concourse/theia-docker-image). 
-
-If you want, you can also use the same Dockerfile and customise it to your own needs:
-
-- clone the [STS 4 repo](https://github.com/spring-projects/sts4) and navigate to the [`concourse/theia-docker-image`](https://github.com/spring-projects/sts4/tree/master/concourse/theia-docker-image) folder.
-- download the STS4 vscode extension `.vsix` files you want and place them into the `plugins` folder.
-
-Now you are ready to build the docker image:
-
-```
-$ docker build -t my-theia-sts4 .
-...
-Successfully built fedf2ac8a962
-Successfully tagged my-theia-sts4:latest
-```
-
-You can run this image as follows:
-
-```
-docker run -it --init  -p 3000:3000 -p 8080:8080 -v "$(pwd):/home/project:cached" my-theia-sts4
-```
-
-This will start Theia in a docker container and 'mount' your current directory as volume at `/home/project` in the
-container. You can then open it at http://localhost:3000.
 
 ## Atom _(deprecated since Spring Tools 4.3.0 release)_
 
