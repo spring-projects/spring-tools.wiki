@@ -1,3 +1,30 @@
+## 2023-06-14 (4.19.1 RELEASE, incl. language servers version 1.48.0)
+
+#### updates to the Spring Tools 4 for Eclipse distribution
+
+* early-access builds available for early Eclipse 2023-09 milestones (via the Eclipse Marketplace or the corresponding update site)
+
+#### fixes and improvements
+
+* _(Spring Boot)_ fixed: Evaluate Spring Modulith actuators ([#953](https://github.com/spring-projects/sts4/issues/953))
+* _(Spring Boot)_ fixed: No classpath update after source is saved ([#987](https://github.com/spring-projects/sts4/issues/987))
+* _(Spring Boot)_ fixed: duplicates of symbols showing up ([#10056](https://github.com/spring-projects/sts4/issues/1056))
+* _(Spring Boot)_ fixed: WebSecurityConfigurerAdapter quick fix not showing ([#1062](https://github.com/spring-projects/sts4/issues/1062))
+* _(Spring Boot)_ fixed: Let show optional: prefix for spring.sql.init.schema-locations and spring.sql.init.data-locations ([#1067](https://github.com/spring-projects/sts4/issues/1067))
+* _(Spring Boot)_ fixed: index cache not working after project update ([#1079](https://github.com/spring-projects/sts4/issues/1079))
+* _(VSCode)_ fixed: Spring Boot Tools vscode extension error popup: Request textDocument/definition failed ([#1076](https://github.com/spring-projects/sts4/issues/1076))
+* _(Eclipse)_ fixed: class loading exception: SpringModelLanguageServer cannot be found ([#1060](https://github.com/spring-projects/sts4/issues/1060))
+* _(Eclipse)_ fixed: add public PGP key to installation as trusted key ([#1088](https://github.com/spring-projects/sts4/issues/1088))
+* _(Eclipse)_ fixed: Contribute pgp trusted key for spring ([#1089](https://github.com/spring-projects/sts4/issues/1089))
+* _(Documentation)_ fixed: Use Theia Blueprint in the documentation? ([#1073](https://github.com/spring-projects/sts4/issues/1073))
+* _(build infrastructure)_ fixed: [GHA Build] Factor out osx distro sign, dmg, notarize upload and linux distro upload out of maven build ([#1074](https://github.com/spring-projects/sts4/issues/1074))
+
+#### known issues
+
+* _(Spring Boot)_: the newly introduced additional reconciling for Java source files which is used to show up additional validations and quick fixes can still cause increased memory and CPU consumption. In case you stumble upon issues in this area, please disable the reconciling via `Preferences -> Extensions -> Spring Boot Tools -> Open Rewrite` (in VSCode) or `Preferences -> Spring -> Open Rewrite` (in Eclipse). A fix for this that significantly reduces CPU and memory consumption here is being worked on and is scheduled for the upcoming `4.20.0` release.
+
+* _(Eclipse)_: It still seems to happen sometimes that resource files like the `application.properties` do not get copied correctly into the target folders after changing those files, sometimes those resource files disappear from the target folder entirely. We are investigating the problem and will provide updates and workaround on issue [#929](https://github.com/spring-projects/sts4/issues/929).
+
 ## 2023-06-14 (4.19.0 RELEASE, incl. language servers version 1.47.0)
 
 #### updates to the Spring Tools 4 for Eclipse distribution
@@ -16,9 +43,10 @@
 
 #### known issues
 
-* _(Spring Boot)_: Even vastly improved over the previous releases, the newly introduced additional reconciling for Java source files which is used to show up additional validations and quick fixes can still cause increased memory and CPU consumption. In case you stumble upon issues in this area, feel free to disable the reconciling via `Preferences -> Extensions -> Spring Boot Tools -> Open Rewrite` (in VSCode) or `Preferences -> Language Servers -> Spring Language Servers -> Spring Boot Language Server -> Open Rewrite` (in Eclipse).
+* _(Spring Boot)_: Even vastly improved over the previous releases, the newly introduced additional reconciling for Java source files which is used to show up additional validations and quick fixes can still cause increased memory and CPU consumption. In case you stumble upon issues in this area, feel free to disable the reconciling via `Preferences -> Extensions -> Spring Boot Tools -> Open Rewrite` (in VSCode) or `Preferences -> Spring -> Open Rewrite` (in Eclipse).
 
-* _(Eclipse)_: It still seems to happen sometimes that resource files like the `application.properties` do not get copied correctly into the target folders after changing those files, sometimes those resource files disappear from the target folder entirely. We are investigating the problem and will provide updates and workaround on issue #929 
+* _(Eclipse)_: It still seems to happen sometimes that resource files like the `application.properties` do not get copied correctly into the target folders after changing those files, sometimes those resource files disappear from the target folder entirely. We are investigating the problem and will provide updates and workaround on issue [#929](https://github.com/spring-projects/sts4/issues/929).
+
 ## 2023-05-05 (4.18.1 RELEASE, incl. language servers version 1.46.0)
 
 #### updates to the Spring Tools 4 for Eclipse distribution
