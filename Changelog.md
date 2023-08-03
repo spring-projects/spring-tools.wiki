@@ -12,6 +12,7 @@
 * _(Spring Boot)_ fixed: WebSecurityConfigurerAdapter quick fix not showing ([#1062](https://github.com/spring-projects/sts4/issues/1062))
 * _(Spring Boot)_ fixed: Let show optional: prefix for spring.sql.init.schema-locations and spring.sql.init.data-locations ([#1067](https://github.com/spring-projects/sts4/issues/1067))
 * _(Spring Boot)_ fixed: index cache not working after project update ([#1079](https://github.com/spring-projects/sts4/issues/1079))
+* _(Spring Boot)_ fixed: Spring Boot language server interfering with Eclipse Gradle Buildship automatic project synchronization ([#1087](https://github.com/spring-projects/sts4/issues/1087))
 * _(VSCode)_ fixed: Spring Boot Tools vscode extension error popup: Request textDocument/definition failed ([#1076](https://github.com/spring-projects/sts4/issues/1076))
 * _(Eclipse)_ fixed: class loading exception: SpringModelLanguageServer cannot be found ([#1060](https://github.com/spring-projects/sts4/issues/1060))
 * _(Eclipse)_ fixed: add public PGP key to installation as trusted key ([#1088](https://github.com/spring-projects/sts4/issues/1088))
