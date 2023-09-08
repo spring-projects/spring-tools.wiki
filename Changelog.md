@@ -23,6 +23,10 @@
 * _(Eclipse)_ fixed: Menu Item for "Run Configurations" should be "Spring Boot DevTools Client" ([#1096](https://github.com/spring-projects/sts4/issues/1096))
 * _(VSCode)_ fixed: Change the scope of `spring-boot.ls.java.home` to `machine-overridable` ([#1094](https://github.com/spring-projects/sts4/issues/1094))
 
+#### known issues
+
+* _(Eclipse)_: It still seems to happen sometimes that resource files like the `application.properties` do not get copied correctly into the target folders after changing those files, sometimes those resource files disappear from the target folder entirely. We are investigating the problem and will provide updates and workaround on issue [#929](https://github.com/spring-projects/sts4/issues/929) or M2E issue [#1511](https://github.com/eclipse-m2e/m2e-core/issues/1511).
+
 ## 2023-06-14 (4.19.1 RELEASE, incl. language servers version 1.48.0)
 
 #### updates to the Spring Tools 4 for Eclipse distribution
