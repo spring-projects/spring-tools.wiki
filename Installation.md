@@ -11,6 +11,10 @@ Install from the Visual Studio Marketplace:
 
 More detailed instructions on installing extension from Visual Studio Marketplace can be found [here](https://code.visualstudio.com/docs/editor/extension-gallery)
 
+### Snapshots builds
+
+We provide daily snapshot builds as pre-releases in Visual Studio Code. The extension page in Visual Studio Code allows you to switch your installation to those snapshot pre-release builds instead of the latest release (e.g. in case you would like to try latest fixes and improvements before they get published as part of a release).
+
 ## Spring Tool Suite 4 (the Eclipse-based distribution)
 
 ### Spring Tools 4 ready-to-use distribution package
@@ -55,6 +59,16 @@ In addition, there are specific p2 repositories for specific versions of Eclipse
   * Eclipse 4.27: https://download.springsource.com/release/TOOLS/sts4/update/e4.27/
 
 These p2 repository URLs always point at the latest Spring Tools release for the related Eclipse version.
+
+### Snapshot builds
+
+We provide up-to-date snapshot builds of the Spring Tools 4 for Eclipse via:
+
+https://dist.springsource.com/snapshot/STS4/nightly-distributions.html
+
+There, you can find the latest snapshot builds as full distribution builds for the various Eclipse base versions as well as p2 update site URLs for those snapshot builds.
+
+Here, you can also find early access builds of the Spring Tools 4 for Eclipse for the next upcoming Eclipse versions.
 
 ## Theia
 
