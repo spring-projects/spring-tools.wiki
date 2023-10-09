@@ -1,4 +1,4 @@
-* [Installation (latest Release)](https://github.com/spring-projects/sts4/wiki/Installation)
+* [Installation (latest release + snapshots)](https://github.com/spring-projects/sts4/wiki/Installation)
   - [Previous Releases Eclipse](Previous-Versions)
   - [Current VSCode Releases](Current-VSCode-Releases)
   - [Previous VSCode Releases](VSCode-Extensions-Downloads)
