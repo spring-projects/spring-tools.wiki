@@ -4,6 +4,7 @@
 
 * _(Spring Boot)_ Completions for Spring Properties show up 10 times faster initially (as fast as on the consecutive invocations)
 * _(Spring Boot)_ Various performance optimizations around symbols scanning and Java reconciling
+* _(Eclipse)_ Early access builds available for upcoming Eclipse 2023-12 release
 
 #### all fixes and improvements in detail
 
