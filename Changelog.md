@@ -4,7 +4,10 @@
 
 * _(Spring Boot)_ **Log Levels** viewing and editing is available in VSCode for live running Boot apps if enabled on the the app via Spring Boot Actuators
 * _(Spring Boot)_ Ability to show "Refactor Preview" in VSCode before applying the changes from OpenRewrite recipes
-* _(Spring Boot)_ New content assist proposals available for creating Spring XML config files
+
+#### updates to the Spring Tools 4 for Eclipse distribution
+
+* early access builds available for Eclipse 2024-03 milestone builds
 
 #### all fixes and improvements in detail
 
