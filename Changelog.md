@@ -27,6 +27,10 @@
 - _(Concourse)_ [Concourse] `set\_pipeline` step considers `team` attribute invalid [#1174](https://github.com/spring-projects/sts4/issues/1174)
 - _(All)_ update copyright and branding [#1157](https://github.com/spring-projects/sts4/issues/1157)
 
+#### known issues
+
+- _(Eclipse)_: It still seems to happen sometimes that resource files like the `application.properties` do not get copied correctly into the target folders after changing those files, sometimes those resource files disappear from the target folder entirely. We are investigating the problem and will provide updates and workaround on issue [#929](https://github.com/spring-projects/sts4/issues/929) or M2E issue [#1511](https://github.com/eclipse-m2e/m2e-core/issues/1511).
+
 ## 2023-12-06 (4.21.0 RELEASE, incl. language servers version 1.51.0)
 
 #### important highlights
