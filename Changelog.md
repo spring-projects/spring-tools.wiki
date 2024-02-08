@@ -1,4 +1,4 @@
-## 2024-02-07 (4.21.1 RELEASE, incl. language servers version 1.52.0)
+## 2024-02-08 (4.21.1 RELEASE, incl. language servers version 1.52.0)
 
 #### important highlights
 
