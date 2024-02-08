@@ -54,9 +54,9 @@ There are some additional features provided as part of the update site that you 
 
 In addition, there are specific p2 repositories for specific versions of Eclipse, in case you don't use the latest Eclipse release:
 
+  * Eclipse 4.31: https://cdn.spring.io/spring-tools/release/TOOLS/sts4/update/e4.31/
   * Eclipse 4.30: https://cdn.spring.io/spring-tools/release/TOOLS/sts4/update/e4.30/
   * Eclipse 4.29: https://cdn.spring.io/spring-tools/release/TOOLS/sts4/update/e4.29/
-  * Eclipse 4.28: https://cdn.spring.io/spring-tools/release/TOOLS/sts4/update/e4.28/
 
 These p2 repository URLs always point at the latest Spring Tools release for the related Eclipse version.
 
