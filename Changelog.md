@@ -21,7 +21,7 @@
 - _(Spring Boot)_ The IDE compiler have a lot of wrong problem report, maven build is okay [#1159](https://github.com/spring-projects/sts4/issues/1159)
 - _(Spring Boot)_ VS Code extension fails Spring Boot update [#1142](https://github.com/spring-projects/sts4/issues/1142)
 - _(Spring Boot)_ Add Trusted Authoritites for STS [#1092](https://github.com/spring-projects/sts4/issues/1092)
-- _(Eclipse)_ Duplicate "Source" menu on Eclipse [#1111](https://github.com/spring-projects/sts4/issues/1111)https://github.com/spring-projects/sts4/issues/1111
+- _(Eclipse)_ Duplicate "Source" menu on Eclipse [#1111](https://github.com/spring-projects/sts4/issues/1111)
 - _(Spring Boot - Eclipse)_ quick fix to remove public modifier from @Bean method causes exception [#1184](https://github.com/spring-projects/sts4/issues/1184)
 - _(Spring Boot - Eclipse)_ quick fix to convert @Autowired field into constructor param doesn't work [#1183](https://github.com/spring-projects/sts4/issues/1183)
 - _(Concourse)_ [Concourse] `set\_pipeline` step considers `team` attribute invalid [#1174](https://github.com/spring-projects/sts4/issues/1174)
