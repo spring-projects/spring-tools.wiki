@@ -1,5 +1,24 @@
 ## Latest releases of Spring Tools:
 
+### Spring Tools 4.21.1 ([Changelog](https://github.com/spring-projects/sts4/releases/tag/4.21.1.RELEASE))
+
+#### full distribution on Eclipse 2023-12 (4.30)
+
+  * https://cdn.spring.io/spring-tools/release/STS4/4.21.1.RELEASE/dist/e4.30/spring-tool-suite-4-4.21.1.RELEASE-e4.30.0-win32.win32.x86_64.self-extracting.jar
+  * https://cdn.spring.io/spring-tools/release/STS4/4.21.1.RELEASE/dist/e4.30/spring-tool-suite-4-4.21.1.RELEASE-e4.30.0-win32.win32.x86_64.zip
+  * https://cdn.spring.io/spring-tools/release/STS4/4.21.1.RELEASE/dist/e4.30/spring-tool-suite-4-4.21.1.RELEASE-e4.30.0-macosx.cocoa.x86_64.dmg
+  * https://cdn.spring.io/spring-tools/release/STS4/4.21.1.RELEASE/dist/e4.30/spring-tool-suite-4-4.21.1.RELEASE-e4.30.0-macosx.cocoa.aarch64.dmg
+  * https://cdn.spring.io/spring-tools/release/STS4/4.21.1.RELEASE/dist/e4.30/spring-tool-suite-4-4.21.1.RELEASE-e4.30.0-linux.gtk.x86_64.tar.gz
+  * https://cdn.spring.io/spring-tools/release/STS4/4.21.1.RELEASE/dist/e4.30/spring-tool-suite-4-4.21.1.RELEASE-e4.30.0-linux.gtk.aarch64.tar.gz
+
+#### p2 repositories
+
+  * p2 repo for Eclipse 2024-03 (4.31): https://cdn.spring.io/spring-tools/release/TOOLS/sts4/update/4.21.1.RELEASE/e4.31/ ([zip](https://cdn.spring.io/spring-tools/release/TOOLS/sts4/update/4.21.1.RELEASE/e4.31/sts4-4.21.1.RELEASE-e4.31.0-updatesite.zip))
+  * p2 repo for Eclipse 2023-12 (4.30): https://cdn.spring.io/spring-tools/release/TOOLS/sts4/update/4.21.1.RELEASE/e4.30/ ([zip](https://cdn.spring.io/spring-tools/release/TOOLS/sts4/update/4.21.1.RELEASE/e4.30/sts4-4.21.1.RELEASE-e4.30.0-updatesite.zip))
+  * p2 repo for Eclipse 2023-09 (4.29): https://cdn.spring.io/spring-tools/release/TOOLS/sts4/update/4.21.1.RELEASE/e4.29/ ([zip](https://cdn.spring.io/spring-tools/release/TOOLS/sts4/update/4.21.1.RELEASE/e4.29/sts4-4.21.1.RELEASE-e4.29.0-updatesite.zip))
+
+## Previous releases of Spring Tools:
+
 ### Spring Tools 4.21.0 ([Changelog](https://github.com/spring-projects/sts4/releases/tag/4.21.0.RELEASE))
 
 #### full distribution on Eclipse 2023-12 (4.30)
@@ -16,8 +35,6 @@
   * p2 repo for Eclipse 2023-12 (4.30): https://cdn.spring.io/spring-tools/release/TOOLS/sts4/update/4.21.0.RELEASE/e4.30/ ([zip](https://cdn.spring.io/spring-tools/release/TOOLS/sts4/update/4.21.0.RELEASE/e4.30/sts4-4.21.0.RELEASE-e4.30.0-updatesite.zip))
   * p2 repo for Eclipse 2023-09 (4.29): https://cdn.spring.io/spring-tools/release/TOOLS/sts4/update/4.21.0.RELEASE/e4.29/ ([zip](https://cdn.spring.io/spring-tools/release/TOOLS/sts4/update/4.21.0.RELEASE/e4.29/sts4-4.21.0.RELEASE-e4.29.0-updatesite.zip))
   * p2 repo for Eclipse 2023-06 (4.28): https://cdn.spring.io/spring-tools/release/TOOLS/sts4/update/4.21.0.RELEASE/e4.28/ ([zip](https://cdn.spring.io/spring-tools/release/TOOLS/sts4/update/4.21.0.RELEASE/e4.28/sts4-4.21.0.RELEASE-e4.28.0-updatesite.zip))
-
-## Previous releases of Spring Tools:
 
 ### Spring Tools 4.20.1 ([Changelog](https://github.com/spring-projects/sts4/releases/tag/4.20.1.RELEASE))
 
