@@ -411,7 +411,7 @@
   * https://cdn.spring.io/spring-tools/release/STS4/4.11.0.RELEASE/dist/e4.20/spring-tool-suite-4-4.11.0.RELEASE-e4.20.0-macosx.cocoa.x86_64.dmg
   * https://cdn.spring.io/spring-tools/release/STS4/4.11.0.RELEASE/dist/e4.20/spring-tool-suite-4-4.11.0.RELEASE-e4.20.0-linux.gtk.x86_64.tar.gz
 
-_Note: the Spring Tools 4.11.0.RELEASE builds for macOS M1 contained the wrong build and therefore isn't available anymore. If you are looking for the early access builds of Spring Tools 4 for Eclipse for Apple Silicon, please download the latest nightly build from here: http://dist.springsource.com/snapshot/STS4/nightly-distributions.html_
+_Note: the Spring Tools 4.11.0.RELEASE builds for macOS M1 contained the wrong build and therefore isn't available anymore. If you are looking for the early access builds of Spring Tools 4 for Eclipse for Apple Silicon, please download the latest nightly build from here: http://cdn.spring.io/spring-tools/snapshot/STS4/nightly-distributions.html_
 
 #### p2 repositories
 

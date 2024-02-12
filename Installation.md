@@ -64,7 +64,7 @@ These p2 repository URLs always point at the latest Spring Tools release for the
 
 We provide up-to-date snapshot builds of the Spring Tools 4 for Eclipse via:
 
-https://dist.springsource.com/snapshot/STS4/nightly-distributions.html
+https://cdn.spring.io/spring-tools/snapshot/STS4/nightly-distributions.html
 
 There, you can find the latest snapshot builds as full distribution builds for the various Eclipse base versions as well as p2 update site URLs for those snapshot builds.
 
