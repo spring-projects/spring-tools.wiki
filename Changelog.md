@@ -1,3 +1,28 @@
+## 2024-03-13 (4.22.0 RELEASE, incl. language servers version 1.53.0)
+
+#### important highlights
+
+* _(Spring Boot)_ **Add Spring Boot Starters...** InlayHint in Spring Boot projects `pom.xml` next to `<dependencies>` tag (VSCode only at the moment)
+
+#### updates to the Spring Tools 4 for Eclipse distribution
+
+* updated to Eclipse 2024-03 release ([new and noteworthy](https://eclipseide.org/release/noteworthy/))
+
+#### all fixes and improvements in detail
+
+* _(Spring Boot)_ `Add Starters` CodeLens/InlayHint in the Spring Boot's project pom [#1194](https://github.com/spring-projects/sts4/issues/1194)
+* _(Spring Boot)_ adjustments to version validations [#1199](https://github.com/spring-projects/sts4/issues/1199)
+* _(Spring Boot)_ TestJars support [#1197](https://github.com/spring-projects/sts4/issues/1197)
+* _(Spring Boot)_ Bind update of Spring Modulith metadata to a full project build [#1172](https://github.com/spring-projects/sts4/issues/1172)
+* _(Spring Boot)_ exception thrown under the hood when file URL protocol is unknown [#1192](https://github.com/spring-projects/sts4/issues/1192)
+* _(Spring Boot)_ issue starting multiple projects simultaneously in the Boot Dashboard [#1191](https://github.com/spring-projects/sts4/issues/1191)
+* _(Spring Boot)_ Fix JavaModelException with non-Java projects [#1188](https://github.com/spring-projects/sts4/pull/1188)
+* _(Spring Boot)_ throws exception when closing editors [#1179](https://github.com/spring-projects/sts4/issues/1179)
+* _(Eclipse)_ Spring Tool Suite 17 with maven no longer copies application.properties file to the target folder [#929](https://github.com/spring-projects/sts4/issues/929)
+* _(Eclipse)_ 4.21.1 release doesn't embed JDK anymore [#1187](https://github.com/spring-projects/sts4/issues/1187)
+* _(Eclipse)_ builds on early Eclipse 2024-03 builds don't compile anymore [#1189](https://github.com/spring-projects/sts4/issues/1189)
+* _(Eclipse)_ add starters wizard throws `IllegalArgumentException` on Eclipse 2024-03 M2 [#1185](https://github.com/spring-projects/sts4/issues/1185)
+
 ## 2024-02-08 (4.21.1 RELEASE, incl. language servers version 1.52.0)
 
 #### important highlights
