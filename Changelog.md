@@ -15,7 +15,6 @@
 * _(Spring Boot)_ TestJars support [#1197](https://github.com/spring-projects/sts4/issues/1197)
 * _(Spring Boot)_ Bind update of Spring Modulith metadata to a full project build [#1172](https://github.com/spring-projects/sts4/issues/1172)
 * _(Spring Boot)_ exception thrown under the hood when file URL protocol is unknown [#1192](https://github.com/spring-projects/sts4/issues/1192)
-* _(Spring Boot)_ issue starting multiple projects simultaneously in the Boot Dashboard [#1191](https://github.com/spring-projects/sts4/issues/1191)
 * _(Spring Boot)_ Fix JavaModelException with non-Java projects [#1188](https://github.com/spring-projects/sts4/pull/1188)
 * _(Spring Boot)_ throws exception when closing editors [#1179](https://github.com/spring-projects/sts4/issues/1179)
 * _(Eclipse)_ Spring Tool Suite 17 with maven no longer copies application.properties file to the target folder [#929](https://github.com/spring-projects/sts4/issues/929)
