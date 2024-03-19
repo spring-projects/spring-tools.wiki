@@ -22,6 +22,11 @@
 * _(Eclipse)_ builds on early Eclipse 2024-03 builds don't compile anymore [#1189](https://github.com/spring-projects/sts4/issues/1189)
 * _(Eclipse)_ add starters wizard throws `IllegalArgumentException` on Eclipse 2024-03 M2 [#1185](https://github.com/spring-projects/sts4/issues/1185)
 
+#### known issues
+
+* _(Eclipse)_ Lombok `1.18.30` isn't compatible yet with the latest Eclipse `2024-03` release, which is the foundation of this Spring Tools for Eclipse release `4.22.0`. You can install the latest Lombok Edge release `1.18.31` to get it back working. [#1208](https://github.com/spring-projects/sts4/issues/1208)
+* _(Eclipse)_ In case you use Spring Tools 4.22.0 for Eclipse 4.22.0 on macOS, you might have noticed the increased spacing in e.g. the package explorer. If you prefer the old behavior, here is a way to bring that back: https://github.com/eclipse-platform/eclipse.platform.ui/issues/1674#issuecomment-2001986963
+
 ## 2024-02-08 (4.21.1 RELEASE, incl. language servers version 1.52.0)
 
 #### important highlights
