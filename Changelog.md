@@ -7,7 +7,7 @@
 * _(Spring Boot)_ New UI in VSCode to show/hide/refresh Live Data for running Spring Boot apps
 * _(Spring Boot)_ .properties `<->` .yml conversions available in Eclipse and VSCode
 * _(Spring Boot)_ Show active profiles for running spring boot applications in Eclipse and VSCode with Boot Dashboard extension
-* _(Spring Boot)_ "Add Starters..." Inlay in POM file available in Eclipse too now
+* _(Eclipse)_ "Add Starters..." Inlay in POM file available in Eclipse too now
 
 #### updates to the Spring Tools 4 for Eclipse distribution
 
@@ -21,7 +21,7 @@
 * _(Spring Boot)_ change the actions to refresh live information to show application right away [#1204](https://github.com/spring-projects/sts4/issues/1204)
 * _(Spring Boot)_ Running Boot processes from IDE client [#1190](https://github.com/spring-projects/sts4/issues/1190)
 * _(Spring Boot)_ Show active profiles in Boot Dash [#1225](https://github.com/spring-projects/sts4/issues/1225)
-* _(Spring Boot - Eclipse)_ "Add Starters..." Inlay in POM file in Eclipse Client [#1200](https://github.com/spring-projects/sts4/issues/1200)
+* _(Eclipse)_ "Add Starters..." Inlay in POM file in Eclipse Client [#1200](https://github.com/spring-projects/sts4/issues/1200)
 * _(Spring Boot)_ show a nice message when trying to change log levels without a connected running app [#1232](https://github.com/spring-projects/sts4/issues/1232)
 * _(Spring Boot)_ request mapping symbol doesn't take superclass mapping path into account [#12[24](https://github.com/spring-projects/sts4/actions/runs/8881415855/job/24383700045#step:5:25)](https://github.com/spring-projects/sts4/issues/1224)
 * _(Spring Boot)_ Remove `org.springframework.ide.vscode.boot.java.livehover.v2.SpringProcessTracker` and its references [#1221](https://github.com/spring-projects/sts4/issues/1221)
@@ -30,13 +30,13 @@
 * _(Spring Boot)_ Refactor Gradle plugin for `StsToolingModel` [#1201](https://github.com/spring-projects/sts4/issues/1201)
 * _(Spring Boot)_ remove logic to handle "magic" client-side indentation [#1154](https://github.com/spring-projects/sts4/issues/1154)
 * _(Spring Boot)_ NPE while updating Spring Boot version [#1241](https://github.com/spring-projects/sts4/issues/1241)
-* _(Spring Boot)_ upgrade of Eclipse based installs broken [#1240](https://github.com/spring-projects/sts4/issues/1240)
+* _(Eclipse)_ upgrade of Eclipse based installs broken [#1240](https://github.com/spring-projects/sts4/issues/1240)
 * _(Spring Boot)_ NPE exception while scanning for symbols [#1239](https://github.com/spring-projects/sts4/issues/1239)
 * _(Spring Boot)_ Activating 'vscode-spring-boot' extension [#1238](https://github.com/spring-projects/sts4/issues/1238)
 * _(Spring Boot)_ CompilationUnitCache: gracefully cleanup the name environment [#1233](https://github.com/spring-projects/sts4/issues/1233)
 * _(Spring Boot)_ renaming of files and packages causes symbols to get out of sync [#1231](https://github.com/spring-projects/sts4/issues/1231)
 * _(Spring Boot)_ java.lang.ClassNotFoundException: org.eclipse.jdt.ls.core.internal.javadoc.JavaElementLinks cannot be found by ... [#1229](https://github.com/spring-projects/sts4/issues/1229)
-* _(Spring Boot)_ SpringToolSuite (x\_86\_64 option) IDE keeps crashing frequently. [#1228](https://github.com/spring-projects/sts4/issues/1228)
+* _(Eclipse)_ SpringToolSuite (x\_86\_64 option) IDE keeps crashing frequently. [#1228](https://github.com/spring-projects/sts4/issues/1228)
 * _(Spring Boot)_ latest snapshot builds have wrong port in live hover request mapping URLs [#12[26](https://github.com/spring-projects/sts4/actions/runs/8881415855/job/24383700045#step:5:27)](https://github.com/spring-projects/sts4/issues/1226)
 * _(Spring Boot)_ JPA Repo Entity ID composite key reports problem [#1220](https://github.com/spring-projects/sts4/issues/1220)
 
