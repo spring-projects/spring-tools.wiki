@@ -5,7 +5,7 @@
 * _(Spring Boot)_ Support JPQL syntax in Java sources and Named Query properties files (Java sources not supported yet in Eclipse)
 * _(Spring Boot)_ Spring Symbol indexing has order of magnitude smaller memory footprint allowing for indexing very large Spring Boot projects
 * _(Spring Boot)_ New UI in VSCode to show/hide/refresh Live Data for running Spring Boot apps
-* _(Spring Boot)_ .properties `<->` .yml convertions available in Eclipse and VSCode
+* _(Spring Boot)_ .properties `<->` .yml conversions available in Eclipse and VSCode
 * _(Spring Boot)_ Show active profiles for running spring boot applications in Eclipse and VSCode with Boot Dashboard extension
 * _(Spring Boot)_ "Add Starters..." Inlay in POM file available in Eclipse too now
 
