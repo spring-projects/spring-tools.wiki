@@ -39,6 +39,7 @@
 * _(Eclipse)_ SpringToolSuite (x\_86\_64 option) IDE keeps crashing frequently. [#1228](https://github.com/spring-projects/sts4/issues/1228)
 * _(Spring Boot)_ latest snapshot builds have wrong port in live hover request mapping URLs [#12[26](https://github.com/spring-projects/sts4/actions/runs/8881415855/job/24383700045#step:5:27)](https://github.com/spring-projects/sts4/issues/1226)
 * _(Spring Boot)_ JPA Repo Entity ID composite key reports problem [#1220](https://github.com/spring-projects/sts4/issues/1220)
+* _(Eclipse)_ upgrade dialog to select recipe appears twice [#1245](https://github.com/spring-projects/sts4/issues/1245)
 
 #### known issues
 
