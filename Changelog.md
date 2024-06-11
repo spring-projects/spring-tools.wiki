@@ -24,10 +24,11 @@
 * _(Spring Boot - Eclipse)_ upgrade with preview in Eclipse throws exception [#1258](https://github.com/spring-projects/sts4/issues/1258)
 * _(Spring Boot - Eclipse)_ Eclipse Run Configuration - Use Temporary Jar becomes secretly unchecked [#1248](https://github.com/spring-projects/sts4/issues/1248)
 * _(Eclipse)_ Eclipse crashes after upgrade of libwebkit2gtk to 2.44.x [#1230](https://github.com/spring-projects/sts4/issues/1230)
+* _(Eclipse)_ The latest release of Eclipse fixed the increased spacing in e.g. the package explorer. No workaround for this needed anymore.
 
 #### known issues
 
-* _(Eclipse)_ In case you use Spring Tools 4.22.1 for Eclipse 4.22.1 on macOS, you might have noticed the increased spacing in e.g. the package explorer. If you prefer the old behavior, here is a way to bring that back: https://github.com/eclipse-platform/eclipse.platform.ui/issues/1674#issuecomment-2001986963
+* _(Eclipse)_ This release of the Spring Tools for Eclipse ships and requires a JDK 21 to run the IDE on and we added the necessary updates sites to make the upgrade experience as seamless as possible. In case you configured the JDK to run the IDE on manually in the `SpringToolSuite4.ini` file, make sure to update this configuration to point to a JDK 21. _Side note: This change doesn't affect your projects or workspace settings at all. You can continue to configure and use whatever JDK you need inside of your workspaces to compile and run your projects on._
 
 ## 2024-05-02 (4.22.1 RELEASE, incl. language servers version 1.54.0)
 
