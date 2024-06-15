@@ -5,10 +5,6 @@
 * _(Spring Boot)_ SQL query syntax validation is off by default. Settings to toggle JPQL, HQL, SQL query validation enablement
 * _(Spring Boot)_ Fixed `StackOverflowException` coming from `AnnotationHierarchies`
 
-#### updates to the Spring Tools 4 for Eclipse distribution
-
-* early access builds available for Eclipse 2024-09 milestone builds
-
 ## all fixes and improvements in detail
 
 * _(Spring Boot)_ Ability to switch on/off Query syntax validation and problem severities for query syntax problems [#1275](https://github.com/spring-projects/sts4/issues/1275)
