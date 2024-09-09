@@ -2,8 +2,8 @@
 
 #### important highlights
 
-* _(Spring Boot)_ Explain SPEL expressions and AOP annotations via CodeLens with Copilot (VSCode only)
-* _(Spring Boot)_ Support language features for `@Named`, `@Resource`, `@Innject` and `@ConditionalOnResource` annotations
+* _(Spring Boot)_ Code lenses added to explain SPEL expressions and AOP annotations with Copilot (VSCode only)
+* _(Spring Boot)_ Symbols, content-assist, and navigation support added for `@Named`, `@Resource`, `@Inject`, and `@ConditionalOnResource`
 * _(Spring Boot)_ Syntax highlighting and validation for CRON expressions inside `@Scheduled` annotation (VSCode only)
 * _(Spring Boot)_ Navigating to definition for some elements of Data Queries embedded into `@Query` annotations
 
