@@ -10,6 +10,7 @@
 #### updates to the Spring Tools 4 for Eclipse distribution
 
 * updated to Eclipse 2024-09 release ([new and noteworthy](https://eclipseide.org/release/noteworthy/))
+* Windows package now ships as a regular ZIP file instead of a self-extracting JAR file
 
 #### all fixes and improvements in detail
 
