@@ -134,7 +134,7 @@
 * _(Spring Boot)_ Show active profiles in Boot Dash [#1225](https://github.com/spring-projects/sts4/issues/1225)
 * _(Eclipse)_ "Add Starters..." Inlay in POM file in Eclipse Client [#1200](https://github.com/spring-projects/sts4/issues/1200)
 * _(Spring Boot)_ show a nice message when trying to change log levels without a connected running app [#1232](https://github.com/spring-projects/sts4/issues/1232)
-* _(Spring Boot)_ request mapping symbol doesn't take superclass mapping path into account [#12[24](https://github.com/spring-projects/sts4/actions/runs/8881415855/job/24383700045#step:5:25)](https://github.com/spring-projects/sts4/issues/1224)
+* _(Spring Boot)_ request mapping symbol doesn't take superclass mapping path into account [#1224](https://github.com/spring-projects/sts4/issues/1224)
 * _(Spring Boot)_ Remove `org.springframework.ide.vscode.boot.java.livehover.v2.SpringProcessTracker` and its references [#1221](https://github.com/spring-projects/sts4/issues/1221)
 * _(Spring Boot)_ Set the vmArg HeapDumpOnOutOfMemoryError to be optional [#1212](https://github.com/spring-projects/sts4/issues/1212)
 * _(Spring Boot)_ provide preference to open code lens URLs in simple browser [#1207](https://github.com/spring-projects/sts4/issues/1207)
