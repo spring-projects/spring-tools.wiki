@@ -2,8 +2,8 @@
 
 #### important highlights
 
-* _(Spring Boot)_ CRON expression description inlay-hint and completion proposals support
-* _(Spring Boot)_ `@ConditionalOnBean` and `@ConditinalOnMissingBean` completion proposals, go to bean definitions support
+* _(Spring Boot)_ CRON expressions have auto completion and a nice description as inlay hints now
+* _(Spring Boot)_ `@ConditionalOnBean` and `@ConditinalOnMissingBean` have auto completion support now for bean names, including support for `go to definition`
 * _(Spring Boot)_ support for `go to definition` for beans and methods in SPEL expressions
 * _(Spring Boot)_ Improvements to completion proposals ordering for application.properties files
 * _(Spring Boot)_ Fixes to PostgreSql validation
