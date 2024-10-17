@@ -4,8 +4,8 @@
 
 * _(Spring Boot)_ CRON expression description inlay-hint and completion proposals support
 * _(Spring Boot)_ `@ConditionalOnBean` and `@ConditinalOnMissingBean` completion proposals, go to bean definitions support
-* _(Spring Boot)_ SPEL expressions bean and method references go to definition in Java support
-* _(Spring Boot)_ Improvements to completion proposals ordering
+* _(Spring Boot)_ support for `go to definition` for beans and methods in SPEL expressions
+* _(Spring Boot)_ Improvements to completion proposals ordering for application.properties files
 * _(Spring Boot)_ Fixes to PostgreSql validation
 
 #### updates to the Spring Tools 4 for Eclipse distribution
