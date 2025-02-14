@@ -2,15 +2,11 @@
 
 #### important highlights
 
-* Eclipse distribution for Windows properly signed
-
-#### updates to the Spring Tools 4 for Eclipse distribution
-
-* early access builds available for Eclipse 2025-03 milestone builds
+- Eclipse distribution for Windows properly signed
 
 #### all fixes and improvements in detail
 
-* _(Eclipse)_  Failed to fetch generation from Spring IO" when opening Spring Boot project [#1474](https://github.com/spring-projects/sts4/issues/1474)
+- _(Eclipse)_  Unknown publisher error when opening sts-4.28.0.RELEASE/SpringToolSuite4.exe [#1472](https://github.com/spring-projects/sts4/issues/1472)
 
 ## 2025-02-05 (4.28.0 RELEASE, incl. language servers version 1.60.0)
 
