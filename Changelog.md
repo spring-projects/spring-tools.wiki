@@ -2,8 +2,8 @@
 
 #### important highlights
 
-* _(Spring Boot)_ Inject Bean completion proposal available in Spring Components
-* _(Spring Boot)_ Experimental Spring Structural view in the Outline (Work in Progress)
+* _(Spring Boot)_ Early access: inject bean completion proposal available in Spring components
+* _(Spring Boot)_ Experimental Spring structural view in the outline (Work in Progress, available in VSCode only)
 
 #### updates to the Spring Tools 4 for Eclipse distribution
 
