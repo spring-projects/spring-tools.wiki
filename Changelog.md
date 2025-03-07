@@ -5,7 +5,7 @@
 * _(Spring Boot)_ Early access: inject bean completion proposal available in Spring components
 * _(Spring Boot)_ Experimental Spring structural view in the outline (Work in Progress, available in VSCode only)
 
-#### updates to the Spring Tools 4 for Eclipse distribution
+#### updates to the Spring Tools for Eclipse distribution
 
 * updated to Eclipse 2025-03 release ([new and noteworthy](https://eclipseide.org/release/noteworthy/))
 
