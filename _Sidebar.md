@@ -1,4 +1,4 @@
-* [Installation (latest release + snapshots)](https://github.com/spring-projects/sts4/wiki/Installation)
+* [Installation (latest release + snapshots)](https://github.com/spring-projects/spring-tools/wiki/Installation)
   - [Previous Releases Eclipse](Previous-Versions)
   - [Current VSCode Releases](Current-VSCode-Releases)
   - [Previous VSCode Releases](VSCode-Extensions-Downloads)
@@ -21,17 +21,17 @@
     - [Working with Cloud Foundry](Working-With-Projects-On-Cloud-Foundry)
   - [Other Editors](Other-Editors)
   - STS3
-    - [STS3 features in STS4](STS3-Features)
-    - [migrate STS3 workspaces to Spring Tools 4](STS3-Migration)
+    - [STS3 features in Spring Tools](STS3-Features)
+    - [migrate STS3 workspaces to Spring Tools](STS3-Migration)
   - [Custom VM args](Custom-VM-Args)
 * [FAQ](FAQ)
-* [Changelog](https://github.com/spring-projects/sts4/wiki/Changelog)
-* [Known Limitations & Issues](https://github.com/spring-projects/sts4/wiki/Known-Limitations-&-Issues)
-* [Report an Issue](https://github.com/spring-projects/sts4/issues)
+* [Changelog](https://github.com/spring-projects/spring-tools/wiki/Changelog)
+* [Known Limitations & Issues](https://github.com/spring-projects/spring-tools/wiki/Known-Limitations-&-Issues)
+* [Report an Issue](https://github.com/spring-projects/spring-tools/issues)
 * Developer Manual
   - [Overview](Developer-Manual-Overview)
   - [Language Server Integration into Clients](Developer-Manual-Integrate-Language-Server-Into-Client)
   - [Communication with JDT LS](Developer-Manual-Communication-with-JDT-LS)
-  - STS4 Language Server Protocol Extensions
+  - Spring Tools Language Server Protocol Extensions
      - [Miscellaneous Messages](Developer-Manual-Misc-Messages)
      - [Java Messages](Developer-Manual-Java-Messages)

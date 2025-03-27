@@ -1,4 +1,4 @@
-Well known from previous generations of the Spring Tool Suite, the Spring Tool Suite 4 also contains the boot dashboard for quickly running, re-starting, tagging, and inspecting Spring Boot projects in your workspace.
+Well known from previous generations of the Spring Tool Suite, the Spring Tools also contains the boot dashboard for quickly running, re-starting, tagging, and inspecting Spring Boot projects in your workspace.
 
 Please note, that this documentation applies to Eclipse only. There is however also a similar (but simplified) [Vscode extension provided by Microsoft](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-spring-boot-dashboard).
 
@@ -109,7 +109,7 @@ Most of the properties for the deployment are specified using the standard
 
 The dialog lets you choose between two modes 'manual' and 'file'. With the manual option you are performing a one-time deployment. The properties are entered into the dialog but not saved anywhere after deployment is performed. With the 'file' option you can pick an existing deployment manifest from your workspace and the deployment parameters will be read from that file. In both cases you can edit the parameters in the dialog prior to pressing the OK button to proceed with the deployment. 
 
-At the bottom of the dialog is a option to 'Enable JMX Ssh Tunnel'. This tells STS to Activate JMX support in the app and, after the app is deployed successfully, create an ssh tunnel that makes this accessible locally over an SSH tunnel. This feature and its uses are discussed in more detail in this [[section|https://github.com/spring-projects/sts4/wiki/Live-Application-Information#automatic-app-deployed-from-boot-dashboard]].
+At the bottom of the dialog is a option to 'Enable JMX Ssh Tunnel'. This tells STS to Activate JMX support in the app and, after the app is deployed successfully, create an ssh tunnel that makes this accessible locally over an SSH tunnel. This feature and its uses are discussed in more detail in this [[section|https://github.com/spring-projects/spring-tools/wiki/Live-Application-Information#automatic-app-deployed-from-boot-dashboard]].
 
 Once the app is deployed, the boot dashboard will keep the association between the project in your workspace and the deployed app on Cloud Foundry (and will show this association in the boot dashboard).
 
@@ -185,4 +185,4 @@ You can debug the application that is running on the cloud runtime in the same w
 
 [[/images/19-debugging.png|Debugging Remote App]]
 
-Note while debugging remote apps in this way does work, you will notice a significant slowdown in debugging and the debu UI. This is caused by the tunneling of the remote debug protocol over the SSH tunnel. As an alternative, you might want to consider running and debugging the app locally and connecting it up with the rest of your application services via the [ngrok tunneling](https://github.com/spring-projects/sts4/wiki/Boot-Dashboard#ngrok-tunneling-local-services-for-mixed-deployments) feature that we described earlier.
+Note while debugging remote apps in this way does work, you will notice a significant slowdown in debugging and the debu UI. This is caused by the tunneling of the remote debug protocol over the SSH tunnel. As an alternative, you might want to consider running and debugging the app locally and connecting it up with the rest of your application services via the [ngrok tunneling](https://github.com/spring-projects/spring-tools/wiki/Boot-Dashboard#ngrok-tunneling-local-services-for-mixed-deployments) feature that we described earlier.

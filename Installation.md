@@ -15,21 +15,21 @@ More detailed instructions on installing extension from Visual Studio Marketplac
 
 We provide daily snapshot builds as pre-releases in Visual Studio Code. The extension page in Visual Studio Code allows you to switch your installation to those snapshot pre-release builds instead of the latest release (e.g. in case you would like to try latest fixes and improvements before they get published as part of a release).
 
-## Spring Tool Suite 4 (the Eclipse-based distribution)
+## Spring Tools (the Eclipse-based distribution)
 
-### Spring Tools 4 ready-to-use distribution package
+### Spring Tools ready-to-use distribution package
 
-* [Spring Tools 4 Main Page](https://spring.io/tools)
+* [Spring Tools Main Page](https://spring.io/tools)
 
 **Note:** For Windows, the download is a self-extracting JAR archive. Double click and it will expand itself on disc.
 
-### Install Spring Tools 4 into an existing Eclipse (via the Marketplace)
+### Install Spring Tools into an existing Eclipse (via the Marketplace)
 
-You can install Spring Tools 4 into your existing Eclipse installation using the Eclipse Marketplace. Search for "Spring Tools 4" and install:
+You can install Spring Tools into your existing Eclipse installation using the Eclipse Marketplace. Search for "Spring Tools 4" and install:
 
-[[/images/marketplace-sts4.png|Spring Tools 4 on the Eclipse Marketplace]]
+[[/images/marketplace-sts4.png|Spring Tools on the Eclipse Marketplace]]
 
-### Install Spring Tools 4 into an existing Eclipse (via a p2 repo)
+### Install Spring Tools into an existing Eclipse (via a p2 repo)
 
 Go to `Help -> Install New Software` and paste this repository URL into the dialog:
 
@@ -37,7 +37,7 @@ Go to `Help -> Install New Software` and paste this repository URL into the dial
 
 Select the main features you wish to install and proceed. The standard set of features is this:
 
-[[/images/p2-repo-install.png|Manually installing Spring Tools 4 into Eclipse]]
+[[/images/p2-repo-install.png|Manually installing Spring Tools into Eclipse]]
 
 For the reference, the feature IDs are:
 
@@ -62,13 +62,13 @@ These p2 repository URLs always point at the latest Spring Tools release for the
 
 ### Snapshot builds
 
-We provide up-to-date snapshot builds of the Spring Tools 4 for Eclipse via:
+We provide up-to-date snapshot builds of the Spring Tools for Eclipse via:
 
 https://cdn.spring.io/spring-tools/snapshot/STS4/nightly-distributions.html
 
 There, you can find the latest snapshot builds as full distribution builds for the various Eclipse base versions as well as p2 update site URLs for those snapshot builds.
 
-Here, you can also find early access builds of the Spring Tools 4 for Eclipse for the next upcoming Eclipse versions.
+Here, you can also find early access builds of the Spring Tools for Eclipse for the next upcoming Eclipse versions.
 
 ## Theia
 

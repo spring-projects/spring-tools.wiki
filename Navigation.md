@@ -42,7 +42,7 @@ Clicking on the bean entry in the list navigates to the position in the source c
 
 ### Bean definitions from Spring XML config files _(new in 4.1.1)_
 
-Spring Tools 4 are able to parse Spring XML config files for bean definitions. Therefore all XML files in the workspace are scanned and analyzed for Spring bean definitions. At the moment only direct bean definitions in the style of:
+Spring Tools are able to parse Spring XML config files for bean definitions. Therefore all XML files in the workspace are scanned and analyzed for Spring bean definitions. At the moment only direct bean definitions in the style of:
 
 ```
     <bean id="name" class="org.test.TheClassOfTheBean"/>
@@ -77,7 +77,7 @@ Clicking on the Request Mapping entry in the list navigates to the position in t
 
 If you are working with large workspaces and are observing large amounts of memory being used by the language server process behind the scenes, you have two new options to deal with this situation:
 
-* if you are running on Eclipse, you can [pass custom VM arguments](https://github.com/spring-projects/sts4/wiki/Custom-VM-Args) to that process, for example to increase the max heap size of that JVM.
+* if you are running on Eclipse, you can [pass custom VM arguments](https://github.com/spring-projects/spring-tools/wiki/Custom-VM-Args) to that process, for example to increase the max heap size of that JVM.
 
 * _(new in 4.2.1)_ the option to ignore method bodies while scanning for symbols in Java source files is no longer necessary to reduce the amount of memory used and improve the performance at the cost of loosing symbols for Webflux routes. Instead, the symbol scanning ignores method bodies by default now and does a second pass including the method bodies for those files that include web flux route definitions only.
 

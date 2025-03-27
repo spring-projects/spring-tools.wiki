@@ -1,10 +1,10 @@
 # Working with docker in the boot dashboard
 
-Spring Boot 2.3 introduced direct support for creating OCI container images when building Spring Boot projects. This support is now integrated in the Spring Boot Dashboard in the Spring Tools 4 for Eclipse.
+Spring Boot 2.3 introduced direct support for creating OCI container images when building Spring Boot projects. This support is now integrated in the Spring Boot Dashboard in the Spring Tools for Eclipse.
 
 ### Creating a docker target
 
-The central piece of the integration is a new target type in the Spring Boot Dashboard in the Spring Tools 4 for Eclipse. This well-known dashboard for all your Spring Boot projects now integrates with Docker. Therefore you can create a new Docker target section the dashboard by specifying the path to the Docker daemon.
+The central piece of the integration is a new target type in the Spring Boot Dashboard in the Spring Tools for Eclipse. This well-known dashboard for all your Spring Boot projects now integrates with Docker. Therefore you can create a new Docker target section the dashboard by specifying the path to the Docker daemon.
 
 [[/images/docker-create-target.png|Add a new Docker target]]
 

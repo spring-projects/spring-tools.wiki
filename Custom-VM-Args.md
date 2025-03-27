@@ -2,7 +2,7 @@
 
 ### Eclipse
 
-When using the Spring Tools 4 on top of Eclipse, you can now specify and pass custom VM arguments to the language server process. In order to do that, add an additional system property at the end of your `eclipse.ini` or `SpringToolSuite4.ini` file. For example:
+When using the Spring Tools on top of Eclipse, you can now specify and pass custom VM arguments to the language server process. In order to do that, add an additional system property at the end of your `eclipse.ini` or `SpringToolSuite4.ini` file. For example:
 
 `-Dboot.ls.custom.vmargs=-Xmx3G` to pass the argument `-Xmx3G` to the language server process.
 

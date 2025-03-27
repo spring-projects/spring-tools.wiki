@@ -4,7 +4,7 @@ work under the hood, want to contribute to the project, and/or want to get a loo
 
 # Overview
 
-The Spring Tools 4 consist out two central areas:
+The Spring Tools consist out two central areas:
 
 - The language servers
 - The integration of the language servers into existing IDEs and editors together with additional client-side extensions to those IDEs and editors
@@ -44,7 +44,7 @@ Eclipse-specific client-side extensions for the IDE. Those are located in the `e
 
 In addition to the individual extensions for Eclipse, the project also implements the necessary files and configs to
 build a ready-to-use Eclipse distribution, which includes all the extensions pre-installed. Those definition files for the
-Spring Tools 4 Eclipse product can be found in the `eclipse-distribution` directory.
+Spring Tools Eclipse product can be found in the `eclipse-distribution` directory.
 
 ### Visual Studio Code extensions
 

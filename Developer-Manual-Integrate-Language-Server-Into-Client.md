@@ -1,6 +1,6 @@
 This page contains useful information for integrating the Spring Boot language server into another client that supports the language server protocol.
 
-(most of this has been discussed here: https://github.com/spring-projects/sts4/issues/76, as a reference)
+(most of this has been discussed here: https://github.com/spring-projects/spring-tools/issues/76, as a reference)
 
 ## Where to get the released language server JAR file from?
 We plan to publish the language server itself as a standard Maven artifact in the future, but that hasn't been done yet. So the easiest way to grab the latest version of the Spring Boot language server is to download the `.vsix` file of the `Spring Boot Tools` extension for Visual Studio Code (there is a link on the VSCode marketplace entry to download the extension in the `Resources` section). Once you have the `.vsix` file, you can extract it (it is a ZIP file) and find the spring-boot-language-server JAR file inside.
@@ -12,7 +12,7 @@ Same as above.
 
 Here are the options we use for launching the Spring Boot language server:
 - from within Eclipse:
-https://github.com/spring-projects/sts4/blob/master/eclipse-language-servers/org.springframework.tooling.boot.ls/src/org/springframework/tooling/boot/ls/SpringBootLanguageServer.java#L47
+https://github.com/spring-projects/spring-tools/blob/master/eclipse-language-servers/org.springframework.tooling.boot.ls/src/org/springframework/tooling/boot/ls/SpringBootLanguageServer.java#L47
 - from within Visual Studio Code: tbd
 - from within Theia: tbd
 
@@ -33,7 +33,7 @@ You have two options if you want to debug the Spring Boot language server.
 The Spring Boot language server depends on the JDT language server to be around and running. The language server communicates with the JDT-LS in order to resolve projects and get classpath information, search for java types and packages, and similar things.
 
 The setup for this communication is described in more detail here:
-https://github.com/spring-projects/sts4/issues/76#issuecomment-427074764
+https://github.com/spring-projects/spring-tools/issues/76#issuecomment-427074764
 
 ## Relation/dependencies on build systems (Maven, Gradle)
 The Spring Boot language server does not depend on any specific build system available at runtime. It communicates with the JDT-LS in order to get classpath information, etc. Therefore it usually does not build projects on its own or resolve the classpath on its own.

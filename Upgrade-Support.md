@@ -26,4 +26,4 @@ Behind the scenes, the Spring Tools leverage OpenRewrite (https://github.com/ope
 
 ### Contributions
 
-The initial set of recipes and automation that the Spring Tools ship are not meant to be complete and do not cover everything. In case you are missing a specific piece or have ideas/suggestions for improvements, please file an issue at https://github.com/spring-projects/sts4/issues
+The initial set of recipes and automation that the Spring Tools ship are not meant to be complete and do not cover everything. In case you are missing a specific piece or have ideas/suggestions for improvements, please file an issue at https://github.com/spring-projects/spring-tools/issues
