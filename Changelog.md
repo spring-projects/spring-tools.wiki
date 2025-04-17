@@ -6,7 +6,6 @@
 * _(Spring Boot)_ BeanRegistrar from Spring Framework 7 support: reconciling and quick fixes
 * _(Spring Boot)_ Improvements to Bean Injection completion proposals
 
-
 #### updates to the Spring Tools for Eclipse distribution
 
 * early access builds available for Eclipse 2025-06 milestone builds
