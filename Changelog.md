@@ -26,7 +26,7 @@
 * _(Spring Boot)_ Polish visualization of repository nodes in Spring outline [#1536](https://github.com/spring-projects/spring-tools/issues/1536)
 * _(Spring Boot)_ [structure view] add properties as children to configuration property nodes [#1494](https://github.com/spring-projects/spring-tools/issues/1494)
 * _(Spring Boot)_ replace remaining occurrences of `Spring Tools 4` with `Spring Tools` [#1459](https://github.com/spring-projects/spring-tools/issues/1459)
-* _(Spring Boot)_ Main class outside project not found [#1437](https://github.com/spring-projects/spring-tools/issues/1437)
+* _(Spring Boot - Eclipse)_ Main class outside project not found [#1437](https://github.com/spring-projects/spring-tools/issues/1437)
 * _(Spring Boot)_ update `jdt.core` to `3.41.0` [#1539](https://github.com/spring-projects/spring-tools/issues/1539)
 * _(Spring Boot)_ `ConcurrentModificationException` thrown while removing project [#1535](https://github.com/spring-projects/spring-tools/issues/1535)
 * _(Spring Boot)_ stop showing progress when exception happens deep inside the language server [#1510](https://github.com/spring-projects/spring-tools/issues/1510)
