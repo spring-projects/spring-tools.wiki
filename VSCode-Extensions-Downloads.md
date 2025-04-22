@@ -1,3 +1,8 @@
+### STS 4.30.0.RELEASE
+
+- [vscode-spring-boot-1.62.0-RC.1.vsix](https://cdn.spring.io/spring-tools/release/vscode-extensions/vscode-spring-boot/1.62.0/vscode-spring-boot-1.62.0-RC1.vsix)
+- [vscode-concourse-1.56.0-RC.1.vsix](https://cdn.spring.io/spring-tools/release/STS4/vscode/vscode-concourse-1.56.0-RC.1.vsix)
+
 ### STS 4.29.1.RELEASE
 
 - [vscode-spring-boot-1.61.1-RC.4.vsix](https://cdn.spring.io/spring-tools/release/vscode-extensions/vscode-spring-boot/1.61.1/vscode-spring-boot-1.61.1-RC4.vsix)
