@@ -9,6 +9,7 @@
 #### updates to the Spring Tools for Eclipse distribution
 
 * early access builds available for Eclipse 2025-06 milestone builds
+* additional branding updates, moving from "Spring Tool Suite 4" branding towards just `Spring Tools` and `Spring Tools for Eclipse`
 
 #### all fixes and improvements in detail
 
