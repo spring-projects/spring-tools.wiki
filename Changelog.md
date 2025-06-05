@@ -24,11 +24,11 @@
 * _(Spring Boot)_ [aot repositories] implement more precise method signature matching [#1543](https://github.com/spring-projects/spring-tools/issues/1543)
 * _(Spring Boot)_ Symbols view should nest elements by their surrounding scope [#1431](https://github.com/spring-projects/spring-tools/issues/1431)
 * _(Spring Boot)_ remove wrong support for function beans in indexer [#1572](https://github.com/spring-projects/spring-tools/issues/1572)
-* _(Spring Boot)_ duplicated quickfixes while editing Java source [#1571](https://github.com/spring-projects/spring-tools/issues/1571)
+* _(Spring Boot - Eclipse)_ duplicated quickfixes while editing Java source [#1571](https://github.com/spring-projects/spring-tools/issues/1571)
 * _(Spring Boot - Eclipse)_ NPE showing up in Eclipse [#1570](https://github.com/spring-projects/spring-tools/issues/1570)
 * _(Spring Boot)_ Spring Boot 3.5.x upgrade recipe and UI support [#1561](https://github.com/spring-projects/spring-tools/issues/1561)
 * _(Spring Boot)_ property key completions include duplicates [#1560](https://github.com/spring-projects/spring-tools/issues/1560)
-* _(Spring Boot - Eclipe)_ Boot Dashboard regression in 2025-06M1: Failed to create the part's controls - java.lang.NoSuchFieldError: Class org.eclipse.jdt.internal.ui.JavaPluginImages does not have member field 'org.eclipse.jface.resource.ImageDescriptor DESC\_DLCL\_FILTER' [#1558](https://github.com/spring-projects/spring-tools/issues/1558)
+* _(Spring Boot - Eclipse)_ Boot Dashboard regression in 2025-06M1: Failed to create the part's controls - java.lang.NoSuchFieldError: Class org.eclipse.jdt.internal.ui.JavaPluginImages does not have member field 'org.eclipse.jface.resource.ImageDescriptor DESC\_DLCL\_FILTER' [#1558](https://github.com/spring-projects/spring-tools/issues/1558)
 * _(Spring Boot - Eclipse)_ update to renamed product doesn't work (completely) [#1540](https://github.com/spring-projects/spring-tools/issues/1540)
 
 ## 2025-04-23 (4.30.0 RELEASE, incl. language servers version 1.62.0)
