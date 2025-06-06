@@ -29,11 +29,11 @@
 * _(Spring Boot)_ Spring Boot 3.5.x upgrade recipe and UI support [#1561](https://github.com/spring-projects/spring-tools/issues/1561)
 * _(Spring Boot)_ property key completions include duplicates [#1560](https://github.com/spring-projects/spring-tools/issues/1560)
 * _(Spring Boot - Eclipse)_ Boot Dashboard regression in 2025-06M1: Failed to create the part's controls - java.lang.NoSuchFieldError: Class org.eclipse.jdt.internal.ui.JavaPluginImages does not have member field 'org.eclipse.jface.resource.ImageDescriptor DESC\_DLCL\_FILTER' [#1558](https://github.com/spring-projects/spring-tools/issues/1558)
-* _(Spring Boot - Eclipse)_ update to renamed product doesn't work (completely) [#1540](https://github.com/spring-projects/spring-tools/issues/1540)
+* _(Spring Boot - Eclipse)_ update to  renamed product doesn't work (completely) [#1540](https://github.com/spring-projects/spring-tools/issues/1540)
 
 #### known issues
 
-* _(Eclipse)_: updating or installing the latest m2e version into Eclipse 4.35-based installations causes the EclEmma plugin to not resolve anymore, so we recommend to not update m2e in those cases.
+* _(Eclipse)_: installing the release into an existing Eclipse 2025-03 installation can cause the EclEmma plugin to not work anymore afterwards. In case you come across an issue like this, please update EclEmma to the latest version (>= 3.1.10), e.g. via `Install New Software` and using `https://download.eclipse.org/eclemma/releases/3.1.10/`.
 
 ## 2025-04-23 (4.30.0 RELEASE, incl. language servers version 1.62.0)
 
