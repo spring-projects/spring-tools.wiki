@@ -31,6 +31,10 @@
 * _(Spring Boot - Eclipse)_ Boot Dashboard regression in 2025-06M1: Failed to create the part's controls - java.lang.NoSuchFieldError: Class org.eclipse.jdt.internal.ui.JavaPluginImages does not have member field 'org.eclipse.jface.resource.ImageDescriptor DESC\_DLCL\_FILTER' [#1558](https://github.com/spring-projects/spring-tools/issues/1558)
 * _(Spring Boot - Eclipse)_ update to renamed product doesn't work (completely) [#1540](https://github.com/spring-projects/spring-tools/issues/1540)
 
+#### known issues
+
+* _(Eclipse)_: updating or installing the latest m2e version into Eclipse 4.35-based installations causes the EclEmma plugin to not resolve anymore, so we recommend to not update m2e in those cases.
+
 ## 2025-04-23 (4.30.0 RELEASE, incl. language servers version 1.62.0)
 
 #### important highlights
