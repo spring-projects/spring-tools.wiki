@@ -4,11 +4,11 @@
 
 #### full distribution on Eclipse 2025-06 (4.36)
 
-  * https://cdn.spring.io/spring-tools/release/STS4/4.31.0.RELEASE/dist/e4.36/spring-tool-suite-4-4.31.0.RELEASE-e4.36.0-win32.win32.x86_64.zip
-  * https://cdn.spring.io/spring-tools/release/STS4/4.31.0.RELEASE/dist/e4.36/spring-tool-suite-4-4.31.0.RELEASE-e4.36.0-macosx.cocoa.x86_64.dmg
-  * https://cdn.spring.io/spring-tools/release/STS4/4.31.0.RELEASE/dist/e4.36/spring-tool-suite-4-4.31.0.RELEASE-e4.36.0-macosx.cocoa.aarch64.dmg
-  * https://cdn.spring.io/spring-tools/release/STS4/4.31.0.RELEASE/dist/e4.36/spring-tool-suite-4-4.31.0.RELEASE-e4.36.0-linux.gtk.x86_64.tar.gz
-  * https://cdn.spring.io/spring-tools/release/STS4/4.31.0.RELEASE/dist/e4.36/spring-tool-suite-4-4.31.0.RELEASE-e4.36.0-linux.gtk.aarch64.tar.gz
+  * https://cdn.spring.io/spring-tools/release/STS4/4.31.0.RELEASE/dist/e4.36/spring-tools-for-eclipse-4.31.0.RELEASE-e4.36.0-win32.win32.x86_64.zip
+  * https://cdn.spring.io/spring-tools/release/STS4/4.31.0.RELEASE/dist/e4.36/spring-tools-for-eclipse-4.31.0.RELEASE-e4.36.0-macosx.cocoa.x86_64.dmg
+  * https://cdn.spring.io/spring-tools/release/STS4/4.31.0.RELEASE/dist/e4.36/spring-tools-for-eclipse-4.31.0.RELEASE-e4.36.0-macosx.cocoa.aarch64.dmg
+  * https://cdn.spring.io/spring-tools/release/STS4/4.31.0.RELEASE/dist/e4.36/spring-tools-for-eclipse-4.31.0.RELEASE-e4.36.0-linux.gtk.x86_64.tar.gz
+  * https://cdn.spring.io/spring-tools/release/STS4/4.31.0.RELEASE/dist/e4.36/spring-tools-for-eclipse-4.31.0.RELEASE-e4.36.0-linux.gtk.aarch64.tar.gz
 
 #### p2 repositories
 
@@ -22,11 +22,11 @@
 
 #### full distribution on Eclipse 2025-03 (4.35)
 
-  * https://cdn.spring.io/spring-tools/release/STS4/4.30.0.RELEASE/dist/e4.35/spring-tool-suite-4-4.30.0.RELEASE-e4.35.0-win32.win32.x86_64.zip
-  * https://cdn.spring.io/spring-tools/release/STS4/4.30.0.RELEASE/dist/e4.35/spring-tool-suite-4-4.30.0.RELEASE-e4.35.0-macosx.cocoa.x86_64.dmg
-  * https://cdn.spring.io/spring-tools/release/STS4/4.30.0.RELEASE/dist/e4.35/spring-tool-suite-4-4.30.0.RELEASE-e4.35.0-macosx.cocoa.aarch64.dmg
-  * https://cdn.spring.io/spring-tools/release/STS4/4.30.0.RELEASE/dist/e4.35/spring-tool-suite-4-4.30.0.RELEASE-e4.35.0-linux.gtk.x86_64.tar.gz
-  * https://cdn.spring.io/spring-tools/release/STS4/4.30.0.RELEASE/dist/e4.35/spring-tool-suite-4-4.30.0.RELEASE-e4.35.0-linux.gtk.aarch64.tar.gz
+  * https://cdn.spring.io/spring-tools/release/STS4/4.30.0.RELEASE/dist/e4.35/spring-tools-for-eclipse-4.30.0.RELEASE-e4.35.0-win32.win32.x86_64.zip
+  * https://cdn.spring.io/spring-tools/release/STS4/4.30.0.RELEASE/dist/e4.35/spring-tools-for-eclipse-4.30.0.RELEASE-e4.35.0-macosx.cocoa.x86_64.dmg
+  * https://cdn.spring.io/spring-tools/release/STS4/4.30.0.RELEASE/dist/e4.35/spring-tools-for-eclipse-4.30.0.RELEASE-e4.35.0-macosx.cocoa.aarch64.dmg
+  * https://cdn.spring.io/spring-tools/release/STS4/4.30.0.RELEASE/dist/e4.35/spring-tools-for-eclipse-4.30.0.RELEASE-e4.35.0-linux.gtk.x86_64.tar.gz
+  * https://cdn.spring.io/spring-tools/release/STS4/4.30.0.RELEASE/dist/e4.35/spring-tools-for-eclipse-4.30.0.RELEASE-e4.35.0-linux.gtk.aarch64.tar.gz
 
 #### p2 repositories
 
