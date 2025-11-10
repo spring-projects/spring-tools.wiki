@@ -1,3 +1,8 @@
+## 2025-11-10 (4.32.2 RELEASE, incl. language servers version 1.64.1)
+
+#### all fixes and improvements in detail
+- _(Eclipse)_ Mouse and Keyboard Text Selection Visually Broken in STS on macOS [#1709](https://github.com/spring-projects/spring-tools/issues/1709)
+
 ## 2025-10-29 (4.32.1 RELEASE, incl. language servers version 1.64.1)
 
 #### all fixes and improvements in detail
