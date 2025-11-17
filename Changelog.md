@@ -83,7 +83,7 @@
 
 #### known issues
 
-* _(Eclipse)_: If importing of a Gradle project with an old Gradle Wrapper version into Eclipse fails it is likely because STS is running on Java 25 be default. Please specify "Java home" folder in the Gradle Project Import Wizard that points to the JDJ/JRE version compatible with the Gradle Wrapper version.
+* _(Eclipse)_: If importing of a Gradle project with an old Gradle Wrapper version into Eclipse fails it is likely because STS is running on Java 25 be default. Please specify "Java home" folder in the Gradle Project Import Wizard that points to the JDK/JRE version compatible with the Gradle Wrapper version.
 * _(Spring Boot)_: Support for Spring Boot major and minor version upgrades via OpenRewrite recipes is removed. It is likely to be integrated differently in the future.
 
 
