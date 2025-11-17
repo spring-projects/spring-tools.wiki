@@ -5,7 +5,7 @@
 * _(Spring Boot)_ Logical Structure view supporting jMolecules Stereotypes
 * _(Spring Boot)_ Spring Framework 7 and Boot 4 support: API Versioning, `BeanRegistrar`, Spring Data AOT, JSpecify
 * _(Spring Boot)_ AI Support: Copilot, Cursor IDE, Experimental Spring MCP
-* _(Spring Boot)_ OpenRewrite: Latest OpenRewrite adopted but Spring Boot version upgrades removed and likely integrated differently in the future
+* _(Spring Boot)_ Leaner Spring Boot Language Server JAR
 
 #### updates to the Spring Tools for Eclipse distribution
 
@@ -80,6 +80,11 @@
 - _(Spring Boot Eclipse)_ Spring Boot Language Server does not start under Eclipse [#1611](https://github.com/spring-projects/spring-tools/issues/1611)
 - _(Spring Boot)_ correct property values from enums are sometimes flagged as error [#1605](https://github.com/spring-projects/spring-tools/issues/1605)
 - _(Spring Boot)_ Request workspace/executeCommand failed [#1018](https://github.com/spring-projects/spring-tools/issues/1018)
+
+#### known issues
+
+* _(Eclipse)_: If importing of a Gradle project with an old Gradle Wrapper version into Eclipse fails it is likely because STS is running on Java 25 be default. Please specify "Java home" folder in the Gradle Project Import Wizard that points to the JDJ/JRE version compatible with the Gradle Wrapper version.
+* _(Spring Boot)_: Support for Spring Boot major and minor version upgrades via OpenRewrite recipes is removed. It is likely to be integrated differently in the future.
 
 
 ## 2025-11-10 (4.32.2 RELEASE, incl. language servers version 1.64.1)
