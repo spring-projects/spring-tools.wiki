@@ -2,7 +2,7 @@
 
 #### important highlights
 
-* _(Spring Boot)_ Logical Structure view supporting JMolecules Stereotypes
+* _(Spring Boot)_ Logical Structure view supporting jMolecules Stereotypes
 * _(Spring Boot)_ Spring Framework 7 and Boot 4 support: API Versioning, `BeanRegistrar`, Spring Data AOT, JSpecify
 * _(Spring Boot)_ AI Support: Copilot, Cursor IDE, Experimental Spring MCP
 * _(Spring Boot)_ OpenRewrite: Latest OpenRewrite adopted but Spring Boot version upgrades removed and likely integrated differently in the future
