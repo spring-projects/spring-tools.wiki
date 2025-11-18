@@ -2,14 +2,14 @@
 
 #### important highlights
 
-* _(Spring Boot)_ Logical Structure view supporting jMolecules Stereotypes
-* _(Spring Boot)_ Spring Framework 7 and Boot 4 support: API Versioning, `BeanRegistrar`, Spring Data AOT, JSpecify
-* _(Spring Boot)_ AI Support: Copilot, Cursor IDE, Experimental Spring MCP
+* _(Spring Boot)_ Logical Structure view supporting jMolecules stereotypes
+* _(Spring Boot)_ Spring Framework 7 and Boot 4 support: API versioning, `BeanRegistrar`, Spring Data AOT, JSpecify
+* _(Spring Boot)_ AI Support: Copilot, Cursor IDE, embedded MCP server (experimental)
 * _(Spring Boot)_ Leaner Spring Boot Language Server JAR
 
 #### updates to the Spring Tools for Eclipse distribution
 
-* updated to Eclipse 2025-12 release ([new and noteworthy](https://eclipseide.org/release/noteworthy/))
+* updated to the latest Eclipse 2025-12 milestones (including support for JDK 25)
 
 #### all fixes and improvements in detail
 
@@ -84,8 +84,8 @@
 #### known issues
 
 * _(Eclipse)_: If importing of a Gradle project with an old Gradle Wrapper version into Eclipse fails it is likely because STS is running on Java 25 be default. Please specify "Java home" folder in the Gradle Project Import Wizard that points to the JDK/JRE version compatible with the Gradle Wrapper version.
-* _(Spring Boot)_: Support for Spring Boot major and minor version upgrades via OpenRewrite recipes is removed. It is likely to be integrated differently in the future.
-
+* _(Spring Boot)_: Support for Spring Boot major and minor version upgrades via OpenRewrite recipes got removed. We recommend
+use the Maven or Gradle plugins on the command line instead.
 
 ## 2025-11-10 (4.32.2 RELEASE, incl. language servers version 1.64.1)
 
