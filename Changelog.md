@@ -1,3 +1,10 @@
+## 2025-12-02 (5.0.0 RC2, incl. language servers version 2.0.0 RC2)
+
+#### all fixes and improvements in detail
+
+* _(Spring Boot)_ [structure view] enable symbol-based child nodes by default [#1717](https://github.com/spring-projects/spring-tools/issues/1717)
+* _(Spring Boot)_ [aot repositories] improve generation of aot metadata [#1550](https://github.com/spring-projects/spring-tools/issues/1550)
+
 ## 2025-11-18 (5.0.0 RC1, incl. language servers version 2.0.0 RC1)
 
 #### important highlights
