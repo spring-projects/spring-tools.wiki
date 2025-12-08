@@ -1,5 +1,35 @@
 ## Latest releases of Spring Tools:
 
+### Spring Tools 5.0.0-RC2 ([Changelog](https://github.com/spring-projects/spring-tools/releases/tag/5.0.0.RC2))
+
+#### full distribution on Eclipse 2025-12 milestone builds (4.38)
+
+  * https://cdn.spring.io/spring-tools/release/dist/5.0.0.RC2/e4.38/spring-tools-for-eclipse-5.0.0.RC2-e4.38.0-win32.win32.x86_64.zip
+  * https://cdn.spring.io/spring-tools/release/dist/5.0.0.RC2/e4.38/spring-tools-for-eclipse-5.0.0.RC2-e4.38.0-macosx.cocoa.x86_64.dmg
+  * https://cdn.spring.io/spring-tools/release/dist/5.0.0.RC2/e4.38/spring-tools-for-eclipse-5.0.0.RC2-e4.38.0-macosx.cocoa.aarch64.dmg
+  * https://cdn.spring.io/spring-tools/release/dist/5.0.0.RC2/e4.38/spring-tools-for-eclipse-5.0.0.RC2-e4.38.0-linux.gtk.x86_64.tar.gz
+  * https://cdn.spring.io/spring-tools/release/dist/5.0.0.RC2/e4.38/spring-tools-for-eclipse-5.0.0.RC2-e4.38.0-linux.gtk.aarch64.tar.gz
+
+#### p2 repositories
+
+  * p2 repo for Eclipse 2025-12 (4.38): https://cdn.spring.io/spring-tools/release/update/5.0.0.RC2/e4.38
+
+## Previous releases of Spring Tools:
+
+### Spring Tools 5.0.0-RC1 ([Changelog](https://github.com/spring-projects/spring-tools/releases/tag/5.0.0.RC1))
+
+#### full distribution on Eclipse 2025-12 milestone builds (4.38)
+
+  * https://cdn.spring.io/spring-tools/release/dist/5.0.0.RC1/e4.38/spring-tools-for-eclipse-5.0.0.RC1-e4.38.0-win32.win32.x86_64.zip
+  * https://cdn.spring.io/spring-tools/release/dist/5.0.0.RC1/e4.38/spring-tools-for-eclipse-5.0.0.RC1-e4.38.0-macosx.cocoa.x86_64.dmg
+  * https://cdn.spring.io/spring-tools/release/dist/5.0.0.RC1/e4.38/spring-tools-for-eclipse-5.0.0.RC1-e4.38.0-macosx.cocoa.aarch64.dmg
+  * https://cdn.spring.io/spring-tools/release/dist/5.0.0.RC1/e4.38/spring-tools-for-eclipse-5.0.0.RC1-e4.38.0-linux.gtk.x86_64.tar.gz
+  * https://cdn.spring.io/spring-tools/release/dist/5.0.0.RC1/e4.38/spring-tools-for-eclipse-5.0.0.RC1-e4.38.0-linux.gtk.aarch64.tar.gz
+
+#### p2 repositories
+
+  * p2 repo for Eclipse 2025-12 (4.38): https://cdn.spring.io/spring-tools/release/update/5.0.0.RC1/e4.38
+
 ### Spring Tools 4.32.2 ([Changelog](https://github.com/spring-projects/spring-tools/releases/tag/4.32.2.RELEASE))
 
 #### full distribution on Eclipse 2025-09 (4.37)
@@ -15,8 +45,6 @@
   * p2 repo for Eclipse 2025-09 (4.37): https://cdn.spring.io/spring-tools/release/TOOLS/sts4/update/4.32.2.RELEASE/e4.37/ ([zip](https://cdn.spring.io/spring-tools/release/TOOLS/sts4/update/4.32.2.RELEASE/e4.37/sts4-4.32.2.RELEASE-e4.37.0-updatesite.zip))
   * p2 repo for Eclipse 2025-06 (4.36): https://cdn.spring.io/spring-tools/release/TOOLS/sts4/update/4.32.2.RELEASE/e4.36/ ([zip](https://cdn.spring.io/spring-tools/release/TOOLS/sts4/update/4.32.2.RELEASE/e4.36/sts4-4.32.2.RELEASE-e4.36.0-updatesite.zip))
   * p2 repo for Eclipse 2025-03 (4.35): https://cdn.spring.io/spring-tools/release/TOOLS/sts4/update/4.32.2.RELEASE/e4.35/ ([zip](https://cdn.spring.io/spring-tools/release/TOOLS/sts4/update/4.32.2.RELEASE/e4.35/sts4-4.32.2.RELEASE-e4.35.0-updatesite.zip))
-
-## Previous releases of Spring Tools:
 
 ### Spring Tools 4.32.1 ([Changelog](https://github.com/spring-projects/spring-tools/releases/tag/4.32.1.RELEASE))
 
