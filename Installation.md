@@ -33,7 +33,7 @@ You can install Spring Tools into your existing Eclipse installation using the E
 
 Go to `Help -> Install New Software` and paste this repository URL into the dialog:
 
-* https://cdn.spring.io/spring-tools/release/TOOLS/sts4/update/latest/
+* https://cdn.spring.io/spring-tools/release/update/latest/
 
 Select the main features you wish to install and proceed. The standard set of features is this:
 
@@ -54,9 +54,7 @@ There are some additional features provided as part of the update site that you 
 
 In addition, there are specific p2 repositories for specific versions of Eclipse, in case you don't use the latest Eclipse release:
 
-  * Eclipse 4.37: https://cdn.spring.io/spring-tools/release/TOOLS/sts4/update/e4.37/
-  * Eclipse 4.36: https://cdn.spring.io/spring-tools/release/TOOLS/sts4/update/e4.36/
-  * Eclipse 4.35: https://cdn.spring.io/spring-tools/release/TOOLS/sts4/update/e4.35/
+  * Eclipse 4.37: https://cdn.spring.io/spring-tools/release/update/e4.38/
 
 These p2 repository URLs always point at the latest Spring Tools release for the related Eclipse version.
 
@@ -64,7 +62,7 @@ These p2 repository URLs always point at the latest Spring Tools release for the
 
 We provide up-to-date snapshot builds of the Spring Tools for Eclipse via:
 
-https://cdn.spring.io/spring-tools/snapshot/STS4/nightly-distributions.html
+https://cdn.spring.io/spring-tools/snapshot/nightly-distributions.html
 
 There, you can find the latest snapshot builds as full distribution builds for the various Eclipse base versions as well as p2 update site URLs for those snapshot builds.
 
