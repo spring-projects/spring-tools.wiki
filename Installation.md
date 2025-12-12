@@ -54,7 +54,7 @@ There are some additional features provided as part of the update site that you 
 
 In addition, there are specific p2 repositories for specific versions of Eclipse, in case you don't use the latest Eclipse release:
 
-  * Eclipse 4.37: https://cdn.spring.io/spring-tools/release/update/e4.38/
+  * Eclipse 4.38: https://cdn.spring.io/spring-tools/release/update/e4.38/
 
 These p2 repository URLs always point at the latest Spring Tools release for the related Eclipse version.
 
