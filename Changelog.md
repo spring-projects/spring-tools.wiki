@@ -1,3 +1,11 @@
+## 2025-12-22 (5.0.1 RELEASE, incl. language servers version 2.0.1)
+
+#### all fixes and improvements in detail
+
+* _(Spring Boot Eclipse)_ [5.0.x] log messages from language server appear in Error Log view in Eclipse [#1747](https://github.com/spring-projects/spring-tools/issues/1747)
+* _(Spring Boot)_ [5.0.x] ai-related code lenses around Copilot do not show up [#1746](https://github.com/spring-projects/spring-tools/issues/1746)
+* _(Spring Boot Eclipse)_ [5.0.x] [v5 release nitpick] TM Terminal superseded by Terminal Feature in Eclipse 2025-12 [#1748](https://github.com/spring-projects/spring-tools/issues/1748)
+
 ## 2025-12-10 (5.0.0 RELEASE, incl. language servers version 2.0.0)
 
 #### important highlights
