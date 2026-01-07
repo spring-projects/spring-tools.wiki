@@ -1,35 +1,30 @@
-## Visual Studio Code
+## Spring Tools for Visual Studio Code
 
-Download and install Visual Studio Code:
-
-* [Visual Studio Code](https://code.visualstudio.com/)
-
-Install from the Visual Studio Marketplace:
+Install from the Visual Studio Marketplace (from inside of the extension tab in Visual Studio Code):
 
 * [Java Extension Pack](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-java-pack)
 * [Spring Boot Extension Pack](https://marketplace.visualstudio.com/items?itemName=vmware.vscode-boot-dev-pack)
 
-More detailed instructions on installing extension from Visual Studio Marketplace can be found [here](https://code.visualstudio.com/docs/editor/extension-gallery)
+## Spring Tools for Cursor, Antigravity, and Theia
 
-### Snapshots builds
+Install from the Open VSX marketaplce (from inside of the extension tab in Cursor, Antigravity, or Theia):
 
-We provide daily snapshot builds as pre-releases in Visual Studio Code. The extension page in Visual Studio Code allows you to switch your installation to those snapshot pre-release builds instead of the latest release (e.g. in case you would like to try latest fixes and improvements before they get published as part of a release).
+* [Java Extension Pack](https://open-vsx.org/extension/redhat/java)
+* [Spring Boot Extension Pack](https://open-vsx.org/extension/VMware/vscode-boot-dev-pack)
 
-## Spring Tools (the Eclipse-based distribution)
+## Spring Tools for Eclipse
 
-### Spring Tools ready-to-use distribution package
+### Spring Tools for Eclipse - as ready-to-use distribution package
 
 * [Spring Tools Main Page](https://spring.io/tools)
 
-**Note:** For Windows, the download is a self-extracting JAR archive. Double click and it will expand itself on disc.
+### Spring Tools for Eclipse - installation as an add-on into an existing Eclipse (via the Marketplace)
 
-### Install Spring Tools into an existing Eclipse (via the Marketplace)
+You can install Spring Tools into your existing Eclipse installation using the Eclipse Marketplace. Search for "Spring Tools" and install:
 
-You can install Spring Tools into your existing Eclipse installation using the Eclipse Marketplace. Search for "Spring Tools 4" and install:
+[[/images/marketplace-spring-tools.png|Spring Tools on the Eclipse Marketplace]]
 
-[[/images/marketplace-sts4.png|Spring Tools on the Eclipse Marketplace]]
-
-### Install Spring Tools into an existing Eclipse (via a p2 repo)
+### Spring Tools for Eclipse - installation as an add-on into an existing Eclipse (manually via `Install New Software` in Eclipse)
 
 Go to `Help -> Install New Software` and paste this repository URL into the dialog:
 
@@ -58,32 +53,18 @@ In addition, there are specific p2 repositories for specific versions of Eclipse
 
 These p2 repository URLs always point at the latest Spring Tools release for the related Eclipse version.
 
-### Snapshot builds
+ ## Snapshot builds
 
-We provide up-to-date snapshot builds of the Spring Tools for Eclipse via:
+We provide up-to-date snapshot builds of the Spring Tools for Visual Studio Code, Cursor, and Theia via corresponding marketplaces.
+Selecting the installed extension in your environment reveals a button "switch to pre-release", which then downloads and installs the
+latest snapshot build.
+
+You can also download the latest builds for Visual Studio Code, Cursor, and Theia as `.vsix` file and install it manually into your
+environment. The VSIX files are available from:
 
 https://cdn.spring.io/spring-tools/snapshot/nightly-distributions.html
 
-There, you can find the latest snapshot builds as full distribution builds for the various Eclipse base versions as well as p2 update site URLs for those snapshot builds.
-
-Here, you can also find early access builds of the Spring Tools for Eclipse for the next upcoming Eclipse versions.
-
-## Theia
-
-Download and install [Theia](https://theia-ide.org/docs/) for desktop:
-
-* [Theia Blueprint](https://theia-ide.org/docs/blueprint_download)
-
-Install from the **Extensions** view:
-* [Spring Boot Extension Pack](https://marketplace.visualstudio.com/items?itemName=vmware.vscode-boot-dev-pack) (Automatically installs RedHat Java extension)
-
-More detailed instructions on installing extension from Visual Studio Marketplace can be found [here](https://theia-ide.org/docs/user_install_vscode_extensions/)
-
-Theia IDE can be deployed in a Cloud environment and served over the web. (See [Instructions for Deployment in the Cloud](https://theia-cloud.io/)) If Theia IDE is deployed and running somewhere then STS extensions can be installed into Theia with the [Extension Manager](https://www.youtube.com/watch?time_continue=37&v=1SwQbOL4gdQ). You can use the Extension Manager to install the STS 4 vscode extensions which you can get from our [[VSCode Extensions Downloads]] page.
-Note that in order for this to work your Theia instance must have both the:
- 
- - the Extension Manager (package `@theia/plugin-ext`) *and* the 
- - VSCode extension compatibility support (package `@theia/plugin-ext-vscode`) included.
+There, you can also find the latest snapshot builds as full distribution builds for the various Eclipse base versions as well as p2 update site URLs for those snapshot builds.
 
 ## Configuring the internal JDK
 
