@@ -8,6 +8,7 @@
 * _(Spring Boot)_ **Framework 7 API Versioning**: adds deep validation for property-based web configs, media types, and versioning syntax
 * _(Spring Boot)_ **Functional Endpoint Indexing**: full support for indexing WebMvc functional endpoints and WebFlux builder patterns
 * _(Spring Boot)_ **API Tooling Quick-Fixes**: new automated actions to add version configurations and resolve missing client classes
+* _(Spring Boot)_ **Infrastructure**: leverages **JDK 25 AOT Cache** (CDS) to drastically reduce language server startup time—configurable via settings—and refines logging by adjusting default levels
 
 #### updates to the Spring Tools for Eclipse distribution
 
