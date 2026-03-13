@@ -2,6 +2,7 @@
   - [Previous Releases Eclipse](Previous-Versions)
   - [Current VSCode Releases](Current-VSCode-Releases)
   - [Previous VSCode Releases](VSCode-Extensions-Downloads)
+* [Leyden AOT Cache](Leyden-AOT-Cache Usage and Configuration)
 * User Guide
   - Getting Started
     - [Create New Spring Boot Projects](Create-New-Spring-Boot-Projects)
