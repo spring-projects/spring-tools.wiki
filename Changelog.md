@@ -2,6 +2,10 @@
 
 #### important highlights
 
+* _(Spring Boot)_ **Claude Code Plugin (Experimental)**: introduced a new experimental plugin for Claude Code. To avoid conflicts with the Java Language Server, this plugin relies on the MCP protocol and provides:
+  * **Embedded MCP Server**: exposes Spring Boot-specific tools and resources to the LLM.
+  * **Skills**: a set of Claude Code skills (such as validation and quickfixes) to interact seamlessly with your Spring Boot projects.
+  For installation instructions, please see the [Claude Code Plugin README](https://github.com/spring-projects/spring-tools/tree/main/claude-plugins/spring-tools#readme).
 * _(Spring Boot)_ **Embedded MCP Server**: added more capabilities and automatic configuration (Eclipse Copilot) for the embedded MCP server
 * _(Spring Boot)_ **Spring AI Support**: added overall support for Spring AI
 * _(Spring Boot)_ **Maven Repository Validation**: added and polished maven repository-based version validation and latest patch quick fix based on build file configured repos
@@ -14,6 +18,7 @@
 
 #### all fixes and improvements in detail
 
+* _(Spring Boot Eclipse)_ [regression] add new starter doesn't modify the `pom.xml` file anymore [#1906](https://github.com/spring-projects/spring-tools/issues/1906)
 * _(Spring Boot)_ polish maven repository based version validation [#1899](https://github.com/spring-projects/spring-tools/issues/1899)
 * _(Spring Boot)_ add maven repository based version validation [#1892](https://github.com/spring-projects/spring-tools/issues/1892)
 * _(Spring Boot)_ add more capabilities to the embedded MCP server [#1882](https://github.com/spring-projects/spring-tools/issues/1882)
