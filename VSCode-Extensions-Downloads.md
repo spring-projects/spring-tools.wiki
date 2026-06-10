@@ -1,3 +1,7 @@
+### STS 5.2.0.RELEASE
+
+- [vscode-spring-boot-2.2.0.RC.1.vsix](https://cdn.spring.io/spring-tools/release/vscode-extensions/vscode-spring-boot/2.2.0/vscode-spring-boot-2.2.0-RC1.vsix)
+
 ### STS 5.1.1.RELEASE
 
 - [vscode-spring-boot-2.1.1-RC.1.vsix](https://cdn.spring.io/spring-tools/release/vscode-extensions/vscode-spring-boot/2.1.1/vscode-spring-boot-2.1.1-RC1.vsix)
