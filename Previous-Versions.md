@@ -1,5 +1,22 @@
 ## Latest releases of Spring Tools:
 
+### Spring Tools 5.3.0 ([Changelog](https://github.com/spring-projects/spring-tools/releases/tag/5.3.0.RELEASE))
+
+#### full distribution on Eclipse 2026-06 (4.40)
+
+  * https://cdn.spring.io/spring-tools/release/dist/5.3.0.RELEASE/e4.40/spring-tools-for-eclipse-5.3.0.RELEASE-e4.40.0-win32.win32.x86_64.zip
+  * https://cdn.spring.io/spring-tools/release/dist/5.3.0.RELEASE/e4.40/spring-tools-for-eclipse-5.3.0.RELEASE-e4.40.0-macosx.cocoa.x86_64.dmg
+  * https://cdn.spring.io/spring-tools/release/dist/5.3.0.RELEASE/e4.40/spring-tools-for-eclipse-5.3.0.RELEASE-e4.40.0-macosx.cocoa.aarch64.dmg
+  * https://cdn.spring.io/spring-tools/release/dist/5.3.0.RELEASE/e4.40/spring-tools-for-eclipse-5.3.0.RELEASE-e4.40.0-linux.gtk.x86_64.tar.gz
+  * https://cdn.spring.io/spring-tools/release/dist/5.3.0.RELEASE/e4.40/spring-tools-for-eclipse-5.3.0.RELEASE-e4.40.0-linux.gtk.aarch64.tar.gz
+
+#### p2 repositories
+
+  * p2 repo for Eclipse 2026-09 (4.39): https://cdn.spring.io/spring-tools/release/update/5.3.0.RELEASE/e4.41
+  * p2 repo for Eclipse 2026-06 (4.40): https://cdn.spring.io/spring-tools/release/update/5.3.0.RELEASE/e4.40
+
+## Previous releases of Spring Tools:
+
 ### Spring Tools 5.2.0 ([Changelog](https://github.com/spring-projects/spring-tools/releases/tag/5.2.0.RELEASE))
 
 #### full distribution on Eclipse 2026-06 (4.40)
@@ -14,8 +31,6 @@
 
   * p2 repo for Eclipse 2026-06 (4.40): https://cdn.spring.io/spring-tools/release/update/5.2.0.RELEASE/e4.40
   * p2 repo for Eclipse 2026-03 (4.39): https://cdn.spring.io/spring-tools/release/update/5.2.0.RELEASE/e4.39
-
-## Previous releases of Spring Tools:
 
 ### Spring Tools 5.1.1 ([Changelog](https://github.com/spring-projects/spring-tools/releases/tag/5.1.1.RELEASE))
 
