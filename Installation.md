@@ -12,6 +12,12 @@ Install from the Open VSX marketaplce (from inside of the extension tab in Curso
 * [Java Extension Pack](https://open-vsx.org/extension/redhat/java)
 * [Spring Boot Extension Pack](https://open-vsx.org/extension/VMware/vscode-boot-dev-pack)
 
+## Spring Tools for Claude Code
+
+Install from our Claude Code marketplace for Spring Tools:
+
+* [Spring Tools for Claude Code](https://github.com/spring-projects/spring-tools/blob/main/claude-plugins/spring-tools/README.md)
+
 ## Spring Tools for Eclipse
 
 ### Spring Tools for Eclipse - as ready-to-use distribution package
