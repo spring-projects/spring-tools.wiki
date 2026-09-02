@@ -15,6 +15,7 @@
   - [Upgrade Support](Upgrade-Support)
   - [Validations and Quick Fixes](Validations-And-Quick-Fixes)
   - [WebFlux Support](WebFlux-Support)
+  - [Spring Modulith Support](Spring-Modulith-Support)
   - [Boot Properties Editor](Boot-Properties-Editor)
   - Boot Dashboard
     - [Introduction and Local Projects](Introduction-And-Working-With-Local-Projects)

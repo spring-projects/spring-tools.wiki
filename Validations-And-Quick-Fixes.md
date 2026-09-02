@@ -10,6 +10,8 @@ Examples for those validations are:
 
 Please take a look at the preferences to see the full list of validations that the tools provide.
 
+Spring Modulith projects get two additional validations on top of that, see [[Spring Modulith Support|Spring-Modulith-Support]].
+
 ### Customize which validations you would like to see
 
 Since the validations are often related to specific styles or recommendations how to use Spring, they do not necessarily point to real problems or errors. Therefore, you can define the severity of each of these validations individually in the preferences. You can change those preferences to choose the right level for your case - or turn every validation to IGNORE if you don't want to see any those validations to appear.
