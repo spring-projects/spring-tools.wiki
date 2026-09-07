@@ -1,4 +1,4 @@
-## 2026-09-09 (5.4.0.RELEASE, incl. language servers version 2.4.0)
+## 2026-09-09 (5.4.0 RELEASE, incl. language servers version 2.4.0)
 
 #### important highlights
 
