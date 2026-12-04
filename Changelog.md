@@ -1,3 +1,95 @@
+## 2026-12-09 (5.5.0 RELEASE, incl. language servers version 2.5.0)
+
+#### important highlights
+
+* _(Spring Boot)_ **Logical Structure View:** The structure view now tracks changes against a git baseline with a diff view, can include elements from project dependencies (also for Modulith projects), shows the number of included dependencies, and offers preferences to show/hide non-Spring projects and to control package nodes and root packages. The Eclipse variant got updated to the latest structure view changes
+* _(Spring Boot)_ **AI Agent Plugins:** The Claude Code plugin became a cross-host Spring Tools agent plugin (`claude-plugins` renamed to `agent-plugins`) that also runs on GitHub Copilot and OpenCode, reports configuration file diagnostics over MCP, watches standalone projects, handles multi-module Maven workspaces properly, and comes with diagnostic explanation playbooks for all diagnostic codes
+* _(Spring Boot)_ **New Validations:** Warnings for unresolved `${...}` placeholders in `application.properties`, `application.yml` and annotation attributes, validation for `@ModelAttribute`, a preference to pick the SQL dialect used to validate native `@Query` statements, and support for Hibernate 7 set-returning functions
+* _(Spring Boot)_ **Stability & Performance:** Faster loading of property metadata, no more out-of-memory issues in the structure view git baseline tracking when many projects share one git repository, and Spring Data repositories no longer get dropped from the index for projects that are neither Maven nor Gradle
+* _(Spring Boot - Eclipse)_ **Boot Dashboard:** JMX connections now use the VM Attach API, and the Spring Cloud CLI support got removed
+
+#### updates to the Spring Tools for Eclipse distribution
+
+* updated to the latest Eclipse 2026-12 release ([new and noteworthy](https://eclipseide.org/release/noteworthy/))
+
+#### all fixes and improvements in detail
+
+* _(Spring Boot - AI Agent Plugin)_ Standalone LS (agent plugin): Gradle source folder is ignored entirely if it contains any non-`.java` file [#2118](https://github.com/spring-projects/spring-tools/issues/2118)
+* _(Spring Boot - VSCode)_ File save on large multiroot workspaces hangs the IDE [#2114](https://github.com/spring-projects/spring-tools/issues/2114)
+* _(Spring Boot - Eclipse)_ Spring Properties File content type not applied to pattern application-*.properties ignored, only exact name application-dev.properties works [#2111](https://github.com/spring-projects/spring-tools/issues/2111)
+* _(Spring Boot - VSCode)_ [structure view] disabled auto-build causes issues, needs better error handling [#2108](https://github.com/spring-projects/spring-tools/issues/2108)
+* _(Spring Boot)_ Update playbooks for Spring Cloud 2026.0 and placeholder diagnostics [#2104](https://github.com/spring-projects/spring-tools/issues/2104)
+* _(Spring Boot - AI Agent Plugin)_ Claude plugin: refreshWorkspace hook fails with "text must not be null" [#2101](https://github.com/spring-projects/spring-tools/issues/2101)
+* _(Spring Boot - Eclipse)_ can't format pom.xml files anymore [#2100](https://github.com/spring-projects/spring-tools/issues/2100)
+* _(Spring Boot)_ [structure view] remove waiting for the index as much as possible [#2098](https://github.com/spring-projects/spring-tools/issues/2098)
+* _(Spring Boot)_ small performance improvements around loading property metadata [#2097](https://github.com/spring-projects/spring-tools/issues/2097)
+* _(Spring Boot - Eclipse)_ Remove Spring Cloud CLI support [#2092](https://github.com/spring-projects/spring-tools/issues/2092)
+* _(Spring Boot - Eclipse)_ Use VM Attach API for JMX [#2090](https://github.com/spring-projects/spring-tools/issues/2090)
+* _(Spring Boot - VSCode)_ Live data not shown for Boot app launched via VSCode [#2082](https://github.com/spring-projects/spring-tools/issues/2082)
+* _(Spring Boot)_ [structure view] git baseline tracking should exclude non Spring projects [#2080](https://github.com/spring-projects/spring-tools/issues/2080)
+* _(Spring Boot)_ [structure view] show number of included dependencies [#2079](https://github.com/spring-projects/spring-tools/issues/2079)
+* _(Spring Boot)_ [structure view] add preference to show/hide non-spring projects [#2078](https://github.com/spring-projects/spring-tools/issues/2078)
+* _(Spring Boot)_ [VS Code] False positive API_VERSIONING_NOT_CONFIGURED when using MediaType.parseMediaType() with useMediaTypeParameter() [#2077](https://github.com/spring-projects/spring-tools/issues/2077)
+* _(Spring Boot - AI Agent Plugin)_ Claude Code extension chores [#2075](https://github.com/spring-projects/spring-tools/issues/2075)
+* _(Spring Boot)_ Check ${...} placeholders in @Value and other annotation attributes outside SpEL expressions [#2073](https://github.com/spring-projects/spring-tools/issues/2073)
+* _(Spring Boot)_ Warn about unresolved ${...} placeholders in application.properties and application.yml [#2062](https://github.com/spring-projects/spring-tools/issues/2062)
+* _(Spring Boot)_ Set-Returning Functions not supported (Hibernate 7) [#2059](https://github.com/spring-projects/spring-tools/issues/2059)
+* _(Spring Boot - VSCode)_ integrate feature flags [#2058](https://github.com/spring-projects/spring-tools/issues/2058)
+* _(Spring Boot)_ add validation for `@ModelAttribute` attribute (against type instead of param name) [#2054](https://github.com/spring-projects/spring-tools/issues/2054)
+* _(Spring Boot)_ WEB_ANNOTATION_NAMES triggered for ModelAttribute annotation with explicit name [#2048](https://github.com/spring-projects/spring-tools/issues/2048)
+* _(Spring Boot - AI Agent Plugin)_ Standalone language server imports only the aggregator for multi-module Maven workspaces [#2046](https://github.com/spring-projects/spring-tools/issues/2046)
+* _(Spring Boot - AI Agent Plugin)_ Rename claude-plugins to agent-plugins [#2033](https://github.com/spring-projects/spring-tools/issues/2033)
+* _(Spring Boot - AI Agent Plugin)_ Cover MCP tools with skills and plugin evaluations [#2032](https://github.com/spring-projects/spring-tools/issues/2032)
+* _(Spring Boot - AI Agent Plugin)_ Add cross-host Spring Tools plugin support [#2031](https://github.com/spring-projects/spring-tools/issues/2031)
+* _(Spring Boot - AI Agent Plugin)_ Harden plugin install, launcher and hooks; move refresh into a skill [#2030](https://github.com/spring-projects/spring-tools/issues/2030)
+* _(Spring Boot - AI Agent Plugin)_ Add diagnostic explanation playbooks for all remaining codes [#2029](https://github.com/spring-projects/spring-tools/issues/2029)
+* _(Spring Boot - AI Agent Plugin)_ Watch standalone projects and expose project locations [#2028](https://github.com/spring-projects/spring-tools/issues/2028)
+* _(Spring Boot - AI Agent Plugin)_ Report configuration file diagnostics over MCP [#2027](https://github.com/spring-projects/spring-tools/issues/2027)
+* _(Spring Boot - AI Agent Plugin)_ Fix API versioning diagnostic labels and severity [#2026](https://github.com/spring-projects/spring-tools/issues/2026)
+* _(Spring Boot - AI Agent Plugin)_ Give cron diagnostics dedicated problem type codes [#2025](https://github.com/spring-projects/spring-tools/issues/2025)
+* _(Spring Boot - AI Agent Plugin)_ Fix Spring Boot 4 test-slice diagnostic for unnecessary Spring extension [#2024](https://github.com/spring-projects/spring-tools/issues/2024)
+* _(Spring Boot - VSCode)_ Structure view baseline history fills with identical snapshots when many projects share one git repository [#2021](https://github.com/spring-projects/spring-tools/issues/2021)
+* _(Spring Boot - VSCode)_ [structure view] add option to disable package nodes for regular projects [#2020](https://github.com/spring-projects/spring-tools/issues/2020)
+* _(Spring Boot - VSCode)_ [structure view] allow elements from dependencies to show up for modulith projects [#2018](https://github.com/spring-projects/spring-tools/issues/2018)
+* _(Spring Boot - VSCode)_ [structure view] don't show root package in the tree if there is only one [#2016](https://github.com/spring-projects/spring-tools/issues/2016)
+* _(Spring Boot - VSCode)_ [structure view] show multiple root packages for regular non-modulith projects [#2015](https://github.com/spring-projects/spring-tools/issues/2015)
+* _(Spring Boot)_ replace Mockito agent usage with non-agent based version [#2014](https://github.com/spring-projects/spring-tools/issues/2014)
+* _(Spring Boot - Eclipse)_ add documentation / help to new SQL dialect override preference (in Eclipse) [#2013](https://github.com/spring-projects/spring-tools/issues/2013)
+* _(Spring Boot)_ Structure view git baseline opens one JGit Repository per project: out of memory when many projects share one git repository [#2012](https://github.com/spring-projects/spring-tools/issues/2012)
+* _(Spring Boot - VSCode)_ [structure view] current diff view implementation broken when changing grouping [#2007](https://github.com/spring-projects/spring-tools/issues/2007)
+* _(Spring Boot - VSCode)_ [structure view] index JAR files for logical structure view [#2005](https://github.com/spring-projects/spring-tools/issues/2005)
+* _(Spring Boot - VSCode)_ [structure view] include elements from dependencies into the structure view elements of a project [#2004](https://github.com/spring-projects/spring-tools/issues/2004)
+* _(Spring Boot)_ Spring Data repositories are dropped from the index when the project build is neither Maven nor Gradle (NPE in DataRepositoryAotMetadataService) [#2002](https://github.com/spring-projects/spring-tools/issues/2002)
+* _(Spring Boot)_ adjust parent process watcher to latest changes in JDT LS [#2000](https://github.com/spring-projects/spring-tools/issues/2000)
+* _(Spring Boot - AI Agent Plugin)_ [claude code] implement consistency checks for markdown-based descriptions [#1998](https://github.com/spring-projects/spring-tools/issues/1998)
+* _(Spring Boot - AI Agent Plugin)_ [claude code] update skill descriptions [#1997](https://github.com/spring-projects/spring-tools/issues/1997)
+* _(Spring Boot - AI Agent Plugin)_ [claude code] add remaining quick fixes for Claude Code [#1996](https://github.com/spring-projects/spring-tools/issues/1996)
+* _(Spring Boot - AI Agent Plugin)_ [claude code] update the existing quick fix descriptions [#1995](https://github.com/spring-projects/spring-tools/issues/1995)
+* _(Spring Boot)_ [structure view] review git tracking implementation [#1994](https://github.com/spring-projects/spring-tools/issues/1994)
+* _(Spring Boot)_ [structure view] performance and memory optimizations around the new diff and dependency scanning features [#1993](https://github.com/spring-projects/spring-tools/issues/1993)
+* _(Spring Boot - Eclipse)_ [structure view] update Eclipse variant to the latest changes for VSCode (diff view + dependency inclusion) [#1991](https://github.com/spring-projects/spring-tools/issues/1991)
+* _(Spring Boot - VSCode)_ [structure view] showing diff viewer for new files causes error [#1990](https://github.com/spring-projects/spring-tools/issues/1990)
+* _(Spring Boot - VSCode)_ [structure view] make name of stored baseline snapshots file more specific [#1989](https://github.com/spring-projects/spring-tools/issues/1989)
+* _(Spring Boot - VSCode)_ [structure view] new diff feature shows changed nodes for new projects when there is nothing new [#1987](https://github.com/spring-projects/spring-tools/issues/1987)
+* _(Spring Boot)_ reduce logging for document changes [#1982](https://github.com/spring-projects/spring-tools/issues/1982)
+* _(Spring Boot)_ Allow overriding the SQL dialect used to validate native @Query statements [#1975](https://github.com/spring-projects/spring-tools/issues/1975)
+* _(Spring Boot)_ visualize changes in the logical structure view [#1974](https://github.com/spring-projects/spring-tools/issues/1974)
+* _(Spring Boot)_ use new actuator mapping data for WebMvc.fn  router functions for live hovers [#1576](https://github.com/spring-projects/spring-tools/issues/1576)
+* _(Spring Boot - Eclipse)_ enable Spring symbols dialog shortcut outside of editor [#1422](https://github.com/spring-projects/spring-tools/issues/1422)
+
+#### contributors
+
+We'd like to thank all the contributors who worked on this release:
+
+- [@patbaumgartner](https://github.com/patbaumgartner)
+- [@nihalritgithub](https://github.com/nihalritgithub)
+- [@ramanse](https://github.com/ramanse)
+- [@belyaev-andrey](https://github.com/belyaev-andrey)
+- [@MannyLama](https://github.com/MannyLama)
+- [@seonwooj0810](https://github.com/seonwooj0810)
+- [@sorteam](https://github.com/sorteam)
+- [@viniciusmachak](https://github.com/viniciusmachak)
+
 ## 2026-09-09 (language servers version 2.4.1)
 
 #### important highlights
