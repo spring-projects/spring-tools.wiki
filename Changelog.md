@@ -76,7 +76,15 @@
 * _(Spring Boot)_ visualize changes in the logical structure view [#1974](https://github.com/spring-projects/spring-tools/issues/1974)
 * _(Spring Boot)_ use new actuator mapping data for WebMvc.fn  router functions for live hovers [#1576](https://github.com/spring-projects/spring-tools/issues/1576)
 * _(Spring Boot - Eclipse)_ enable Spring symbols dialog shortcut outside of editor [#1422](https://github.com/spring-projects/spring-tools/issues/1422)
-
+* _(Spring Boot - AI Agent Plugin)_ Align Spring tooling with the November 2026 releases [#2120](https://github.com/spring-projects/spring-tools/pull/2120)
+* _(Infrastructure)_ Make snapshot builds fork-friendly [#2107](https://github.com/spring-projects/spring-tools/pull/2107)
+* _(Spring Boot - AI Agent Plugin)_ Annotate MCP tools with read-only and write hints [#2106](https://github.com/spring-projects/spring-tools/pull/2106)
+* _(Spring Boot)_ Update language servers to Spring Boot 4.2.0 and Spring AI 2.1.0 [#2103](https://github.com/spring-projects/spring-tools/pull/2103)
+* _(Spring Boot - VSCode)_ Route AOT builds through Java tooling providers and refresh metadata lenses [#2095](https://github.com/spring-projects/spring-tools/pull/2095)
+* _(Spring Boot)_ Remove unused document copy when adapting completion edits [#2089](https://github.com/spring-projects/spring-tools/pull/2089)
+* _(Spring Boot)_ put the API version into the version path segment of live request mapping URLs [#2071](https://github.com/spring-projects/spring-tools/pull/2071)
+* _(Spring Boot)_ Adopt the vscode-gradle changes [#2057](https://github.com/spring-projects/spring-tools/pull/2057)
+* _(Spring Boot)_ AOT Refresh support for Gradle projects [#2023](https://github.com/spring-projects/spring-tools/pull/2023)
 #### contributors
 
 We'd like to thank all the contributors who worked on this release:
