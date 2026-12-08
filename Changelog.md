@@ -100,6 +100,16 @@ We'd like to thank all the contributors who worked on this release:
 - [@sorteam](https://github.com/sorteam)
 - [@viniciusmachak](https://github.com/viniciusmachak)
 
+#### known issues
+
+- (Eclipse): Upgrading an existing Spring Tools for Eclipse installation to the latest Eclipse and Spring Tools version will not upgrade the embodied JGit and EGit components to the latest version (`8.0.0`) by default. Instead, it will be updated to version `7.1.1` instead.
+This is caused by the `Maven SCM Handler for EGit` not being compatible (yet) with EGit `8.0.0` and therefore blocking that part of
+the upgrade. The solution is to uninstall the `Maven SCM Handler for EGit` manually via `About -> Installation Details -> Installed Software`, then select `Maven SCM Hanlder for EGit` and `Uninstall...`. This can be done before or after an upgrade to
+Spring Tools `5.5.0`. Once that component is uninstalled, the next `Check for Updates` will include the upgrade to EGit `8.0.0`
+again.
+
+- (Eclipse): Upgrading an existing Spring Tools for Eclipse installation to the latest Eclipse and Spring Tools version can lead to a deadlock during the restart of the IDE. In that case, kill the corresponding process and restart it.
+
 ## 2026-09-09 (language servers version 2.4.1)
 
 #### important highlights
