@@ -182,97 +182,45 @@ Additionally, the names of the profiles inside the annotation parameters will be
 
 ## Remote Applications
 
-TLDR; If an app is deployed to cloudfoundry using the STS 4 Eclipse Spring Boot Dashboard, there is an option to enable JMX at the bottom of the deployment dialog:
+Live information is scraped from actuator-enabled apps using JMX. For local apps a JMX connection is established automatically and doesn't require any special actions. For remote apps the tools cannot discover the process nor enable JMX on the remote JVM, so besides having actuator enabled (the same as for local apps) you need to:
 
-[[/images/screenshot-enable-jmx-deployment-option.png|Enable JMX Deployment Option]]
-
-Once the app is deployed. Live hovers will work automatically for that remotely deployed application.
-
-### Details
-
-Live information is scraped from actuator-enabled apps using JMX. For local apps a JMX connection can be established automatically and doesn't require any special actions to enable JMX. 
-
-However, for remote apps the tools cannot automatically discover the process nor enable JMX support on the remote JVM. So besides needing to have actuator enabled (this is the same as for local apps) there are some additional requirements for remote apps:
-
-- JMX must be explicitly enabled on the remote JVM when it is launched. This is done by setting certain system properties. 
-- The remote host and port on which the remote JMX service is running must be made accessible from the local machine somehow.
-- The Editor must be explicitly configured to know where to find the remote JMX service.
-
-There are two ways to satisfy these additional requirements. An easy automatic way (this only works for apps deployed directly from the workspace to cloudfoundry); and a more involved, manual way.
-
-### Automatic: App Deployed from Boot Dashboard
-
-When deploying an app to Cloudfoundry there is an option near the bottom of the Deployment Dialog where you can enable JMX.
-
-What happens under the hood:
-
-- JMX is enabled on the deployed application by setting additional system properties via the `JAVA_OPTS` environment variable.
-- When the app has fully started a local SSH tunnel is created, proxying the JMX service on a local port.
-- The editor is configured with a JMX url pointing to that local port.
-
-This makes live hover information work for the remote application.
-
-Note: You can find the exact and full url for the local tunnel proxy in the property page for the deployed app in the Boot Dashboard. To access this page, right click the deployed app node and select the 'Show Properties' action. 
-
-[[/images/cf-app-show-properties.png|Show Properties Action]]
-
-On the property page you can then find a property called 'JMX URL'. 
-
-[[/images/jmx-ssh-properties.png|JMX SSH Tunnel Properties]]
-
-You can copy this url into your clipboard and then use it, for example to connect `jconsole` to your remote app and inspect it. This process should also work for any other tool that works over JMX.
-
-### Manual
-
-You can also set this up manually. This may, for example, be necessary if you don't deploy your application directly from the workspace but use a CI/CD pipeline for deployment. Here we explain the process for an app deployed to Cloudfoundry, but in principle this process can also be adapted to any actuator-enabled spring-boot app, running anywhere.
+- enable JMX explicitly on the remote JVM when it is launched, by setting certain system properties
+- make the remote host and port of the JMX service accessible from your local machine (e.g. via a tunnel)
+- configure the editor so it knows where to find the remote JMX service
 
 **Step 1:** Enabling JMX.
 
-This can be accomplished by adding system properties via the `JAVA_OPTS` environment variable. For example you could add this to your cf `manifest.yml`:
+Add these system properties to the JVM arguments of the remote app (for example via the `JAVA_OPTS` environment variable):
 
 ```
-env:
-  JAVA_OPTS: > 
-    -Dcom.sun.management.jmxremote.ssl=false
-    -Dcom.sun.management.jmxremote.authenticate=false 
-    -Dcom.sun.management.jmxremote.port=33333 
-    -Dcom.sun.management.jmxremote.rmi.port=33333 
-    -Djava.rmi.server.hostname=localhost 
-    -Dcom.sun.management.jmxremote.local.only=false
-
+-Dcom.sun.management.jmxremote.ssl=false
+-Dcom.sun.management.jmxremote.authenticate=false
+-Dcom.sun.management.jmxremote.port=33333
+-Dcom.sun.management.jmxremote.rmi.port=33333
+-Djava.rmi.server.hostname=localhost
+-Dcom.sun.management.jmxremote.local.only=false
 ```
 
-**Step 2:** Creating an SSH tunnel
+**Step 2:** Make the JMX port reachable locally
 
-You can use the CF CLI to create a tunnel to the deployed app. For example:
+Create a tunnel (for example an SSH tunnel) so that the remote JMX port is available on your local machine, using the same port number locally and remotely (33333 in the example). Due to some JMX implementation details, you *must* use identical local and remote port numbers.
 
-```
-$ cf ssh my-app-name -L 33333:localhost:33333
-```
+You can verify the tunnel by connecting to the remote JVM with `jconsole localhost:33333`.
 
-This will create an SSH session and open a bash prompt connected to the remote app. As long as this session is left open, JMX for that app can now be accessed on the local port (33333 in the example).
+**Step 3:** Configure the editor
 
-Note: Due to some JMX implementation details, you *must* use the same local and remote port numbers (both are 33333 in the example). If you attempt to change the local port without also changing the remote port to the same number, then it will not be possible to establish a JMX connection over the resulting SSH tunnel.
-
-You can verify your tunnel is setup correctly by attempting to connect to the remote JVM with `jconsole` using this command `jconsole localhost:33333`.
-
-**Step 3**: Configure the Editor
-
-The final step differs slightly depending on the Editor you are using (Eclipse / Vscode / Atom). But each of the editors are configured by pasting an identical json snippet into a specific setting. The snippet should look something like the following:
+Paste a JSON snippet like this into the remote apps setting:
 
 ```
 [
     {
         "jmxurl" : "service:jmx:rmi://localhost:33333/jndi/rmi://localhost:33333/jmxrmi",
-        "host" : "my-app-host-for-http.cfapps.io"
+        "host" : "my-app-host-for-http.example.com"
     }
 ]
 ```
 
-Note that the snippet is a json *list*, so you can configure more than one remote app at the same time.
+The snippet is a JSON *list*, so you can configure more than one remote app at the same time.
 
-For *Eclipse*, paste this snippet into *Preferences >> Language Servers >> Spring Language Servers >> Spring Boot Language Server >> Remote Boot Apps*.
-
-For *Vscode*, enter it as the value for the configuration key `boot-java.remote-apps` (in either user or workspace settings).
-
-For *Atom*, enter it as the value in Atom's `Config` JSON for property `"remote-apps"` inside the object value of `"boot-java"` property
+- **Visual Studio Code / Cursor / Theia:** set it as the value of the configuration key `boot-java.remote-apps` (in user or workspace settings).
+- **Eclipse:** paste it into *Preferences >> Language Servers >> Spring Language Servers >> Spring Boot Language Server >> Remote Boot Apps*.

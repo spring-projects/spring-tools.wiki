@@ -47,12 +47,6 @@ For the reference, the feature IDs are:
 * `org.springframework.ide.eclipse.boot.dash.feature`
 * `org.springframework.ide.eclipse.xml.namespaces.feature`
 
-There are some additional features provided as part of the update site that you can install if you would like to use them:
-
-* `org.springframework.tooling.cloudfoundry.manifest.ls.feature`: providing editor support for CloudFoundry Manifest files
-* `org.springframework.tooling.bosh.ls.feature`: providing editor support for CloudFoundry BOSH config files
-* `org.springframework.tooling.concourse.ls.feature`: prodiving editor support for Concourse CI config files
-
 In addition, there are specific p2 repositories for specific versions of Eclipse, in case you don't use the latest Eclipse release:
 
   * Eclipse 4.41: https://cdn.spring.io/spring-tools/release/update/e4.41/
@@ -80,7 +74,7 @@ This language server itself is written in Java and requires a JRE to run. In mos
 
 In case the tooling can't identify those JREs, it looks in these places and uses the first `java` executable found to run this process:
 
-- the location configured via `${language-server-name}.ls.java.home`settings. Where `${language-server-name}` is one of `spring-boot`, `concourse`, `cloudfoundry-manifest` or `bosh`. This setting is specific fora  particular language server and only affects how that server launches. 
+- the location configured via `${language-server-name}.ls.java.home`settings. Where `${language-server-name}` is `spring-boot`. This setting only affects how the Spring Boot language server launches. 
 - the location in `JAVA_HOME` environment variable
 - a `java` executable in the `PATH`
 

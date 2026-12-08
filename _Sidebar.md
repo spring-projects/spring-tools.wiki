@@ -1,8 +1,8 @@
-* [Installation (latest release + snapshots)](https://github.com/spring-projects/spring-tools/wiki/Installation)
+* [Installation (latest release + snapshots)](Installation)
   - [Previous Releases Eclipse](Previous-Versions)
   - [Current VSCode Releases](Current-VSCode-Releases)
   - [Previous VSCode Releases](VSCode-Extensions-Downloads)
-* [Leyden AOT Cache](Leyden-AOT-Cache-Usage-and-Configuration)
+* [Leyden AOT Cache](Leyden-AOT-Cache-Usage-And-Configuration)
 * User Guide
   - Getting Started
     - [Create New Spring Boot Projects](Create-New-Spring-Boot-Projects)
@@ -18,14 +18,12 @@
   - [Spring Modulith Support](Spring-Modulith-Support)
   - [Boot Properties Editor](Boot-Properties-Editor)
   - Boot Dashboard
-    - [Introduction and Local Projects](Introduction-And-Working-With-Local-Projects)
+    - [Boot Dashboard (Eclipse)](Boot-Dashboard)
     - [Working with Docker](Working-With-Projects-On-Docker)
-    - [Working with Cloud Foundry](Working-With-Projects-On-Cloud-Foundry)
-  - [Other Editors](Other-Editors)
   - [Custom VM args](Custom-VM-Args)
 * [FAQ](FAQ)
-* [Changelog](https://github.com/spring-projects/spring-tools/wiki/Changelog)
-* [Known Limitations & Issues](https://github.com/spring-projects/spring-tools/wiki/Known-Limitations-&-Issues)
+* [Changelog](Changelog)
+* [Known Limitations & Issues](Known-Limitations-&-Issues)
 * [Report an Issue](https://github.com/spring-projects/spring-tools/issues)
 * Developer Manual
   - [Overview](Developer-Manual-Overview)
