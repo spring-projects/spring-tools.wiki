@@ -24,9 +24,6 @@ Since Spring Tools version 5 is the direct successor, we will not ship updates f
 
 ## FAQ (prior to Spring Tools 5)
 
-### What will happen to the old STS 3.9.x tooling?
-_[Updated]_ We will continue to ship updates for STS 3.9.x as a full distribution until mid of 2020 and will update the distribution to the upcoming Eclipse releases (2020-03 and 2020-06). In case you still need important parts of the old tooling in Eclipse that haven’t been supported in Spring Tools for Eclipse, you will be able to install those parts as add-on features into the Spring Tools Eclipse distribution and those parts will continue to receive maintenance updates until mid of 2020. After mid of 2020, the old STS 3.9.x tooling will receive no maintenance updates anymore.
-
 ### Are the Spring Tools ready for the latest Spring Boot and Spring Framework versions?
 Yes, the Spring Tools are ready for usage with the latest Spring Boot versions as well as the latest Spring Framework versions.
 

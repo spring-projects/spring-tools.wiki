@@ -48,7 +48,7 @@ The more microservice projects you have in your workspace, the more likely it is
 
 ## Running Multiple Instances of the Same Local App
 
-Since STS 3.7.3 the Boot Dashboard supports multiple launch configurations per project. If a project has more than one associated launch config, then they will automatically show up as children of the project's node in the tree.
+The Boot Dashboard supports multiple launch configurations per project. If a project has more than one associated launch config, then they will automatically show up as children of the project's node in the tree.
 
 [[/images/boot-dash-multiple-launches.png|Boot Dash Multiple Launches]]
 

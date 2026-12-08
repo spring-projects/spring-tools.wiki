@@ -22,9 +22,6 @@
     - [Working with Docker](Working-With-Projects-On-Docker)
     - [Working with Cloud Foundry](Working-With-Projects-On-Cloud-Foundry)
   - [Other Editors](Other-Editors)
-  - STS3
-    - [STS3 features in Spring Tools](STS3-Features)
-    - [migrate STS3 workspaces to Spring Tools](STS3-Migration)
   - [Custom VM args](Custom-VM-Args)
 * [FAQ](FAQ)
 * [Changelog](https://github.com/spring-projects/spring-tools/wiki/Changelog)
