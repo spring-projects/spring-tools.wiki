@@ -36,7 +36,7 @@ Multiple arguments are separated by commas:
 
 Further options are in *Preferences > Language Servers > Spring Language Servers > Spring Boot Language Server*.
 
-### Feature flags _(VS Code)_
+### Feature flags _(VS Code)_ [[/images/new.svg]]
 
 Individual features of the language server can be switched off with the `boot-java.feature-flags` setting. It maps a feature id to `true` (on) or `false` (off):
 

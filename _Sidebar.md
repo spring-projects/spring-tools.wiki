@@ -8,23 +8,23 @@
     - [Create New Spring Boot Projects](Create-New-Spring-Boot-Projects)
     - [Add Spring Boot Starters to Projects (Eclipse)](Add-Spring-Boot-Starters-To-Projects)
   - Coding
-    - [Navigation](Navigation)
+    - [Navigation](Navigation) [[/images/new.svg]]
     - [Content Assist](Content-Assist)
     - [Boot Properties Editor](Boot-Properties-Editor)
-    - [Validations and Quick Fixes](Validations-And-Quick-Fixes)
+    - [Validations and Quick Fixes](Validations-And-Quick-Fixes) [[/images/new.svg]]
     - [Version Validation](Version-Validation)
     - [Upgrade Support](Upgrade-Support)
-    - [Data and SQL Support](Data-And-SQL-Support)
-    - [Web Support](Web-Support)
+    - [Data and SQL Support](Data-And-SQL-Support) [[/images/new.svg]]
+    - [Web Support](Web-Support) [[/images/new.svg]]
     - [Spring Modulith Support](Spring-Modulith-Support)
-    - [Logical Structure View](Logical-Structure-View)
+    - [Logical Structure View](Logical-Structure-View) [[/images/new.svg]]
   - Running and Inspecting
-    - [Live Application Information](Live-Application-Information)
+    - [Live Application Information](Live-Application-Information) [[/images/new.svg]]
     - [Boot Dashboard (Eclipse)](Boot-Dashboard)
     - [Working with Docker (Eclipse)](Working-With-Projects-On-Docker)
-  - [AI Agent Support](AI-Agent-Support)
+  - [AI Agent Support](AI-Agent-Support) [[/images/new.svg]]
   - Configuration
-    - [Language Server Configuration](Custom-VM-Args)
+    - [Language Server Configuration](Custom-VM-Args) [[/images/new.svg]]
     - [Leyden AOT Cache](Leyden-AOT-Cache-Usage-And-Configuration)
 * [FAQ](FAQ)
 * [Changelog](Changelog)

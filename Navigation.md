@@ -9,7 +9,7 @@ Navigate to Spring-specific elements of your source code: beans, request mapping
 - **VS Code, Cursor, Theia:** `Cmd/Ctrl-Shift-O` (symbols in file), `Cmd/Ctrl-T` (symbols in workspace)
 - **Eclipse:** `Cmd/Ctrl-6`; press it again to switch the scope from workspace to project to file
 
-In Eclipse the Spring symbols dialog can also be opened outside of an editor.
+[[/images/new.svg]] In Eclipse the Spring symbols dialog can also be opened outside of an editor.
 
 ### Symbol prefixes
 

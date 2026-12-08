@@ -16,7 +16,7 @@ The tools analyze your project's classpath and index any [Spring Boot configurat
 
 ### Validation
 
-Reports unknown and deprecated properties, type mismatches, duplicate keys, syntax errors and `${...}` placeholder problems (including unresolved placeholders). The severity of each check can be configured, see [Validations and Quick Fixes](Validations-And-Quick-Fixes#customizing-severities).
+Reports unknown and deprecated properties, type mismatches, duplicate keys, syntax errors and `${...}` placeholder problems (including [[/images/new.svg]] unresolved placeholders). The severity of each check can be configured, see [Validations and Quick Fixes](Validations-And-Quick-Fixes#customizing-severities).
 
 <!-- TODO screenshot (VS Code): validation in application.yml -->
 

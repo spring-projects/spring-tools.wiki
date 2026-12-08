@@ -7,7 +7,7 @@ The Logical Structure view shows the components of a Spring Boot project grouped
 ### Opening the view
 
 - **VS Code, Cursor, Theia:** the **Logical Structure** section of the Explorer.
-- **Eclipse:** **Window > Show View > Spring > Logical Structure**.
+- **Eclipse:** ([[/images/new.svg]] updated to the same features as VS Code) **Window > Show View > Spring > Logical Structure**.
 
 Selecting a node opens the corresponding source code. For [Spring Modulith](Spring-Modulith-Support) projects the application modules form the top level of the tree.
 
@@ -15,16 +15,16 @@ Selecting a node opens the corresponding source code. For [Spring Modulith](Spri
 
 - Types are grouped by stereotype below the root package(s) of the project. A single root package gets no node of its own; if there are several, each gets one.
 - **Select Groups to Show/Hide** chooses which stereotype groups are displayed.
-- Projects that are not Spring projects are hidden by default (`boot-java.structure.show-non-spring-projects`).
-- `boot-java.structure.package-nodes` switches off the package nodes (not applied to Modulith projects).
+- [[/images/new.svg]] Projects that are not Spring projects are hidden by default (`boot-java.structure.show-non-spring-projects`).
+- [[/images/new.svg]] `boot-java.structure.package-nodes` switches off the package nodes (not applied to Modulith projects).
 
-### Including dependencies
+### Including dependencies [[/images/new.svg]]
 
 **Select Dependencies to Include** adds the elements of selected dependencies to a project's tree: workspace projects and JAR dependencies (identified by group and artifact id). Their elements appear as if they were part of the project, and the view shows how many dependencies are included.
 
 Including dependencies and showing changes are mutually exclusive; turning one on turns the other off.
 
-### Tracking changes
+### Tracking changes [[/images/new.svg]]
 
 The view can compare the current structure with a baseline, typically the state of your last git commit.
 

@@ -20,9 +20,11 @@ The language server can expose an MCP server (streamable HTTP, path `/mcp`) that
 - **VS Code, Cursor, Theia:** set `boot-java.ai.mcp-server-enabled` to `true` (default port 50627, `boot-java.ai.mcp-server-port`) and restart the language server. Add `http://localhost:50627/mcp` as an MCP server in your AI assistant.
 - **Eclipse:** enable the embedded MCP server under **Preferences > Spring > AI**. The server is then registered automatically with GitHub Copilot for Eclipse.
 
-### Agent plugin
+### Agent plugin [[/images/new.svg]]
 
 The plugin bundles MCP tools, skills, hooks and a reviewer subagent. It uses a standalone language server that works without the Java language server of an editor and finds your Maven and Gradle projects itself.
+
+[[/images/new.svg]] The plugin is now cross-host: besides Claude Code it runs on GitHub Copilot and OpenCode. It reports configuration file diagnostics (properties and YAML), watches standalone projects, handles multi-module Maven workspaces and ships explanation playbooks for all diagnostic codes.
 
 Requirements: Java 21+, Node.js 22+, and a Maven or Gradle project.
 

@@ -8,8 +8,8 @@ Support for Spring Data repositories and for query languages embedded in Java co
 
 - **JPQL, HQL and native SQL** in `@Query` annotations get syntax highlighting (`boot-java.embedded-syntax-highlighting`) and syntax validation (error codes `JPQL_SYNTAX`, `HQL_SYNTAX`, `SQL_SYNTAX`). JPQL support can be switched off with `boot-java.jpql`.
 - **JDBC** `@Query` annotations support SQL highlighting, validation and multi-line formatting.
-- **Native query dialect:** the SQL dialect used for validation is detected from the JDBC drivers on the classpath. Override it per Java package (`mysql`, `postgresql` or `auto`) with `spring-boot.ls.problem-parameters.data-query.sql-dialect-overrides`, for example `{ "com.example.reports": "postgresql" }`; subpackages inherit the setting of the nearest parent package. In Eclipse the setting is in the "Data Queries" category of **Preferences > Spring > Validation**. A quick fix on SQL syntax errors sets the dialect for the package.
-- Hibernate 7 set-returning functions are supported.
+- [[/images/new.svg]] **Native query dialect:** the SQL dialect used for validation is detected from the JDBC drivers on the classpath. Override it per Java package (`mysql`, `postgresql` or `auto`) with `spring-boot.ls.problem-parameters.data-query.sql-dialect-overrides`, for example `{ "com.example.reports": "postgresql" }`; subpackages inherit the setting of the nearest parent package. In Eclipse the setting is in the "Data Queries" category of **Preferences > Spring > Validation**. A quick fix on SQL syntax errors sets the dialect for the package.
+- [[/images/new.svg]] Hibernate 7 set-returning functions are supported.
 
 The category can be switched off in the [validation settings](Validations-And-Quick-Fixes) ("Data Queries").
 
@@ -19,7 +19,7 @@ For Spring Data repository query methods the tooling shows what Spring Data AOT 
 
 - the **generated query** for methods without `@Query`
 - **Go To Implementation** to jump to the AOT-generated implementation
-- **Refresh AOT Metadata** to regenerate it after changes (if no metadata exists yet, the lens **Show AOT-generated Implementation, Query, etc...** creates it)
+- **Refresh AOT Metadata** to regenerate it after changes, [[/images/new.svg]] also for Gradle projects (if no metadata exists yet, the lens **Show AOT-generated Implementation, Query, etc...** creates it)
 
 A quick fix, **Add `@Query`**, turns the generated query into an explicit annotation. With `boot-java.code-action.data-query-multiline` the query is generated as a Java text block with a multi-line layout. The **Convert query to text block** code action converts existing queries.
 

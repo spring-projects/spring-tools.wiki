@@ -10,12 +10,12 @@ Each category can be switched `ON`, `OFF` or (for the Boot version specific ones
 
 | Category | Examples |
 |---|---|
-| Boot 2.x / 3.x / 4.x best practices | field injection instead of constructor injection, unnecessary `@Autowired` or `@Repository`, precise mapping and scope annotations, missing `@Configuration`, `@Controller` + `@ResponseBody` instead of `@RestController`, `WebSecurityConfigurerAdapter` removal, unsupported Boot 3 types, Bean Registrar usage, [API versioning](Web-Support#api-versioning) problems, string-based Spring Data property references |
+| Boot 2.x / 3.x / 4.x best practices | field injection instead of constructor injection, unnecessary `@Autowired` or `@Repository`, precise mapping and scope annotations, [[/images/new.svg]] unnecessary `@ModelAttribute` names, missing `@Configuration`, `@Controller` + `@ResponseBody` instead of `@RestController`, `WebSecurityConfigurerAdapter` removal, unsupported Boot 3 types, Bean Registrar usage, [API versioning](Web-Support#api-versioning) problems, string-based Spring Data property references |
 | AOT optimizations (off by default) | beans without precise type, beans ignored in AOT processing |
-| Property and YAML config files | unknown or deprecated properties, type mismatches, duplicate keys, placeholder syntax and unresolved `${...}` placeholders (also in annotation attributes) |
+| Property and YAML config files | unknown or deprecated properties, type mismatches, duplicate keys, placeholder syntax, [[/images/new.svg]] unresolved `${...}` placeholders (also in annotation attributes, `IGNORE` by default) |
 | SpEL expressions | syntax errors in `@Value` and other SpEL expressions |
 | Versions and support ranges | see [Version Validation](Version-Validation) |
-| [Data queries](Data-And-SQL-Support) | JPQL, HQL and SQL syntax in `@Query` |
+| [Data queries](Data-And-SQL-Support) | JPQL, HQL and SQL syntax in `@Query`, [[/images/new.svg]] configurable SQL dialect |
 | Cron expressions | syntax and field errors |
 | Spring AI | `@Tool`, `@McpTool` etc. without a description or with a too short one |
 | [Spring Modulith](Spring-Modulith-Support) | restricted type references, `@ApplicationModuleListener` suggestions |

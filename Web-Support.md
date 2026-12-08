@@ -4,7 +4,7 @@ Tooling for Spring MVC and Spring WebFlux applications, covering both programmin
 
 ### Request mappings
 
-Request mappings from `@RequestMapping` and friends, from WebMvc.fn router functions and from WebFlux functional routes are indexed and available as symbols (`@/` in [Navigation](Navigation)). For running apps the mappings are shown as [live hovers](Live-Application-Information#live-request-mappings), including WebMvc.fn functions, and `//` opens an endpoint of a running app in the browser.
+Request mappings from `@RequestMapping` and friends, from WebMvc.fn router functions and from WebFlux functional routes are indexed and available as symbols (`@/` in [Navigation](Navigation)). For running apps the mappings are shown as [live hovers](Live-Application-Information#live-request-mappings) ([[/images/new.svg]] including WebMvc.fn functions), and `//` opens an endpoint of a running app in the browser.
 
 ### Functional endpoints (WebFlux and WebMvc.fn)
 
@@ -30,6 +30,8 @@ For Spring Framework 7 / Spring Boot 4 API versioning, the tools validate the ve
 - `API_VERSIONING_NOT_CONFIGURED`: versions are used in mappings but versioning is not configured
 - `API_VERSION_SYNTAX_ERROR`: a version that cannot be parsed
 - the path segment strategy combined with other strategies, or a strategy configured more than once
+
+[[/images/new.svg]] Live request mapping URLs of versioned endpoints contain the API version in the version path segment.
 
 Quick fixes add the missing versioning configuration. Severities can be changed in the "Boot 4.x" validation category, see [Validations and Quick Fixes](Validations-And-Quick-Fixes).
 

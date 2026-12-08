@@ -35,6 +35,7 @@ Live Request Mappings information is displayed for a running Spring Boot applica
 Hovering over such place in the source code displays Live Request Mapping information hover which shows the following:
 - List of Live Request Mapping URLs defined by the Request Mapping definitions (hyper-links)
 - Process information from which Live Request Mappings data has been fetched from
+- [[/images/new.svg]] for versioned endpoints (API versioning), the API version in the version path segment of the URL
 
 Code Lens is displayed on a dedicated line right above the green highlight in the source code. The Live Request Mapping URLs are displayed in a single line. Clicking on a URL opens this URL in the browser.
 

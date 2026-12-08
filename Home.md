@@ -29,7 +29,7 @@ Get started on the [Installation](Installation) page.
 | [Boot Dashboard](Boot-Dashboard) | Run, debug and manage Spring Boot apps | via the Spring Boot Dashboard extension | yes |
 | [Create New Spring Boot Projects](Create-New-Spring-Boot-Projects) | Project creation based on start.spring.io | yes | yes |
 
-Features that exist in only one environment are marked in the corresponding pages.
+Features that exist in only one environment are marked in the corresponding pages. [[/images/new.svg]] marks features that are new in the current release (5.5.0), in the sidebar and in the sections of the pages.
 
 ### More
 
