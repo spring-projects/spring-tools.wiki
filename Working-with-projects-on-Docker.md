@@ -1,16 +1,16 @@
-# Working with docker in the boot dashboard
+# Working with Docker in the Boot Dashboard _(Eclipse only)_
 
-Spring Boot 2.3 introduced direct support for creating OCI container images when building Spring Boot projects. This support is now integrated in the Spring Boot Dashboard in the Spring Tools for Eclipse.
+The Boot Dashboard of the Spring Tools for Eclipse can build OCI container images of your Spring Boot projects (using the Spring Boot image support) and run them on Docker.
 
 ### Creating a docker target
 
-The central piece of the integration is a new target type in the Spring Boot Dashboard in the Spring Tools for Eclipse. This well-known dashboard for all your Spring Boot projects now integrates with Docker. Therefore you can create a new Docker target section the dashboard by specifying the path to the Docker daemon.
+Create a Docker target section in the dashboard by specifying the path to the Docker daemon.
 
 [[/images/docker-create-target.png|Add a new Docker target]]
 
 ### Creating images and running them
 
-Once created (assuming you have Docker running on your machine), you can easily drag&drop your workspace projects onto that docker target. In case the projects use Spring Boot 2.3 (or higher), this drag&drop operation initiates a build of the project with the goal to create a container image using the Spring Boot support for creating OCI container images. The output of that build appears in a console, so that you can see exactly what is going on as part of the build.
+Once created (assuming you have Docker running on your machine), you can easily drag&drop your workspace projects onto that docker target. For Spring Boot 2.3 or higher, this drag&drop operation initiates a build of the project with the goal to create a container image using the Spring Boot support for creating OCI container images. The output of that build appears in a console, so that you can see exactly what is going on as part of the build.
 
 By default, the initiated build uses the Maven wrapper that is included in the project to execute the build.
 
@@ -24,7 +24,7 @@ The usual actions of the boot dashboard work for those apps running in a contain
 
 Restarting the container restarts the existing container. Restarting an application causes the boot dashboard to re-run the build and create a new image, followed by a new container that runs that new image. _Side note: The image creation inside of the build process is smart enough to re-use existing layers and build only the necessary pieces of the container image._
 
-#### Custom build commands _(new in 4.9.0)_
+#### Custom build commands
 
 In case your project does not contain a Maven wrapper or you use a custom way to build a container image for your project, you can tell the IDE to execute that custom build instead of invoking the Maven wrapper. In order to do that, add a command line script to your project called `sts-docker-build.sh` that executes the build and produces the container image. For example, the script could look like:
 
@@ -35,7 +35,7 @@ In case your project does not contain a Maven wrapper or you use a custom way to
 
 In case such a file exists in your project, the drag&drop operation to build and run a container image of your project on docker will use that script instead of the default built-in command.
 
-#### default build and run commands _(new in 4.9.0)_
+#### default build and run commands
 
 The Spring Tools execute specific commands by default in order to create an image for the project and then run that image in a container using docker. In order to tell you what the tooling does under the hood, the commands are displayed in the log output when executing them. That way you can see what is being executed and create a custom script (see previous section) if those default commands are not what you would like to use.
 

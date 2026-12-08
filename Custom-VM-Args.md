@@ -1,26 +1,54 @@
-## Passing specific VM arguments to the language server process
+## Language Server Configuration
+
+The Spring Boot language server runs as a separate JVM process next to your editor. Usually no configuration is needed, but you can tune it for large workspaces, to analyze problems, or to switch off individual features.
+
+### Visual Studio Code, Cursor, Theia
+
+Settings (search for "spring-boot.ls" in the settings UI or edit `settings.json`):
+
+| Setting | Purpose |
+|---|---|
+| `spring-boot.ls.java.heap` | Max heap (`-Xmx`) of the language server, e.g. `2G` |
+| `spring-boot.ls.java.vmargs` | Additional JVM arguments, as a list |
+| `spring-boot.ls.java.home` | JDK used to launch the language server |
+| `spring-boot.ls.logfile`, `spring-boot.ls.logLevel` | Log file and log level |
+| `spring-boot.ls.cds.enabled` | JDK 25 AOT cache for faster startup, see [Leyden AOT Cache](Leyden-AOT-Cache-Usage-And-Configuration) |
+
+```json
+"spring-boot.ls.java.vmargs": [
+    "-Xmx1G"
+]
+```
 
 ### Eclipse
 
-When using the Spring Tools on top of Eclipse, you can now specify and pass custom VM arguments to the language server process. In order to do that, add an additional system property at the end of your `eclipse.ini` or `SpringToolSuite4.ini` file. For example:
-
-`-Dboot.ls.custom.vmargs=-Xmx3G` to pass the argument `-Xmx3G` to the language server process.
-
-You can also specify more than one argument, for example:
-
-`-Dboot.ls.custom.vmargs=-Xmx3048m,-Xdebug,-Xrunjdwp:server=y,transport=dt_socket,address=4000,suspend=n`
-
-This sets the max heap size to 3048m and various debug options.
-
-Usually you don't need to specify any VM arguments for that language server process, but it opens up a lot of possibilities for analyzing and debugging issues - or to change the settings in case that is needed for other reasons.
-
-### Visual Studio Code
-
-You can do the same in Visual Studio Code. Open the `Settings` in VSCode, navigate to the `Extensions -> Boot-Java Configuration -> Spring Boot-ls-java-vmargs` setting, there you can configure JVM args for the language server process. If you open the `settings.json` file, you can add an array for JVM args like:
+Add a system property at the end of the `.ini` file of your installation (e.g. `eclipse.ini`):
 
 ```
-    "spring-boot.ls.java.vmargs": [
-        "-Xmx1G"
-    ]
+-Dboot.ls.custom.vmargs=-Xmx3G
 ```
 
+Multiple arguments are separated by commas:
+
+```
+-Dboot.ls.custom.vmargs=-Xmx3048m,-Xdebug,-Xrunjdwp:server=y,transport=dt_socket,address=4000,suspend=n
+```
+
+Further options are in *Preferences > Language Servers > Spring Language Servers > Spring Boot Language Server*.
+
+### Feature flags _(VS Code)_
+
+Individual features of the language server can be switched off with the `boot-java.feature-flags` setting. It maps a feature id to `true` (on) or `false` (off):
+
+```json
+"boot-java.feature-flags": {
+    "value-property-completion": false,
+    "bean-name-navigation": false
+}
+```
+
+- A feature is only switched off if its id is set to `false`. Missing or unknown ids leave the feature on.
+- Changes apply without restarting the language server.
+- Flags only switch features off. Dedicated settings, for example for code lenses, still apply on top of them.
+- Flags exist for completions, navigation, quick fixes, code lenses, highlights, inlay hints, syntax highlighting, symbols, and the properties and YAML file support. The full list of ids is in [FEATURE_FLAGS.md](https://github.com/spring-projects/spring-tools/blob/main/headless-services/spring-boot-language-server/FEATURE_FLAGS.md).
+- Eclipse does not support feature flags yet, so all features stay on there.

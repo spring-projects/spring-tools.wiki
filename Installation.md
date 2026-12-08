@@ -70,7 +70,7 @@ There, you can also find the latest snapshot builds as full distribution builds 
 
 The Spring Tools contain an isolated component that runs in a separate process and provides most of the services that the Spring Tools add to their environment. This separate process is a so-called "language server", it uses the Language Server Protocol to communicate with the surrounding editors and IDEs.
 
-This language server itself is written in Java and requires a JRE to run. In most cases, the JRE to run this separate process will be the same JRE that is used to either run the IDE (for the Eclipse case) or the JRE that is used to run the Java language server from the Java Language Tooling Extension (in the VSCode case).
+This language server itself is written in Java and requires Java 21 or newer to run. In most cases, the JRE to run this separate process will be the same JRE that is used to either run the IDE (for the Eclipse case) or the JRE that is used to run the Java language server from the Java Language Tooling Extension (in the VSCode case).
 
 In case the tooling can't identify those JREs, it looks in these places and uses the first `java` executable found to run this process:
 

@@ -1,95 +1,29 @@
-The Spring Tools can connect to running Spring processes to visualize internal information of those running Spring processes inline with your source code. This allows you to see, for example, which beans have bean created at runtime, how they are wired, and more.
+## Live Application Information
 
-The Spring Tools shows hints by highlighting sections of source code with a light green background. Hovering over the highlights with the mouse pointer, data from the running app is displayed in a popup.
+Spring Tools can connect to running Spring processes and show their runtime data inline with your source code, for example which beans were created, how they are wired, and which conditions matched.
 
-For some types of information, Spring Tools may also show a 'quick summary' as a codelens. Codelenses are supported in Eclipse, VS Code and Theia. For Eclipse this has to be enabled via *Preferences >> Language Servers >> Spring Language Servers >> Spring Boot Language Server*.
+Source code that has live data is highlighted with a light green background. Hovering over it shows the data from the running app. For some information a quick summary is also shown as a code lens (VS Code setting `boot-java.highlight-codelens.on`; in Eclipse enable it under *Preferences > Language Servers > Spring Language Servers > Spring Boot Language Server*). If several instances of the app run on your machine, the data of all of them is shown.
 
-If there are multiple instances of the app running on your machine, the live data from all those instances will show up in the hover information.
+<!-- TODO screenshot (VS Code): live hover on a bean -->
 
-[[/images/screenshot-live-hovers.png|live data from running apps as hover on source code]]
+### Requirements
 
-## Application Requirements for Spring Boot projects
+Live data is read from [Spring Boot Actuator](https://docs.spring.io/spring-boot/docs/current/reference/html/actuator.html) endpoints via JMX. Your app needs the `spring-boot-starter-actuator` dependency and JMX must be enabled with `-Dspring.jmx.enabled=true`.
 
-Live information is scraped from running apps using JMX to connect to [Spring Boot Actuator Endpoints](https://docs.spring.io/spring-boot/docs/current/reference/html/production-ready-endpoints.html). This means that `spring-boot-actuator` must be added as a dependency to your application and enabled. The easiest way to accomplish this is to add the `spring-boot-actuator-starter` dependency to your application's `pom.xml` or `build.gradle` as explained [here](https://docs.spring.io/spring-boot/docs/current/reference/html/production-ready-enabling.html).
+- **VS Code, Cursor, Theia:** when you launch the app from the editor (Java launch or Boot Dashboard extension), the JMX arguments are added and the process is connected automatically. This can be switched off with `boot-java.live-information.automatic-connection.on`. For other launch types add `"vmArgs": "-Dspring.jmx.enabled=true"` to `launch.json`.
+- **Eclipse:** Spring Boot launch configurations and the Boot Dashboard enable JMX automatically.
+- **Non-Boot Spring apps (Spring 4.3+):** start them with `-Dspring.liveBeansView.mbeanDomain` (for Tomcat, set it in the server's launch configuration). Only bean definitions and wiring are shown for such apps.
 
-### Spring Boot 2.2 and beyond
+### Managing live data connections
 
-The JMX versions of the actuator endpoints (which the tooling uses under the hood to retrieve live data from the running applications) is not enabled by default anymore since Spring Boot 2.2. In order to allow Spring Tools to continue to visualize live data from the running applications, you need to start the boot app with `-Dspring.jmx.enabled=true` in order to activate the JMX endpoints.
+You can connect, refresh and disconnect processes explicitly. Apps launched from the editor are connected automatically.
 
-__Eclipse:__ the Eclipse-based distributions of the Spring Tools provide specific launch configurations when running Spring Boot apps that enable this setting automatically. So when starting your Spring Boot app from within Eclipse using a Spring Boot launch config, you don't need to do anything manually.
+- **VS Code, Cursor, Theia:** run **Show/Refresh/Hide Live Data from Spring Boot Processes** from the command palette (`Cmd/Ctrl-Shift-P`). By default only Spring Boot processes are listed; `boot-java.live-information.all-local-java-processes` shows all local JVMs. The commands **Show/Hide/Refresh Live Data from launched Spring Boot App** act on the app you started last.
+- **Eclipse:** type `live` into Quick Access (top right of the window), or use the context menu, view menu or toolbar menu of the Boot Dashboard (they filter by the selected apps). Automatic connection of dashboard-launched apps can be switched off in the Spring Boot Language Server preferences.
 
-__Visual Studio Code/Theia:__ in order to enable this when launching your Spring Boot application from within VSCode or Theia, you have to add `"vmArgs": "-Dspring.jmx.enabled=true"` mannually in launch.json, or launch the app directly from the boot dashboard extension.
+[[/images/eclipse-quickaccess-live.png|Live data commands in Eclipse Quick Access]]
 
-## Application Requirements for non-Boot Spring projects
-
-The Spring Tools can gather live hover informations for regular, non-Boot Spring applications as well. To allow the tools to connect to those running applications and gather live bean information from them, you need to start those Spring apps with a specific system preference being set in your launch configuration: `-Dspring.liveBeansView.mbeanDomain`.
-
-In case you run your Spring app in a local Tomcat, you need to set this VM argument in the launch configuration of the Tomcat server.
-
-_Please not that this feature for non-Boot Spring applications is limited to bean definitions and their wirings (see below for more details). Other live hover information (like request mappings, conditions, etc.) are not supported yet. Also projects need to use at least Spring 4.3 or beyond._
-
-## Managing Live Data Connections
-
-There is a minimal UI provided by both Eclipse and Vscode Spring Boot support to allow a user
-to explicitly connect / refresh / disconnect to running processes that are accessible on the local machine. This
-includes both processes running locally, as well as remote processes that are accessible via JMX over an ssh tunnel. 
-
-In previous versions the spring boot language server would automatically try to connect to any JVM processes it could see. 
-
-As of STS 4.4.1 this is now only the case for processes that are launched directly from the Spring Boot Dashboard in Eclipse. (For remote processes the 'JMX tunnel' option must also be enabled when the app is deployed). This automation can be disabled via a Eclipse preference under "Window >> Preferences >> Language Server >> Spring Boot Language Server":
-
-[[/images/automatic-process-tracking-preference.png|automatic process tracking preferences]]
-
-Instead of the automated process there is now a minimal UI that allows
-the user to explicitly 
-
-- select a process and connect to it and collect data.
-- refresh the data from a connected process
-- disconnect from a connected process
-
-### Managing Live Data Connections with Eclipse 'Quick Access'.
-
-The 'Quick Access' is a search box at the top-right of your workspace window:
-
-[[/images/eclipse-quickaccess.png|eclipse quick access]]
-
-Type the word `live` in the box and the relevant commands will be revealed:
-
-[[/images/eclipse-quickaccess-live.png|eclipse quick access]]
-
-### Managing Live Data Connections from Boot Dashboard.
-
-The same commands that can be accessed from Eclipse Quick Access can also be accessed
-from the boot dashboard from three different places:
-
-From the Context Menu of a running Boot Application node:
-
-[[/images/eclipse-live-bootdash-context-menu.png|Boot Dash Context Menu]]
-
-From the Boot Dashboard view's menu: 
-
-[[/images/eclipse-live-bootdash-view-menu.png|Boot Dash View Menu]]
-
-From the lightbulb menu button in the toolbar:
-
-[[/images/eclipse-live-bootdash-toolbar-menu.png|Boot Dash Toolbar Menu]]
-
-All the menus work in a similar way and will try to filter the command's shown based
-on the currently selected nodes in the tree. Specificially:
-
-- if one or more applications are selected then a filter is applied so that 
-  only commands that relate to processes corresponding to the selected elements will be 
-  displayed in the menu. 
-
-- if no applications are currently selected. No filter is applied and commands relating to
-  all known processes are shown, whether or not they have a known relation to an element 
-  displayed in the Boot Dash or not. This option is useful to connect to processes that were 
-  not launched via the Boot Dashboard itself (if any element is selected, the filter associated 
-  with that element would remove the command from the menu). 
-
-### Managing Live Data Connections in Visual Studio Code
-
-In Visual Studio Code or Theia, invoke the command palette (e.g. via `CTRL-SHIFT-P` or `CMD-SHIFT-P` on Mac) and select the command to "Manage Live Spring Boot Process Connections". A choice of actions to connect/refresh/disconnect to local processes found on your machine will then be presented.
+[[/images/eclipse-live-bootdash-context-menu.png|Live data commands in the Boot Dashboard context menu (Eclipse)]]
 
 ## Live Information Details
 
@@ -108,7 +42,7 @@ Both the hover and the Code Lens support multiple running Boot apps.
 
 [[/images/live-rm-eclipse.png|Live Request Mapping in Eclipse]]
 
-#### Rest endpoint metrics _(new in 4.9.0)_
+#### Rest endpoint metrics
 
 Spring Boot collects basic metrics information for each RESTful endpoint. The live application information for request mappings display a summary of those metrics. Since the live information is not refreshed automatically or periodically, you need to hit the refresh action in order to display the metrics for request mapping endpoints in the source code. Keep in mind that initially, right after you started the app, the live information is display automatically (at least in many cases) and due to the lack of the endpoint already being executed does not show any metrics information. As soon as you invoke the endpoint (once or several times) and hit the live information refresh action, the metrics will appear and give you an idea about how much time was spend at this endpoint.
 
@@ -140,7 +74,7 @@ Code Lens is displayed on a dedicated line right above the green highlight in th
 
 [[/images/live-bean-codelens-eclipse.png|Live Bean Code Lens in Eclipse]]
 
-#### Startup metrics _(new in 4.9.0)_
+#### Startup metrics
 Spring Boot can collect information about how much time was spend during startup to initialize a specific bean. In order to collect this startup data, you need to modify the startup of your Spring Boot app slightly and use a buffering application startup. So instead of starting up your boot app like this:
 
 ```

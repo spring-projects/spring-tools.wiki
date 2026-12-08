@@ -1,43 +1,46 @@
-This describes the Eclipse-based editor support for editing Spring Boot properties files in either `.properties` 
-or `.yml` format.
+## Boot Properties Editor
 
-Note that similar support is also provided for vscode and atom. For documentation on vscode/atom support 
-please refer to [vscode marketplace entry](https://marketplace.visualstudio.com/items?itemName=Pivotal.vscode-spring-boot) or [atom package repository entry](https://atom.io/packages/spring-boot) instead.
+Editor support for Spring Boot configuration files in `.properties` and `.yml` / `.yaml` format.
 
-# Usage:
+The tools analyze your project's classpath and index any [Spring Boot configuration metadata](https://docs.spring.io/spring-boot/docs/current/reference/html/configuration-metadata.html) they find (Maven and Gradle projects). The index powers validation, code completion and hovers.
 
-The Boot properties/yml editor will automatically be used when you edit files with name `application.yml` or `application.properties`. Due to limitations in Eclipse's content-type framework, files with other names like `application-production.properties` will not be automatically opened with the Spring Boot Properties Editor.
+### Which files are covered
 
-There is a somewhat clunky workaround for this limitation:
+- `application*.properties`, `application*.yml`, `application*.yaml`
+- `bootstrap*.properties`, `bootstrap*.yml`, `bootstrap*.yaml`
+- `*.factories` files such as `spring.factories` and `aot.factories`
 
-- Open Eclipse Preferences and Search for **Content Types**.
-- Select the **Spring Properties File** or **Spring Yaml Properties File** content type.
-- In the **File Associations** section click the **Add** button.
-- Enter the name of your file **without path** exactly (glob patterns or paths are not supported). For example `application-custom-profile.properties`.
-- Click **Apply and Close** button.
+**VS Code, Cursor, Theia:** to use the editor support for files with other names, map them to the language ids `spring-boot-properties` or `spring-boot-properties-yaml` via `files.associations` in your settings.
 
-[[/images/editor-customize-content-type.png|Customize Editor Content Types]]
+**Eclipse:** add the file name (no globs or paths) under **Preferences > General > Content Types** to the content type *Spring Properties File* or *Spring Yaml Properties File*.
 
-From now on files with the name `application-custom-profile.properties` will be opened with
-the Spring Boot Editor.
+### Validation
 
-# Functionality
+Reports unknown and deprecated properties, type mismatches, duplicate keys, syntax errors and `${...}` placeholder problems (including unresolved placeholders). The severity of each check can be configured, see [Validations and Quick Fixes](Validations-And-Quick-Fixes#customizing-severities).
 
-STS analyzes your project's classpath and parses and indexes any [Spring Boot
-Properties Metadata](https://docs.spring.io/spring-boot/docs/current/reference/html/configuration-metadata.html) it finds. Both Maven and Gradle projects are supported.
+<!-- TODO screenshot (VS Code): validation in application.yml -->
 
-The data in the index is used to provide validation, code completions and information
-hovers while editing Spring Boot Properties in either `.properties` or `.yml` format.
+### Code completion
 
-## Validation
+Completion of property keys and values based on the metadata.
+The VS Code setting `boot-java.properties.completions.elide-prefix` omits the common prefix in key completions.
 
-[[/images/editor-boot-yml-validation.png|yaml-validation]]
-[[/images/editor-boot-properties-validation.png|properties-validation]]
+<!-- TODO screenshot (VS Code): completion in application.properties -->
 
-## Code Completions
+### Navigation
 
-[[/images/editor-boot-yml-completion.png|yaml-completion]]
+Go to definition on property keys and values, for example to the Java class that defines a property.
 
-## Information Hovers
+### Hovers
 
-[[/images/editor-boot-yml-hover.png|yaml-hovers]]
+Hovers show type, description, default value and deprecation information from the metadata.
+
+<!-- TODO screenshot (VS Code): hover in application.yml -->
+
+### Converting between formats _(VS Code)_
+
+Commands **Convert .properties to .yaml** and **Convert .yaml to .properties** are available from the editor and explorer context menus. The setting `spring.tools.properties.replace-converted-file` controls whether the original file is replaced.
+
+### Shared metadata
+
+`boot-java.common.properties-metadata` points to a shared properties metadata JSON file that is used in addition to the metadata of your projects. The command **Reload Shared Properties Metadata** reloads it.
