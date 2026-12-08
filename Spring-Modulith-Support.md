@@ -42,7 +42,7 @@ The tooling reports back whether the metadata actually changed, and tells you wh
 
 ## Application modules in the Logical Structure view
 
-The `Logical Structure` view shows the components of a Spring Boot project grouped by their logical role instead of by files and folders. For Spring Modulith projects, the application modules become the top level of that tree:
+The [Logical Structure view](Logical-Structure-View) shows the components of a Spring Boot project grouped by their logical role instead of by files and folders. For Spring Modulith projects, the application modules become the top level of that tree:
 
 - Each **application module** appears as a node labelled with its display name followed by its (abbreviated) base package.
 - Inside a module, its components are grouped by their stereotypes, in the same way as for non-Modulith projects.
@@ -82,8 +82,6 @@ References within the same application module are never flagged, and neither are
 Note that this validation can only run once the module metadata is available, so it needs a built project just like the structure view does. Whenever the metadata changes, the tooling automatically re-validates the Java sources of the project.
 
 ## Validation and quick fix for `@ApplicationModuleListener`
-
-_(new in 5.4.0 / 2.4.0)_
 
 Spring Modulith provides `@ApplicationModuleListener` as a single meta-annotation for the common combination of `@Async`, `@Transactional`, and `@TransactionalEventListener`. In Spring Modulith projects, the tooling points out methods that still use the three separate annotations and offers a quick fix to combine them. The problem is reported with `INFO` severity by default.
 
