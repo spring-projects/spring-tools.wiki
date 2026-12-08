@@ -1,24 +1,35 @@
-## Spring-Specific Validations _(experimental, new in 4.17.0 / 1.41.0)_
+## Validations and Quick Fixes
 
-The new version of the Spring Tools 4.17.0 (and the corresponding extensions for VSCode in version 1.41.0) introduces experimental support for a number of Spring specific validations and corresponding quick fixes.
+Spring Tools checks your Java code and configuration files for Spring-specific problems and best practices, and offers quick fixes for many of them. Problems show up in the editor and in the Problems view.
 
-Examples for those validations are:
+<!-- TODO screenshot (VS Code): a validation with quick fix in a Java file -->
 
-- field injections (using `@Autowired` on a field) where constructor parameters should be used instead
-- useless `@Autowired` annotations on constructors that could be removed
-- the usage of `@RequestMapping` where specific mapping annotations like `@GetMapping` should be used instead
+### Validation categories
 
-Please take a look at the preferences to see the full list of validations that the tools provide.
+Each category can be switched `ON`, `OFF` or (for the Boot version specific ones) `AUTO`, which activates the checks matching the Spring Boot version of the project. Settings live under `boot-java.validation.*` (VS Code settings UI: "Spring Boot" > the category title) and under **Preferences > Spring > Validation** in Eclipse.
 
-Spring Modulith projects get two additional validations on top of that, see [[Spring Modulith Support|Spring-Modulith-Support]].
+| Category | Examples |
+|---|---|
+| Boot 2.x / 3.x / 4.x best practices | field injection instead of constructor injection, unnecessary `@Autowired` or `@Repository`, precise mapping and scope annotations, missing `@Configuration`, `@Controller` + `@ResponseBody` instead of `@RestController`, `WebSecurityConfigurerAdapter` removal, unsupported Boot 3 types, Bean Registrar usage, [API versioning](Web-Support#api-versioning) problems, string-based Spring Data property references |
+| AOT optimizations (off by default) | beans without precise type, beans ignored in AOT processing |
+| Property and YAML config files | unknown or deprecated properties, type mismatches, duplicate keys, placeholder syntax and unresolved `${...}` placeholders (also in annotation attributes) |
+| SpEL expressions | syntax errors in `@Value` and other SpEL expressions |
+| Versions and support ranges | see [Version Validation](Version-Validation) |
+| [Data queries](Data-And-SQL-Support) | JPQL, HQL and SQL syntax in `@Query` |
+| Cron expressions | syntax and field errors |
+| Spring AI | `@Tool`, `@McpTool` etc. without a description or with a too short one |
+| [Spring Modulith](Spring-Modulith-Support) | restricted type references, `@ApplicationModuleListener` suggestions |
 
-### Customize which validations you would like to see
+### Customizing severities
 
-Since the validations are often related to specific styles or recommendations how to use Spring, they do not necessarily point to real problems or errors. Therefore, you can define the severity of each of these validations individually in the preferences. You can change those preferences to choose the right level for your case - or turn every validation to IGNORE if you don't want to see any those validations to appear.
+Every individual validation has its own severity (`ERROR`, `WARNING`, `INFO`, `HINT`, `IGNORE`) in the preferences (`spring-boot.ls.problem.<category>.<CODE>` in VS Code). Many are style recommendations rather than errors, so adjust them to your needs or ignore the ones you don't want. Some checks have parameters, for example the minimum length of Spring AI tool descriptions.
 
-### Experimental nature of this new feature and potential side effects
+### Quick fixes
 
-The tooling uses a new library and an experimental new architecture as a foundation for the new validations and quick fixes, which is based on OpenRewrite. To enable the validations and quick fixes, users need to enable `Reconciling for Java sources` in the preferences. In addition to that a prompt asks users for this preference once (for awareness).
+Quick fixes are offered via the lightbulb / `Cmd/Ctrl-.`. Many are based on [OpenRewrite](https://github.com/openrewrite) recipes and cover, for example, moving field injection to constructors, replacing `@RequestMapping` with `@GetMapping` etc., and converting to `@RestController`, `@SpringJUnitConfig` or `@ApplicationModuleListener`.
 
-Potential side effects of this new experimental foundation can include a much increased memory consumption inside of the language server process that runs side-by-side with your coding environment. If you observe anything like that, you can disable the `Reconciling for Java sources` in the preferences again to see if that solves the issue. In addition to that it would be great to report those situations via https://github.com/spring-projects/spring-tools/issues, and maybe attach a heap dump (if possible), so that we can analyze those situations in more detail.
+Problems whose severity is set to `IGNORE` are not shown, but their fixes are still offered as refactorings.
 
+### Performance
+
+The checks run in the language server ("Reconciling Java Sources", `boot-java.java.reconcilers`, on by default). If you see very high memory consumption, switch it off to check whether it is the cause and see [Language Server Configuration](Custom-VM-Args). Individual features can also be switched off with [feature flags](Custom-VM-Args#feature-flags-vs-code).

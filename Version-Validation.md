@@ -1,20 +1,26 @@
-## Version Validation _(new in 4.17.0 / 1.41.0)_
+## Version Validation
 
-Spring Tools 4.17.0 (and the corresponding extensions for VSCode in version 1.41.0) is able to validate the version of Spring Boot that you use in your project and compare that to the latest versions of Spring Boot that are available. That way, you get direct information about newer versions of Spring Boot directly in your coding environment. The tooling provides three different validations and corresponding markers that appear in your build file (`pom.xml` or `build.gradle`):
+Spring Tools compares the Spring Boot version of your project with the versions available and shows markers in your build file (`pom.xml` or `build.gradle`).
 
-* new patch version available
-* new minor version available
-* new major version available
+| Marker | Default severity |
+|---|---|
+| Newer patch version available | WARNING |
+| Newer minor version available | INFO |
+| Newer major version available | IGNORE |
+| Version is out of OSS support | WARNING |
+| Version is out of commercial support | WARNING |
+| Spring Boot version incompatible with the Spring Cloud release in use | WARNING |
 
-The validation will appear in case there is a newer patch, minor, or major version of Spring Boot available, compared to the version that you use in your project.
+Markers for versions that are still supported (`SUPPORTED_OSS_VERSION`, `SUPPORTED_COMMERCIAL_VERSION`) exist as well and are ignored by default.
+
+By default the available versions are also looked up in the repositories configured in your project build files (`use-project-build-file`), so private mirrors work.
+
+<!-- TODO screenshot (VS Code): version validation marker in pom.xml -->
 
 ### Preferences
 
-The tools allow you to set the severity of each of these validations individually in the preferences. The default preferences for the validations are:
+Each marker has its own severity in the "Versions and Support Ranges" category (`spring-boot.ls.problem.version-validation.*`). Set a marker to `IGNORE` to hide it, or the whole category to `OFF`.
 
-* newer patch version: WARNING
-* newer minor version: INFO
-* newer major version: IGNORE
+### Quick fixes
 
-You can change those preferences to choose the right level for your case - or turn every validation to IGNORE if you don't want to see any information about newer versions at all.
-
+Markers for newer versions offer quick fixes to open the release notes and, for patch versions in Maven projects, to update the version. See [Upgrade Support](Upgrade-Support).
