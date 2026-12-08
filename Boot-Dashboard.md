@@ -1,14 +1,10 @@
-Well known from previous generations of the Spring Tools, the Spring Tools also contains the boot dashboard for quickly running, re-starting, tagging, and inspecting Spring Boot projects in your workspace.
+## Boot Dashboard _(Eclipse only)_
 
-Please note, that this documentation applies to Eclipse only. There is however also a similar (but simplified) [Vscode extension provided by Microsoft](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-spring-boot-dashboard).
+The Boot Dashboard is a view in the Spring Tools for Eclipse to quickly run, debug, restart, tag and inspect the Spring Boot projects of your workspace. It helps most when you work on several microservices at once.
 
-# Introduction
+In **VS Code, Cursor and Theia** use the [Spring Boot Dashboard extension from Microsoft](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-spring-boot-dashboard), which is part of the Spring Boot Extension Pack. Spring Tools shows [live data](Live-Application-Information) for apps launched from there. For running apps in Docker containers see [Working with Docker](Working-With-Projects-On-Docker).
 
-Spring Boot is now a widely adopted technology to simplify your life when implementing Spring applications for the enterprise. Especially suitable for creating microservice-based applications, it has changed the way we think about small and easy to configure Spring applications dramatically. Together with Spring Cloud, it opens the door to truly cloud-native applications, composed out of probably many microservices. This creates a need for developers to be able to easily work with not just one, but *many* Boot applications simultaneously in their IDE.
-
-This realization was the starting point for the Spring Boot Dashboard. Its focus is to help you deal with a potentially larger number of Spring-Boot-based microservice applications and make your life as a developer a lot easier when working on those projects in your IDE.
-
-# Working with Local Apps
+### Working with local apps
 
 The Spring Boot Dashboard comes as an additional view in Eclipse. It is opened automatically in the Java perspective. You can also open it by pressing the Spring Boot button in your main toolbar. It opens up a simple view that is in sync with your workspace projects, showing those projects of your workspace that are Spring Boot projects.
 
@@ -42,18 +38,18 @@ In case you are not sure what URL extensions your application defines, you can s
 
 [[/images/07-request-mappings.png|Boot Dashboard Default Path]]
 
-The more microservice projects you have in your workspace, the more likely it is that you don’t work on all of them at the same time. You would like to focus on a subset. In Eclipse/STS, you might have created a working set, for example. The boot dashboard allows you to tag projects with an arbitrary number of tags (again, in the properties view). Those tags can then be used in the filter box (at the top of the boot dashboard) to reduce the number of projects that show up in the boot dashboard.
+The more microservice projects you have in your workspace, the more likely it is that you don’t work on all of them at the same time. You would like to focus on a subset. In Eclipse you might have created a working set, for example. The boot dashboard allows you to tag projects with an arbitrary number of tags (again, in the properties view). Those tags can then be used in the filter box (at the top of the boot dashboard) to reduce the number of projects that show up in the boot dashboard.
 
 [[/images/08-filter.png|Boot Dashboard Filter]]
 
-## Running Multiple Instances of the Same Local App
+### Running multiple instances of the same local app
 
 The Boot Dashboard supports multiple launch configurations per project. If a project has more than one associated launch config, then they will automatically show up as children of the project's node in the tree.
 
 [[/images/boot-dash-multiple-launches.png|Boot Dash Multiple Launches]]
 
 All the features of the boot dashboard work for those individual launch configs, as well as selections of them, in the ways you would expect.
-For examle, you can start/debug/stop them, either individually or in groups. You can jump to the associated console view, open a browser window for that running application, set a default path per launch config (in case you want to have different default path settings for your launch configs), tag them, and so on.
+For example, you can start/debug/stop them, either individually or in groups. You can jump to the associated console view, open a browser window for that running application, set a default path per launch config (in case you want to have different default path settings for your launch configs), tag them, and so on.
 
 The project node in the dashboard also functions as a shortcut for all its children. It displays a quick summary of the individual launch configs and allows you to execute bulk actions on them, like start or stop them all at once.
 

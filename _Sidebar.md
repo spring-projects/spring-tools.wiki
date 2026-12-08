@@ -16,7 +16,7 @@
   - [WebFlux Support](WebFlux-Support)
   - [Spring Modulith Support](Spring-Modulith-Support)
   - [Boot Properties Editor](Boot-Properties-Editor)
-  - Boot Dashboard
+  - Boot Dashboard (Eclipse)
     - [Boot Dashboard (Eclipse)](Boot-Dashboard)
     - [Working with Docker](Working-With-Projects-On-Docker)
   - [Custom VM args](Custom-VM-Args)
