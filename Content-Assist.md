@@ -14,7 +14,7 @@ Templates for request mapping methods in controllers: `@GetMapping`, `@PostMappi
 |---|---|
 | `@Value`, `@ConditionalOnProperty` | Spring Boot property keys from the project's configuration metadata |
 | `@Scope` | Standard scope names |
-| `@Qualifier`, `@Resource`, `@DependsOn` | Bean names |
+| `@Qualifier`, `@Named`, `@Resource`, `@DependsOn` | Bean names |
 | `@Profile` | Profile names found in the project |
 | `@ConditionalOnResource`, `@ContextConfiguration` | Classpath resources |
 | `@Scheduled` (cron) | Cron expression examples |
