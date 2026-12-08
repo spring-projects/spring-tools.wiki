@@ -44,7 +44,7 @@ Spring-aware navigation inside Java code:
 Bean definitions in Spring XML config files (`<bean id="name" class="..."/>`) show up as bean symbols, and *Go to definition* works for bean classes, bean definitions (across Java and XML) and properties. XML support is optional:
 
 - **VS Code:** enable `boot-java.support-spring-xml-config.on` (off by default)
-- **Eclipse:** enable it in the Spring Boot language server preferences
+- **Eclipse:** enable it under **Preferences > Spring > XML Config Files**
 
 Restart the language server afterwards to trigger the initial XML scan.
 

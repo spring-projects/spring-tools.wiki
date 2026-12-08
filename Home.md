@@ -21,7 +21,7 @@ Get started on the [Installation](Installation) page.
 | [Validations and Quick Fixes](Validations-And-Quick-Fixes) | Spring-specific checks and quick fixes for Java code, including SpEL, cron, SQL and API versioning | yes | yes |
 | [Data and SQL Support](Data-And-SQL-Support) | JPQL, HQL and SQL support in `@Query`, AOT repository code lenses | yes | yes |
 | [Web Support](Web-Support) | Request mappings, WebFlux and functional endpoints, API versioning | yes | yes |
-| [Version Validation](Version-Validation) and [Upgrade Support](Upgrade-Support) | Supported-version checks, upgrade quick fixes based on OpenRewrite | yes | yes |
+| [Version Validation](Version-Validation) and [Upgrade Support](Upgrade-Support) | Supported-version checks, patch upgrade quick fixes | yes | yes |
 | [Live Application Information](Live-Application-Information) | Runtime data (beans, mappings, profiles, metrics) as hovers and code lenses | yes | yes |
 | [Logical Structure View](Logical-Structure-View) | Architecture view of your project with change tracking | yes | yes |
 | [Spring Modulith Support](Spring-Modulith-Support) | Module-aware views and validations | yes | yes |
@@ -33,7 +33,7 @@ Features that exist in only one environment are marked in the corresponding page
 
 ### More
 
-- [Configuration and Performance](Custom-VM-Args) - JVM options, [Leyden AOT cache](Leyden-AOT-Cache-Usage-And-Configuration)
+- [Language Server Configuration](Custom-VM-Args) (memory, JDK, logging) and the [Leyden AOT cache](Leyden-AOT-Cache-Usage-And-Configuration) for faster startup
 - [FAQ](FAQ), [Known Limitations and Issues](Known-Limitations-&-Issues), [Changelog](Changelog)
 - [Report an issue](https://github.com/spring-projects/spring-tools/issues)
 
