@@ -6,7 +6,6 @@
 * User Guide
   - Getting Started
     - [Create New Spring Boot Projects](Create-New-Spring-Boot-Projects)
-    - [Import a Spring Boot Guide](Import-A-Spring-Boot-Guide)
     - [Add Spring Boot Starters to Projects](Add-Spring-Boot-Starters-To-Projects)
   - [Navigation](Navigation)
   - [Live Application Information](Live-Application-Information)
