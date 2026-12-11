@@ -15,7 +15,7 @@ Markers for versions that are still supported (`SUPPORTED_OSS_VERSION`, `SUPPORT
 
 By default the available versions are also looked up in the repositories configured in your project build files (`use-project-build-file`), so private mirrors work.
 
-<!-- TODO screenshot (VS Code): version validation marker in pom.xml -->
+[[/images/vscode-version-validation.png|Version validation markers in pom.xml]]
 
 ### Preferences
 

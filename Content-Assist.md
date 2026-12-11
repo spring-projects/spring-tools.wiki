@@ -2,7 +2,7 @@
 
 Spring-specific code completions in Java files, available through the regular code completion of your editor.
 
-<!-- TODO screenshot (VS Code): smart code completion for @Value -->
+[[/images/vscode-value-completion.png|Property completion in @Value]]
 
 ### Code templates
 

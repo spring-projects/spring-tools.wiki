@@ -4,7 +4,7 @@ Spring Tools can connect to running Spring processes and show their runtime data
 
 Source code that has live data is highlighted with a light green background. Hovering over it shows the data from the running app. For some information a quick summary is also shown as a code lens (VS Code setting `boot-java.highlight-codelens.on`; in Eclipse enable it under *Preferences > Language Servers > Spring Language Servers > Spring Boot Language Server*). If several instances of the app run on your machine, the data of all of them is shown.
 
-<!-- TODO screenshot (VS Code): live hover on a bean -->
+[[/images/vscode-live-hover.png|Live hover with the injected beans]]
 
 ### Requirements
 

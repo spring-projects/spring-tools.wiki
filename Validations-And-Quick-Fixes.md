@@ -2,7 +2,7 @@
 
 Spring Tools checks your Java code and configuration files for Spring-specific problems and best practices, and offers quick fixes for many of them. Problems show up in the editor and in the Problems view.
 
-<!-- TODO screenshot (VS Code): a validation with quick fix in a Java file -->
+[[/images/vscode-validation-quickfix.png|Quick fix for an unnecessary @Autowired]]
 
 ### Validation categories
 

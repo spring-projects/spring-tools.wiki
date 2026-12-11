@@ -2,7 +2,7 @@
 
 Navigate to Spring-specific elements of your source code: beans, request mappings, annotations and more.
 
-<!-- TODO screenshot (VS Code): Go to Symbol in workspace with @+ query -->
+[[/images/vscode-symbols-beans.png|Bean symbols in VS Code]]
 
 ### Shortcuts
 

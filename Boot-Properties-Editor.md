@@ -18,14 +18,14 @@ The tools analyze your project's classpath and index any [Spring Boot configurat
 
 Reports unknown and deprecated properties, type mismatches, duplicate keys, syntax errors and `${...}` placeholder problems (including [[/images/new.svg]] unresolved placeholders). The severity of each check can be configured, see [Validations and Quick Fixes](Validations-And-Quick-Fixes#customizing-severities).
 
-<!-- TODO screenshot (VS Code): validation in application.yml -->
+[[/images/vscode-yaml-validation.png|Validation in application.yml]]
 
 ### Code completion
 
 Completion of property keys and values based on the metadata.
 The VS Code setting `boot-java.properties.completions.elide-prefix` omits the common prefix in key completions.
 
-<!-- TODO screenshot (VS Code): completion in application.properties -->
+[[/images/vscode-properties-completion.png|Completion in application.properties]]
 
 ### Navigation
 
@@ -35,7 +35,7 @@ Go to definition on property keys and values, for example to the Java class that
 
 Hovers show type, description, default value and deprecation information from the metadata.
 
-<!-- TODO screenshot (VS Code): hover in application.yml -->
+[[/images/vscode-yaml-hover.png|Hover in application.yml]]
 
 ### Converting between formats _(VS Code)_
 

@@ -2,7 +2,7 @@
 
 Support for Spring Data repositories and for query languages embedded in Java code. Supported Spring Data modules are JPA, JDBC and MongoDB.
 
-<!-- TODO screenshot (VS Code): query method with AOT code lens and @Query highlighting -->
+[[/images/vscode-data-query.png|Query methods with code lenses and query highlighting]]
 
 ### Query languages in `@Query`
 
@@ -17,9 +17,10 @@ The category can be switched off in the [validation settings](Validations-And-Qu
 
 For Spring Data repository query methods the tooling shows what Spring Data AOT generates, as code lenses above the method (`boot-java.java.codelens-over-query-methods`):
 
-- the **generated query** for methods without `@Query`
+- the **generated query** for methods without `@Query`, with **Turn into @Query** to add it as an explicit annotation
 - **Go To Implementation** to jump to the AOT-generated implementation
 - **Refresh AOT Metadata** to regenerate it after changes, [[/images/new.svg]] also for Gradle projects (if no metadata exists yet, the lens **Show AOT-generated Implementation, Query, etc...** creates it)
+- _(VS Code)_ **Explain Query with AI** for queries in `@Query`, when GitHub Copilot Chat is available (`boot-java.highlight-copilot-codelens.on`)
 
 A quick fix, **Add `@Query`**, turns the generated query into an explicit annotation. With `boot-java.code-action.data-query-multiline` the query is generated as a Java text block with a multi-line layout. The **Convert query to text block** code action converts existing queries.
 

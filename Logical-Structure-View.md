@@ -2,7 +2,7 @@
 
 The Logical Structure view shows the components of a Spring Boot project grouped by their logical role (stereotypes such as controllers, services or repositories) instead of by files and folders. It also shows request mappings and other Spring elements, and it can show what changed since a baseline.
 
-<!-- TODO screenshot (VS Code): Logical Structure view of a project -->
+[[/images/vscode-logical-structure.png|Logical Structure view]]
 
 ### Opening the view
 
@@ -36,7 +36,7 @@ Baselines can also be managed by hand: **Capture Logical Structure Baseline**, *
 
 The project row shows which baseline the tree is compared against.
 
-<!-- TODO screenshot (VS Code): highlighted changes in the Logical Structure view -->
+[[/images/vscode-logical-structure-changes.png|Highlighted changes in the Logical Structure view]]
 
 ### For AI agents
 
